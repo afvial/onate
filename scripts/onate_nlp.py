@@ -59,6 +59,24 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+# Números romanos de los títulos (SECTIO IV) → ordinales
+for _r, _l in (("I", "primus"), ("II", "secundus"), ("III", "tertius"), ("IV", "quartus"), ("V", "quintus"),
+               ("VI", "sextus"), ("VII", "septimus"), ("VIII", "octauus"), ("IX", "nonus"), ("X", "decimus")):
+    MANUAL_LEMMA[_r] = (_l, "ADJ", "NumType=Ord")
+MANUAL_LEMMA["Sà"] = ("Sa", "PROPN", None)
+# Correcciones de la revisión (52 der)
+for _f in ("sciens", "scientes", "scientem", "scienti"):
+    MANUAL_LEMMA[_f] = ("scio", "VERB", None)
+for _f in ("Subhastatio", "Subbastatio"):
+    MANUAL_LEMMA[_f] = ("subhastatio", "NOUN", None)
+MANUAL_LEMMA["cap"] = ("capitulum", "NOUN", None)   # cap sin punto
+MANUAL_LEMMA["notatu"] = ("noto", "VERB", None)   # supino (notatu digna)
+for _f in ("obsoleta", "obsoletus", "obsoletum"):
+    MANUAL_LEMMA[_f] = ("obsoletus", "ADJ", None)
+MANUAL_LEMMA["proposito"] = ("propositum", "NOUN", None)   # in proposito
+for _f in ("Fraudes", "fraudes"):
+    MANUAL_LEMMA[_f] = ("fraus", "NOUN", None)
+MANUAL_LEMMA["Bonacin"] = ("Bonacina", "PROPN", None)   # sin punto en el impreso
 # Correcciones de la revisión (52 izq)
 for _f in ("textus", "textu", "textum"):
     MANUAL_LEMMA[_f] = ("textus", "NOUN", None)

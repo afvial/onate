@@ -157,6 +157,7 @@ WORKS = {
     "sfaustinus": ("bib_Faustus_Empt",       "pers_Faustus_inc",    "low"),
     "faustinus":  ("bib_Faustus_Empt",       "pers_Faustus_inc",    "low"),
     "sa":         ("bib_Sa_Aphorismi",       "pers_Sa",             "high"),
+    "sà":         ("bib_Sa_Aphorismi",       "pers_Sa",             "high"),
     "emanu":         ("bib_Sa_Aphorismi",       "pers_Sa",             "high"),
     "vasquez":    ("bib_Vasquez_Opusc",      "pers_Vasquez",        "medium"),
     "vasq":       ("bib_Vasquez_Opusc",      "pers_Vasquez",        "medium"),

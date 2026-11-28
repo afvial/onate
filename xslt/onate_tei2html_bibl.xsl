@@ -229,6 +229,8 @@
           }
           span.tei-sic:hover { background-color: #fbd9b5; border-radius: 2px; border-bottom: 1px dotted #7a9abf; }
           span.tei-hi-italic { font-style: italic; padding-right: 0.15em; }
+          /* En el summarium (todo en cursiva), el énfasis del impreso va en redonda */
+          div.tei-summarium span.tei-hi-italic { font-style: normal; }
           span.tei-q    { font-style: italic; padding-right: 0.15em; }
           span.tei-bibl { margin-right: -0.05em; position: relative; cursor: default; }
           span.tei-bibl.bibl-part-active { background: rgba(255, 200, 0, 0.30); border-radius: 2px; }

@@ -1268,6 +1268,56 @@ def _trim_line_by_offset(line: dict, start_offset: int) -> dict:
             "italic_spans": new_italic}
 
 
+def _apply_italic_after(container, lines: list):
+    """
+    Envuelve en <hi rend="italic"> las palabras ya emitidas en `container` que
+    caen dentro de los italic_spans de `lines` (marcas *…* del staging), en orden.
+    Se usa en el summarium, que emite las palabras sin agruparlas por cursiva.
+    """
+    ital = []
+    for ln in lines:
+        t = ln.get("text", "")
+        for sp in ln.get("italic_spans", []):
+            if not sp.get("italic", True):
+                continue
+            o = int(sp["offset"]); L = sp["length"]
+            e = len(t) if L == float("inf") else o + int(L)
+            for ttype, ttext in tokenize(t[o:e]):
+                if ttype in ("word", "abbrev_dot", "amp"):
+                    ital.append(ttext)
+    if not ital:
+        return
+    norm = lambda x: x.replace("ſ", "s").replace("¬", "").strip().lower()
+    kids = list(container)
+    marks = [False] * len(kids)
+    j = 0
+    for k, el in enumerate(kids):
+        if j >= len(ital):
+            break
+        tag = etree.QName(el).localname
+        if tag not in ("w", "choice"):
+            continue
+        w = el if tag == "w" else el.find(f".//{{{TEI_NS}}}w")
+        if w is not None and norm("".join(w.itertext())) == norm(ital[j]):
+            marks[k] = True; j += 1
+    for k in range(1, len(kids) - 1):
+        if not marks[k] and etree.QName(kids[k]).localname == "pc" and marks[k - 1] and marks[k + 1]:
+            marks[k] = True
+    k = 0
+    while k < len(kids):
+        if marks[k]:
+            m = k
+            while m < len(kids) and marks[m]:
+                m += 1
+            hi = etree.Element(f"{{{TEI_NS}}}hi"); hi.set("rend", "italic")
+            kids[k].addprevious(hi)
+            for el in kids[k:m]:
+                hi.append(el)
+            k = m
+        else:
+            k += 1
+
+
 def _wrap_italic_spans(parent, lines: list, emit_fn):
     """
     Emite tokens sin envolver en <hi> automáticamente.
@@ -1289,6 +1339,7 @@ def _wrap_italic_spans(parent, lines: list, emit_fn):
             _tok["no_hyphen"] = True
     for tok in tokens:
         emit_fn(container, tok)
+    _apply_italic_after(container, lines)
 
 
 def _emit_summarium(parent, lines: list):

@@ -37,7 +37,7 @@ ABBREV_WITH_DOT = {
     "Bonac.", "Bonacin.", "Regin.", "Reginal.", "Reginald.",
     "Azor.", "Tolet.", "Sot.", "Sotus.", "Med.", "Medin.",
     "Filliuc.", "Filliucc.", "Gabr.", "Manuel.", "Leff.",
-    "Anton.", "Sylu.", "Angel.", "Rosel.", "Innocent.", "Ioan.", "Andr.", "Panormit.", "Salic.", "Ioann.", "Ancharan.", "Hostien.", "Maior.", "Salyc.", "Paul.", "Viuian.", "Emanu.", "Mercad.", "Graffes.", "Pinel.", "Bonaci.", "Nauarr.", "Conrad.",
+    "Anton.", "Sylu.", "Angel.", "Rosel.", "Innocent.", "Ioan.", "Andr.", "Panormit.", "Salic.", "Ioann.", "Ancharan.", "Hostien.", "Maior.", "Salyc.", "Paul.", "Viuian.", "Emanu.", "Mercad.", "Graffes.", "Vazq.", "Conr.", "Pinel.", "Bonaci.", "Nauarr.", "Conrad.",
     "Faustus.", "Faust.", "Valent.", "Aragon.", "Caiet.",
     "Bannes.", "Bann.", "Hieron.", "B.", "Bart.", "Mai.", "Maior.", "Scot.",
     "Ledes.", "Ledesm.", "Ioan.", "Io.", "Ludou.", "Lop.",
@@ -73,6 +73,7 @@ ABBREV_WITH_DOT = {
     "fin.",      # in fine
     "fi.",       # ad finem
     "ma.",       # mandati (forma ultracorta)
+    "iudic.",    # iudiciis (de iudic.)
     "contract.",    # contractibus
     "signif.",      # significatione
     "notab.",       # notabili
@@ -209,6 +210,7 @@ ABBREV_EXPAN = {
     "fin.":       "fine",
     "fi.":        "finem",
     "ma.":        "mandati",
+    "iudic.":     "iudiciis",
     "signif.":   "significatione",
     "notab.":    "notabili",
     "praecit.":  "praecitata",
@@ -313,6 +315,8 @@ ABBREV_EXPAN = {
     "Gabr.":      "Gabriel",
     "Anton.":     "Antoninus",
     "Sylu.":      "Sylvester",
+    "Conr.":      "Conradus",
+    "Vazq.":      "Vazquez",
     "Graffes.":   "Graffis",
     "Mercad.":    "Mercatus",
     "Emanu.":     "Emmanuel",
@@ -448,6 +452,7 @@ ORIG_REG = {
     "prætij": "pretij", "praetij": "pretij",   # grafía praetium (hipercorrección)
     "prætium": "pretium", "praetium": "pretium",
     "precium": "pretium", "precij": "pretij", "precio": "pretio",   # grafía con c
+    "subbastatio": "subhastatio", "Subbastatio": "Subhastatio",   # sin h
     "Peruiani": "Peruani",   # variante gráfica (cf. Peruvianus)
     "eft": "est", "eſt": "est",
     "ſunt": "sunt", "ſed": "sed", "ſi": "si", "ſub": "sub",
@@ -487,6 +492,7 @@ MACRON_MAP.update({"ã": "am", "ẽ": "em", "ĩ": "im", "õ": "on", "ũ": "um",
 # el valor es la forma diplomática con ſ.
 # Regla general: ſ aparece en posición inicial y medial, nunca final.
 LONG_S = {
+    "contractusm": "contractusm",   # errata del impresor, con s redonda (52 der)
     # nombres propios
     "esau":             "eſau",
     # excepciones: s redonda donde la raíz pondría ſ
@@ -1915,7 +1921,7 @@ def _close_span(lines: list, kind: str,
         if kind == "italic":
             lines[end_li]["italic_spans"].append({
                 "offset": start_off, "length": end_off - start_off,
-                "italic": True, "continued": False,
+                "italic": True, "continued": False, "_editorial": True,
             })
         else:
             lines[end_li]["bibl_spans"].append({
@@ -1926,16 +1932,16 @@ def _close_span(lines: list, kind: str,
         if kind == "italic":
             lines[start_li]["italic_spans"].append({
                 "offset": start_off, "length": INF,
-                "italic": True, "continued": False,
+                "italic": True, "continued": False, "_editorial": True,
             })
             for mid in range(start_li + 1, end_li):
                 lines[mid]["italic_spans"].append({
                     "offset": 0, "length": INF,
-                    "italic": True, "continued": True,
+                    "italic": True, "continued": True, "_editorial": True,
                 })
             lines[end_li]["italic_spans"].append({
                 "offset": 0, "length": end_off,
-                "italic": True, "continued": True,
+                "italic": True, "continued": True, "_editorial": True,
             })
         else:
             lines[start_li]["bibl_spans"].append({
