@@ -59,6 +59,8 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+for _f in ("labeo", "Labeo"):
+    MANUAL_LEMMA[_f] = ("Labeo", "PROPN", None)   # l. labeo (incipit de la ley, D. 50, 16)
 # Números romanos de los títulos (SECTIO IV) → ordinales
 for _r, _l in (("I", "primus"), ("II", "secundus"), ("III", "tertius"), ("IV", "quartus"), ("V", "quintus"),
                ("VI", "sextus"), ("VII", "septimus"), ("VIII", "octauus"), ("IX", "nonus"), ("X", "decimus")):
