@@ -206,7 +206,7 @@
           </expan>
         </choice>
         <w lemma="ad" lemmaRef="lila:87344" pos="ADP" n="12" head="13" deprel="case">ad</w>
-        <w lemma="i" pos="NUM" msd="Number=Plur" n="13" head="7" deprel="orphan">I</w>
+        <w lemma="primus" lemmaRef="lila:119498" pos="ADJ" msd="NumType=Ord" manual="1" n="13" head="7" deprel="orphan">I</w>
         <pc type="other">.</pc>
         <lb n="12"/>
         <choice>
@@ -400,8 +400,14 @@
         </choice>
         <w lemma="2" pos="NUM" n="56" head="55" deprel="nummod">2</w>
         <pc type="other">.</pc>
-        <w lemma="Conr" pos="PROPN" msd="Case=Nom|Gender=Masc|Number=Sing" n="57" head="56" deprel="flat">Conr</w>
-        <pc type="other">.</pc>
+        <choice>
+          <abbr>
+            <w>Conr.</w>
+          </abbr>
+          <expan>
+            <w lemma="Conradus" pos="PROPN" msd="Case=Nom|Gender=Masc|Number=Sing" manual="1" n="57" head="3" deprel="conj">Conradus</w>
+          </expan>
+        </choice>
         <lb n="18"/>
         <choice>
           <abbr>
@@ -418,10 +424,10 @@
             <w>conc.</w>
           </abbr>
           <expan>
-            <w lemma="conclusio" lemmaRef="lila:95546" pos="NOUN" msd="Case=Nom|Gender=Fem|Number=Sing" n="60" head="3" deprel="xcomp">conclusio</w>
+            <w lemma="conclusio" lemmaRef="lila:95546" pos="NOUN" msd="Case=Nom|Gender=Fem|Number=Sing" n="60" head="3" deprel="obl">conclusio</w>
           </expan>
         </choice>
-        <w lemma="2" pos="NUM" n="61" head="60" deprel="nmod">2</w>
+        <w lemma="2" pos="NUM" n="61" head="60" deprel="nummod">2</w>
         <pc type="other">.</pc>
         <choice>
           <abbr>
