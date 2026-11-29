@@ -59,6 +59,27 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+for _f in ("Summistae", "Summistas", "Summista", "summistae"):
+    MANUAL_LEMMA[_f] = ("summista", "NOUN", None)
+for _f in ("probatissimam", "probatissimus", "probatissima", "probatissimum"):
+    MANUAL_LEMMA[_f] = ("probatus", "ADJ", None)
+# Revisión de las páginas 33-46
+for _f in ("Trinitate", "Trinitas", "Trinitatis"):
+    MANUAL_LEMMA[_f] = ("Trinitas", "PROPN", None)
+for _f in ("fixum", "fixus", "fixa", "fixo", "fixam"):
+    MANUAL_LEMMA[_f] = ("figo", "VERB", None)
+for _f in ("incommodis", "incommoda", "incommodum", "incommodorum"):
+    MANUAL_LEMMA[_f] = ("incommodum", "NOUN", None)
+for _f in ("valori", "valor", "valorem", "valoris", "valore"):
+    MANUAL_LEMMA[_f] = ("ualor", "NOUN", None)
+for _f in ("collectiuè", "collectiue"):
+    MANUAL_LEMMA[_f] = ("collectiue", "ADV", "")
+for _f in ("aestimator", "aestimatorem", "aestimatores", "æstimator", "æstimatorem", "æstimatores"):
+    MANUAL_LEMMA[_f] = ("aestimator", "NOUN", None)
+for _f in ("acutissimè", "acutissime", "acutè", "acute"):
+    MANUAL_LEMMA[_f] = ("acute", "ADV", "")
+MANUAL_LEMMA["Desudabit"] = ("desudo", "VERB", None)
+MANUAL_LEMMA["MATERIAM"] = ("materia", "NOUN", None)   # comienzo de la disputación (no numeral)
 # Pasada global de lemas (2)
 for _f in ("inauditam", "inauditus", "inauditum", "inaudita"):
     MANUAL_LEMMA[_f] = ("inauditus", "ADJ", None)
