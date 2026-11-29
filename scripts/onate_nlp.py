@@ -59,6 +59,23 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+# Pasada global de lemas (2)
+for _f in ("inauditam", "inauditus", "inauditum", "inaudita"):
+    MANUAL_LEMMA[_f] = ("inauditus", "ADJ", None)
+for _f in ("minutissimus", "minutissima", "minutissimum"):
+    MANUAL_LEMMA[_f] = ("minutus", "ADJ", None)
+for _f in ("attentissimè", "attentissime", "attentè", "attente"):
+    MANUAL_LEMMA[_f] = ("attente", "ADV", "")
+for _f in ("diligentes", "diligens", "diligentem", "diligenti"):
+    MANUAL_LEMMA[_f] = ("diligens", "ADJ", None)
+for _f in ("volenti", "volens", "volentem", "volentes"):
+    MANUAL_LEMMA[_f] = ("uolo", "VERB", None)
+MANUAL_LEMMA["vendique"] = ("uendo", "VERB", None)
+MANUAL_LEMMA["Contractus"] = ("contractus", "NOUN", None)
+for _f in ("arithmetica", "arithmeticam", "arithmeticae"):
+    MANUAL_LEMMA[_f] = ("arithmeticus", "ADJ", None)
+MANUAL_LEMMA["numero"] = ("numerus", "NOUN", None)
+MANUAL_LEMMA["caro"] = ("caro", "ADV", "")   # caro vendere/emere (de carus)
 # Pasada global de lemas (páginas 33-46)
 for _f in ("DVBIVM", "DUBIUM", "Dubium"):
     MANUAL_LEMMA[_f] = ("dubium", "NOUN", None)
