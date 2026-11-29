@@ -59,6 +59,21 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+MANUAL_LEMMA["Summa"] = ("summa", "NOUN", None)   # in sum. (título de la obra)
+for _f in ("obuio", "obuius", "obuia", "obuium", "obuiam"):
+    MANUAL_LEMMA[_f] = ("obuius", "ADJ", None)
+MANUAL_LEMMA["merito"] = ("merito", "ADV", "")   # «con razón» (qui merito minuit)
+for _f in ("corollariè", "corollarie"):
+    MANUAL_LEMMA[_f] = ("corollarie", "ADV", "")
+# Correcciones de la revisión (54 der)
+for _f in ("Addunt", "Addit", "Addo"):
+    MANUAL_LEMMA[_f] = ("addo", "VERB", None)
+for _f in ("intrusas", "intrusae", "intrusa", "intrusis"):
+    MANUAL_LEMMA[_f] = ("intrudo", "VERB", None)
+for _f in ("Scholasticorum", "scholasticorum", "Scholastici", "scholastici"):
+    MANUAL_LEMMA[_f] = ("scholasticus", "NOUN", None)
+for _f in ("suppellectilem", "supellectilem", "supellex", "supellectile"):
+    MANUAL_LEMMA[_f] = ("supellex", "NOUN", None)
 # Correcciones de la revisión (54 izq)
 for _f, _l in (("Secundus", "secundus"), ("Tertius", "tertius"), ("Quartus", "quartus"),
                ("Quintus", "quintus"), ("Sextus", "sextus"), ("Septimus", "septimus")):

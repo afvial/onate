@@ -37,7 +37,7 @@ ABBREV_WITH_DOT = {
     "Bonac.", "Bonacin.", "Regin.", "Reginal.", "Reginald.",
     "Azor.", "Tolet.", "Sot.", "Sotus.", "Med.", "Medin.",
     "Filliuc.", "Filliucc.", "Gabr.", "Manuel.", "Leff.",
-    "Anton.", "Sylu.", "Angel.", "Rosel.", "Innocent.", "Ioan.", "Andr.", "Panormit.", "Salic.", "Ioann.", "Ancharan.", "Hostien.", "Maior.", "Salyc.", "Paul.", "Viuian.", "Emanu.", "Mercad.", "Graffes.", "Vazq.", "Conr.", "Pinel.", "Bonaci.", "Nauarr.", "Conrad.",
+    "Anton.", "Sylu.", "Angel.", "Rosel.", "Innocent.", "Ioan.", "Andr.", "Panormit.", "Salic.", "Ioann.", "Ancharan.", "Hostien.", "Maior.", "Salyc.", "Paul.", "Viuian.", "Emanu.", "Mercad.", "Graffes.", "Vazq.", "Conr.", "Corrad.", "Pinel.", "Bonaci.", "Nauarr.", "Conrad.",
     "Faustus.", "Faust.", "Valent.", "Aragon.", "Caiet.",
     "Bannes.", "Bann.", "Hieron.", "B.", "Bart.", "Mai.", "Maior.", "Scot.",
     "Ledes.", "Ledesm.", "Ioan.", "Io.", "Ludou.", "Lop.",
@@ -73,6 +73,7 @@ ABBREV_WITH_DOT = {
     "fin.",      # in fine
     "fi.",       # ad finem
     "ma.",       # mandati (forma ultracorta)
+    "trac.",     # tractatu
     "moral.",    # moralium (institut. moral.)
     "republic.",    # republica
     "institut.",    # institutionum
@@ -122,6 +123,7 @@ ABBREV_WITH_DOT = {
 ABBREV_WITH_SEMICOLON = {
     "Itaq;", "qualiscumq;", "Qvomodocumq;", "quocūq;", "Quocūq;", "quocumq;", "Quocumq;", "vnusquisq;", "Vnusquisq;",
     "hucusq;", "Hucusq;",
+    "cuiq;",
     "vtriusq;",
     "mariq;",
     "terrasq;",
@@ -145,6 +147,7 @@ ABBREV_SEMICOLON_EXPAN = {
     "Vnusquisq;":   "Vnuſquiſque",
     "hucusq;":      "hucusque",
     "Hucusq;":      "Hucusque",
+    "cuiq;":        "cuique",
     "vtriusq;":     "vtriusque",
     "mariq;":       "marique",
     "terrasq;":     "terrasque",
@@ -192,7 +195,7 @@ ABBREV_EXPAN = {
     "part.":      "pars",
     "inst.":      "institutio",
     "instit.":    "institutio",
-    "sum.":       "summa",
+    "sum.":       "Summa",
     "summ.":      "summa",
     "var.":       "variarum",
     "verb.":      "verbo",
@@ -215,6 +218,7 @@ ABBREV_EXPAN = {
     "fin.":       "fine",
     "fi.":        "finem",
     "ma.":        "mandati",
+    "trac.":      "tractatu",
     "moral.":     "moralium",
     "republic.": "republica",
     "institut.": "institutionum",
@@ -325,6 +329,7 @@ ABBREV_EXPAN = {
     "Gabr.":      "Gabriel",
     "Anton.":     "Antoninus",
     "Sylu.":      "Sylvester",
+    "Corrad.":    "Conradus",
     "Conr.":      "Conradus",
     "Vazq.":      "Vazquez",
     "Graffes.":   "Graffis",
@@ -482,6 +487,7 @@ ORIG_REG = {
 # otra puntuación): el tokenizador las ve como palabras normales, así que
 # se expanden aquí. Clave = forma exacta del texto.
 ABBREV_NO_DOT = {
+    "punct": "puncto",   # punct sin punto (54 der)
     "vers": "versiculo",   # vers sin punto (54 izq)
     "DD":    "Doctores",
     "reip":  "reipublicae",
