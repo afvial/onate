@@ -59,6 +59,16 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+# Correcciones de la revisión (54 izq)
+for _f, _l in (("Secundus", "secundus"), ("Tertius", "tertius"), ("Quartus", "quartus"),
+               ("Quintus", "quintus"), ("Sextus", "sextus"), ("Septimus", "septimus")):
+    MANUAL_LEMMA[_f] = (_l, "ADJ", None)
+for _f in ("minutorum", "minutis", "minuti", "minutus"):
+    MANUAL_LEMMA[_f] = ("minutus", "ADJ", None)
+for _f in ("moralis", "moralium", "morales", "morali"):
+    MANUAL_LEMMA[_f] = ("moralis", "ADJ", None)
+MANUAL_LEMMA["Palacios"] = ("Palacios", "PROPN", None)
+MANUAL_LEMMA["auctuarium"] = ("auctarium", "NOUN", None)   # grafía con u; lema clásico (LiLa 90600)
 # Correcciones de la revisión (53 der)
 for _f in ("apothecis", "apotheca", "apothecam", "apothecae"):
     MANUAL_LEMMA[_f] = ("apotheca", "NOUN", None)

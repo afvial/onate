@@ -73,6 +73,9 @@ ABBREV_WITH_DOT = {
     "fin.",      # in fine
     "fi.",       # ad finem
     "ma.",       # mandati (forma ultracorta)
+    "moral.",    # moralium (institut. moral.)
+    "republic.",    # republica
+    "institut.",    # institutionum
     "distin.",   # distinctione
     "pun.",      # puncto
     "iudic.",    # iudiciis (de iudic.)
@@ -212,6 +215,9 @@ ABBREV_EXPAN = {
     "fin.":       "fine",
     "fi.":        "finem",
     "ma.":        "mandati",
+    "moral.":     "moralium",
+    "republic.": "republica",
+    "institut.": "institutionum",
     "distin.":    "distinctione",
     "pun.":       "puncto",
     "iudic.":     "iudiciis",
@@ -476,6 +482,7 @@ ORIG_REG = {
 # otra puntuación): el tokenizador las ve como palabras normales, así que
 # se expanden aquí. Clave = forma exacta del texto.
 ABBREV_NO_DOT = {
+    "vers": "versiculo",   # vers sin punto (54 izq)
     "DD":    "Doctores",
     "reip":  "reipublicae",
     "Reip":  "Reipublicae",
@@ -496,6 +503,7 @@ MACRON_MAP.update({"ã": "am", "ẽ": "em", "ĩ": "im", "õ": "on", "ũ": "um",
 # el valor es la forma diplomática con ſ.
 # Regla general: ſ aparece en posición inicial y medial, nunca final.
 LONG_S = {
+    "vers": "verſ",   # vers sin punto (abreviatura de versiculo), con ſ en el impreso
     "satisfaciat": "ſatisfaciat",   # s redonda ante f (53 der)
     "contractusm": "contractusm",   # errata del impresor, con s redonda (52 der)
     # nombres propios
