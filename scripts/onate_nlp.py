@@ -59,6 +59,22 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+# Correcciones de la revisión (53 der)
+for _f in ("apothecis", "apotheca", "apothecam", "apothecae"):
+    MANUAL_LEMMA[_f] = ("apotheca", "NOUN", None)
+for _f in ("fictos", "ficti", "fictis", "fictas"):
+    MANUAL_LEMMA[_f] = ("fingo", "VERB", None)
+for _f in ("expressa", "expressus", "expressum", "expressam"):
+    MANUAL_LEMMA[_f] = ("exprimo", "VERB", None)
+for _f in ("Iterum", "iterum"):
+    MANUAL_LEMMA[_f] = ("iterum", "ADV", "")
+for _f in ("moderatè", "moderate"):
+    MANUAL_LEMMA[_f] = ("moderate", "ADV", "")
+MANUAL_LEMMA["Ruden"] = ("Ruden", "PROPN", None)   # autor sin identificar (53 der; ¿errata por Medin.?)
+for _f in ("aliquorum", "aliquarum"):
+    MANUAL_LEMMA[_f] = ("aliqui", "DET", None)
+for _f in ("licitatoribus", "licitatores", "licitator", "licitatorum", "licitatorem"):
+    MANUAL_LEMMA[_f] = ("licitator", "NOUN", None)
 # Correcciones de la revisión (53 izq)
 MANUAL_LEMMA["EX"] = ("ex", "ADP", "")   # inicial de sección (no numeral)
 MANUAL_LEMMA["Idem"] = ("idem", "PRON", None)

@@ -73,6 +73,7 @@ ABBREV_WITH_DOT = {
     "fin.",      # in fine
     "fi.",       # ad finem
     "ma.",       # mandati (forma ultracorta)
+    "distin.",   # distinctione
     "pun.",      # puncto
     "iudic.",    # iudiciis (de iudic.)
     "contract.",    # contractibus
@@ -211,6 +212,7 @@ ABBREV_EXPAN = {
     "fin.":       "fine",
     "fi.":        "finem",
     "ma.":        "mandati",
+    "distin.":    "distinctione",
     "pun.":       "puncto",
     "iudic.":     "iudiciis",
     "signif.":   "significatione",
@@ -494,6 +496,7 @@ MACRON_MAP.update({"ã": "am", "ẽ": "em", "ĩ": "im", "õ": "on", "ũ": "um",
 # el valor es la forma diplomática con ſ.
 # Regla general: ſ aparece en posición inicial y medial, nunca final.
 LONG_S = {
+    "satisfaciat": "ſatisfaciat",   # s redonda ante f (53 der)
     "contractusm": "contractusm",   # errata del impresor, con s redonda (52 der)
     # nombres propios
     "esau":             "eſau",

@@ -702,14 +702,34 @@ JS_CODE = r"""(function () {
     if (t) t.remove();
     var vis = normAdv(c.textContent.replace(/\s+/g, ' ').trim());
     for (var j = line.words.length - 1; j >= 0; j--) {
-      if (normAdv(line.words[j].text) === vis) return { line: line, idx: j };
+      if (normAdv(line.words[j].text) === vis) return { line: line, idx: j, lineN: parseInt(pw.dataset.lb, 10) };
     }
     return null;
   }
 
-  /* Hueco: la zona vacía entre la palabra anterior y la siguiente */
+  /* Siguiente token (palabra, hueco o signo) tras el, en orden del texto */
+  function nextTok(col, el) {
+    var toks = Array.prototype.slice.call(col.querySelectorAll('.tei-w, .tei-space, .tei-pc'));
+    var i = toks.indexOf(el);
+    return (i >= 0 && i + 1 < toks.length) ? toks[i + 1] : null;
+  }
+
+  /* Hueco: la zona vacía entre la palabra anterior y la siguiente. Si el
+     hueco abre una línea (la palabra anterior está en otra línea), la zona
+     va del margen izquierdo de esa línea hasta su primera caja. */
   function drawGap(col, colId, spEl) {
+    var data = cache[colId];
+    var nt = nextTok(col, spEl);
     var g = gapContext(col, colId, spEl);
+    if (data && data.lines && nt && nt.dataset.lb && (!g || String(nt.dataset.lb) !== String(g.lineN))) {
+      var ln = data.lines[String(parseInt(nt.dataset.lb, 10))];
+      if (ln && ln.words && ln.words.length) {
+        var f = ln.words[0].bbox;
+        var x0 = Math.min(ln.bbox ? ln.bbox.x : f.x, f.x - 30);
+        drawBbox(colId, { x: x0, y: f.y, w: Math.max(f.x - x0, 4), h: f.h });
+        return true;
+      }
+    }
     if (!g) return false;
     var a = g.line.words[g.idx].bbox, nx = g.line.words[g.idx + 1];
     var x = a.x + a.w;
@@ -718,17 +738,24 @@ JS_CODE = r"""(function () {
     return true;
   }
 
-  /* Puntuación precedida de un hueco: usa su propia caja, si la tiene */
+  /* Puntuación precedida de un hueco: usa su propia caja (la siguiente a la
+     palabra anterior en la misma línea, o la primera de su línea) */
   function drawFreePc(col, colId, pcEl) {
-    var prev = pcEl.previousElementSibling;
-    while (prev && prev.classList.contains('tooltip')) prev = prev.previousElementSibling;
-    if (!prev || !prev.classList.contains('tei-space')) return false;
+    if (!precededBySpace(col, pcEl)) return false;
+    var data = cache[colId];
     var g = gapContext(col, colId, pcEl);
-    if (!g) return false;
-    var nx = g.line.words[g.idx + 1];
-    if (!nx || nx.text.trim() !== pcEl.textContent.trim()) return false;
-    drawBbox(colId, nx.bbox);
-    return true;
+    var txt = pcEl.textContent.trim();
+    if (g && String(pcEl.dataset.lb) === String(g.lineN)) {
+      var nx = g.line.words[g.idx + 1];
+      if (nx && nx.text.trim() === txt) { drawBbox(colId, nx.bbox); return true; }
+    }
+    if (data && data.lines && pcEl.dataset.lb) {
+      var ln = data.lines[String(parseInt(pcEl.dataset.lb, 10))];
+      if (ln && ln.words && ln.words.length && ln.words[0].text.trim() === txt) {
+        drawBbox(colId, ln.words[0].bbox); return true;
+      }
+    }
+    return false;
   }
 
   function wireColumns() {
