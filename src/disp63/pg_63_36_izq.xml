@@ -11,7 +11,7 @@
           <w lemma="suetudo" lemmaRef="lila:137967" pos="NOUN" msd="Case=Abl|Gender=Fem|Number=Sing" n="1" head="3" deprel="obl">suetudine</w>
         </reg>
       </choice>
-      <w lemma="uulgus" pos="NOUN" msd="Case=Gen|Gender=Fem|Number=Sing" n="2" head="1" deprel="nmod">vulgi</w>
+      <w lemma="uulgus" lemmaRef="lila:130957" pos="NOUN" msd="Case=Gen|Gender=Fem|Number=Sing" n="2" head="1" deprel="nmod">vulgi</w>
       <w lemma="compono" lemmaRef="lila:95367" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass" n="3" head="0" deprel="ROOT">componitur</w>
       <pc type="comma">,</pc>
       <w lemma="in" lemmaRef="lila:106748" pos="ADP" n="4" head="5" deprel="case">in</w>
@@ -146,14 +146,14 @@
           <w lemma="consuesco" lemmaRef="lila:94952" pos="VERB" msd="Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act" n="40" head="3" deprel="conj">consueuit</w>
         </reg>
       </choice>
-      <w lemma="alius" pos="ADV" n="41" head="50" deprel="advmod">alias</w>
+      <w lemma="alius" lemmaRef="lilah:1834" pos="ADV" n="41" head="50" deprel="advmod">alias</w>
       <w lemma="nouem" lemmaRef="lila:114113" pos="NUM" n="42" head="41" deprel="nummod">no<lb break="no" n="9"/>uem</w>
       <w lemma="regalis" lemmaRef="lila:121660" pos="ADJ" msd="Case=Abl|Gender=Fem|Number=Plur" n="43" head="41" deprel="amod">regalibus</w>
       <pc type="comma">,</pc>
-      <w lemma="alius" pos="ADV" n="44" head="48" deprel="advmod">aliàs</w>
+      <w lemma="alias" lemmaRef="lilah:1834" pos="ADV" manual="1" n="44" head="48" deprel="advmod">aliàs</w>
       <w lemma="decem" lemmaRef="lila:98009" pos="NUM" n="45" head="44" deprel="nummod">decem</w>
       <pc type="comma">,</pc>
-      <w lemma="alius" pos="ADV" n="46" head="48" deprel="advmod">aliàs</w>
+      <w lemma="alias" lemmaRef="lilah:1834" pos="ADV" manual="1" n="46" head="48" deprel="advmod">aliàs</w>
       <w lemma="undecim" lemmaRef="lila:130608" pos="NUM" msd="Number=Plur" n="47" head="46" deprel="nummod">vnde<lb break="no" n="10"/>cim</w>
       <pc type="colon">:</pc>
       <choice>
@@ -414,7 +414,7 @@
     <s>
       <w lemma="ita" lemmaRef="lila:109126" pos="ADV" n="1" head="0" deprel="ROOT">Ita</w>
       <hi rend="italic">
-        <w lemma="ius" pos="NOUN" msd="Case=Acc|Gender=Neut|Number=Plur" n="2" head="1" deprel="conj">iura</w>
+        <w lemma="ius" lemmaRef="lila:109252" pos="NOUN" msd="Case=Acc|Gender=Neut|Number=Plur" n="2" head="1" deprel="conj">iura</w>
         <pc type="comma">,</pc>
         <choice>
           <abbr>
@@ -659,7 +659,7 @@
           </choice>
           <w lemma="1" pos="NUM" n="46" head="45" deprel="nummod">1</w>
           <pc type="other">.</pc>
-          <w lemma="ad" pos="ADV" n="47" head="43" deprel="orphan">ad</w>
+          <w lemma="ad" lemmaRef="lila:87344" pos="ADV" n="47" head="43" deprel="orphan">ad</w>
           <w lemma="1" pos="NUM" n="48" head="47" deprel="fixed">1</w>
           <pc type="other">.</pc>
           <lb n="24"/>
@@ -1183,10 +1183,10 @@
       <w lemma="authoritatiue" pos="ADV" n="6" head="5" deprel="nmod">authorita<lb break="no" n="34"/>tiuè</w>
       <choice>
         <orig>
-          <w lemma="statuo" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act" n="7" head="3" deprel="advcl">ſtatuit</w>
+          <w lemma="statuo" lemmaRef="lila:125614" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act" n="7" head="3" deprel="advcl">ſtatuit</w>
         </orig>
         <reg>
-          <w lemma="statuo" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act" n="7" head="3" deprel="advcl">statuit</w>
+          <w lemma="statuo" lemmaRef="lila:125614" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act" n="7" head="3" deprel="advcl">statuit</w>
         </reg>
       </choice>
       <w lemma="pretium" lemmaRef="lila:119455" pos="NOUN" msd="Case=Acc|Gender=Neut|Number=Sing" n="8" head="7" deprel="obj">pretium</w>
@@ -1206,10 +1206,10 @@
       <w lemma="qui" lemmaRef="lila:121354" pos="PRON" msd="Case=Acc|Gender=Neut|Number=Sing" n="13" head="14" deprel="obj">quod</w>
       <choice>
         <orig>
-          <w lemma="statuo" pos="VERB" msd="Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act" n="14" head="12" deprel="acl:relcl">ſtatuit</w>
+          <w lemma="statuo" lemmaRef="lila:125614" pos="VERB" msd="Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act" n="14" head="12" deprel="acl:relcl">ſtatuit</w>
         </orig>
         <reg>
-          <w lemma="statuo" pos="VERB" msd="Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act" n="14" head="12" deprel="acl:relcl">statuit</w>
+          <w lemma="statuo" lemmaRef="lila:125614" pos="VERB" msd="Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act" n="14" head="12" deprel="acl:relcl">statuit</w>
         </reg>
       </choice>
       <w lemma="obligo" lemmaRef="lila:114272" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act" n="15" head="7" deprel="conj">obligat</w>
@@ -1357,7 +1357,7 @@
       <w lemma="quia" lemmaRef="lila:121166" pos="SCONJ" n="6" head="13" deprel="mark">quia</w>
       <w lemma="nullus" lemmaRef="lila:114081" pos="DET" msd="Case=Abl|Gender=Masc|Number=Sing" n="7" head="9" deprel="det">nullo</w>
       <w lemma="gratuitus" lemmaRef="lila:104879" pos="ADJ" msd="Case=Abl|Gender=Masc|Number=Sing" n="8" head="9" deprel="amod">gratuito</w>
-      <w lemma="ius" pos="NOUN" msd="Case=Abl|Gender=Neut|Number=Sing" n="9" head="12" deprel="nsubj">iure</w>
+      <w lemma="ius" lemmaRef="lila:109252" pos="NOUN" msd="Case=Abl|Gender=Neut|Number=Sing" n="9" head="12" deprel="nsubj">iure</w>
       <pc type="comma">,</pc>
       <w lemma="aut" lemmaRef="lila:90827" pos="CCONJ" n="10" head="11" deprel="cc">aut</w>
       <w lemma="lex" lemmaRef="lila:110351" pos="NOUN" msd="Case=Abl|Gender=Fem|Number=Sing" n="11" head="12" deprel="nsubj">lege</w>

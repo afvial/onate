@@ -59,6 +59,12 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+# Pasada global de lemas (páginas 33-46)
+for _f in ("DVBIVM", "DUBIUM", "Dubium"):
+    MANUAL_LEMMA[_f] = ("dubium", "NOUN", None)
+for _f in ("moderator", "moderatorem", "moderatoris", "moderatores"):
+    MANUAL_LEMMA[_f] = ("moderator", "NOUN", None)
+MANUAL_LEMMA["aliàs"] = ("alias", "ADV", "")
 MANUAL_LEMMA["Summa"] = ("summa", "NOUN", None)   # in sum. (título de la obra)
 for _f in ("obuio", "obuius", "obuia", "obuium", "obuiam"):
     MANUAL_LEMMA[_f] = ("obuius", "ADJ", None)
