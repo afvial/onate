@@ -73,6 +73,7 @@ ABBREV_WITH_DOT = {
     "fin.",      # in fine
     "fi.",       # ad finem
     "ma.",       # mandati (forma ultracorta)
+    "pun.",      # puncto
     "iudic.",    # iudiciis (de iudic.)
     "contract.",    # contractibus
     "signif.",      # significatione
@@ -210,6 +211,7 @@ ABBREV_EXPAN = {
     "fin.":       "fine",
     "fi.":        "finem",
     "ma.":        "mandati",
+    "pun.":       "puncto",
     "iudic.":     "iudiciis",
     "signif.":   "significatione",
     "notab.":    "notabili",

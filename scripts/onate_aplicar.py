@@ -73,8 +73,9 @@ def main():
         sys.exit(f"Creada la plantilla {tsv}: rellénala y vuelve a ejecutar.")
 
     import subprocess as _sp
-    _sp.run([sys.executable, str(Path(__file__).parent / "onate_ordenar_correcciones.py"), a.pagina, a.columna],
-            stdout=_sp.DEVNULL)
+    if not a.dry_run:                      # en modo de prueba no se toca el archivo
+      _sp.run([sys.executable, str(Path(__file__).parent / "onate_ordenar_correcciones.py"), a.pagina, a.columna],
+              stdout=_sp.DEVNULL)
     st_path = Path(f"staging/disp63/{stem}.xml")
     pg_path = Path(f"transkribus/disp63/{stem}.xml")
     s = st_path.read_text(encoding="utf-8")
@@ -94,8 +95,13 @@ def main():
         if not m:
             print(f"✗ {lid}: no existe la línea en el staging"); err += 1; continue
         texto = m.group(2)
-        if xml_esc(nuevo) in texto:
+        o_x, n_x = xml_esc(orig), xml_esc(nuevo)
+        # «Ya aplicado»: si la fila añade (original ⊂ nuevo), cuando el nuevo
+        # ya está; si quita o cambia, cuando el original ya no está.
+        ya = (n_x in texto) if (o_x in n_x) else (o_x not in texto and n_x in texto)
+        if ya:
             print(f"· {lid}: ya estaba aplicado «{nuevo}»")
+            if "hechas" in dir(): hechas.add((lid, orig, nuevo))
             continue
         if xml_esc(orig) not in texto:
             if xml_esc(nuevo) in texto:

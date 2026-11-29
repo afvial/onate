@@ -59,6 +59,15 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+# Correcciones de la revisión (53 izq)
+MANUAL_LEMMA["EX"] = ("ex", "ADP", "")   # inicial de sección (no numeral)
+MANUAL_LEMMA["Idem"] = ("idem", "PRON", None)
+MANUAL_LEMMA["Despectu"] = ("despectus", "NOUN", None)
+MANUAL_LEMMA["variarum"] = ("uarius", "ADJ", None)   # var. (Variarum resolutionum)
+for _f in ("proxenetas", "proxeneta", "proxenetae", "proxenetis"):
+    MANUAL_LEMMA[_f] = ("proxeneta", "NOUN", None)
+for _f in ("Regatones", "regatones", "regatonibus", "regatonum"):
+    MANUAL_LEMMA[_f] = ("regato", "NOUN", None)   # regatón, castellano latinizado
 for _f in ("labeo", "Labeo"):
     MANUAL_LEMMA[_f] = ("Labeo", "PROPN", None)   # l. labeo (incipit de la ley, D. 50, 16)
 # Números romanos de los títulos (SECTIO IV) → ordinales

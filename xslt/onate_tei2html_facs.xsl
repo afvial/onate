@@ -145,7 +145,7 @@
           span.tei-w:hover { background-color: #fbd9b5; border-radius: 2px; border-bottom: 1px dotted #7a9abf; }
           span.tei-place { border-bottom: 1px dotted #2e7d32; }
           a.place-link { font-size: 0.7em; vertical-align: super; color: #2e7d32; text-decoration: none; margin-left: 1px; }
-          span.tei-space { display: inline-block; border-bottom: 1px dotted #999; height: 0.9em; vertical-align: baseline; cursor: help; }
+          span.tei-space { display: inline-block; border-bottom: 1px dotted #999; height: 0.9em; vertical-align: baseline; cursor: default; }
 
           span.tei-w[data-pos="VERB"]  { color: #1a4a8a; }
           span.tei-w[data-pos="NOUN"]  { color: #222; }
@@ -412,7 +412,7 @@
           }
         
           /* Texto: comportamiento base (hover oración y palabra desde CSS base) */
-          .tei-w.box-active, .tei-pc.box-active { background-color: #fbd9b5; border-radius: 2px; }
+          .tei-w.box-active, .tei-pc.box-active, .tei-space.box-active { background-color: #fbd9b5; border-radius: 2px; }
 
           /* Layout */
           .columns { display: block; }
@@ -1105,11 +1105,19 @@
      Cada <Word> del PAGE XML puede contener palabra + puntuación
      ("[Pretia", "textus,"). Al pasar el ratón se resaltan en el texto
      todos los tokens (tei-w y tei-pc) que caen en la misma caja. */
+  /* ¿Va el signo justo después de un hueco del impreso (<space>)? */
+  function precededBySpace(col, el) {
+    var toks = Array.prototype.slice.call(col.querySelectorAll('.tei-w, .tei-space, .tei-pc'));
+    var i = toks.indexOf(el);
+    return i > 0 && toks[i - 1].classList.contains('tei-space');
+  }
+
   function ownerWordOfPc(pcEl, col) {
     var lb = pcEl.dataset.lb;
     var toks = Array.from(col.querySelectorAll(
       '.tei-w[data-lb="' + lb + '"],.tei-pc[data-lb="' + lb + '"]'));
     var i = toks.indexOf(pcEl);
+    if (precededBySpace(col, pcEl)) return null;   /* tras un hueco: signo suelto */
     var opening = /^[\[\(]$/.test((pcEl.textContent || '').trim());
     var step = opening ? 1 : -1;            /* [ ( → siguiente; resto → anterior */
     for (var j = i + step; j >= 0 && j < toks.length; j += step)
@@ -1136,6 +1144,66 @@
       var w = t.classList.contains('tei-w') ? t : ownerWordOfPc(t, col);
       if (w && findTessWord(line, w, toks) === target) t.classList.add('box-active');
     });
+  }
+
+  /* ── Huecos del impreso (<space>) y puntuación suelta tras un hueco ── */
+  function drawBbox(colId, r) {
+    document.querySelectorAll('.facs-panel[data-col-id="' + colId + '"]').forEach(function (panel) {
+      var canvas = panel.querySelector('.facs-canvas');
+      var ctx = canvas.getContext('2d');
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      var sx = canvas._sx || 1, sy = canvas._sy || 1;
+      ctx.fillStyle = 'rgba(186,117,23,0.22)';
+      ctx.fillRect(r.x*sx-2, r.y*sy-2, r.w*sx+4, r.h*sy+4);
+      ctx.strokeStyle = '#BA7517';
+      ctx.lineWidth = 1.5;
+      ctx.strokeRect(r.x*sx-2, r.y*sy-2, r.w*sx+4, r.h*sy+4);
+    });
+  }
+
+  /* Caja (en las coordenadas) de la última palabra anterior a el */
+  function gapContext(col, colId, el) {
+    var data = cache[colId];
+    if (!data || !data.lines) return null;
+    var toks = Array.prototype.slice.call(col.querySelectorAll('.tei-w, .tei-space, .tei-pc'));
+    var i = toks.indexOf(el), pw = null;
+    for (var k = i - 1; k >= 0; k--) {
+      if (toks[k].classList.contains('tei-w')) { pw = toks[k]; break; }
+    }
+    if (!pw) return null;
+    var line = data.lines[String(parseInt(pw.dataset.lb, 10))];
+    if (!line || !line.words) return null;
+    var c = pw.cloneNode(true), t = c.querySelector('.tooltip');
+    if (t) t.remove();
+    var vis = normAdv(c.textContent.replace(/\s+/g, ' ').trim());
+    for (var j = line.words.length - 1; j >= 0; j--) {
+      if (normAdv(line.words[j].text) === vis) return { line: line, idx: j };
+    }
+    return null;
+  }
+
+  /* Hueco: la zona vacía entre la palabra anterior y la siguiente */
+  function drawGap(col, colId, spEl) {
+    var g = gapContext(col, colId, spEl);
+    if (!g) return false;
+    var a = g.line.words[g.idx].bbox, nx = g.line.words[g.idx + 1];
+    var x = a.x + a.w;
+    var w = nx ? nx.bbox.x - x : Math.round(a.w / 2);
+    drawBbox(colId, { x: x, y: a.y, w: Math.max(w, 4), h: a.h });
+    return true;
+  }
+
+  /* Puntuación precedida de un hueco: usa su propia caja, si la tiene */
+  function drawFreePc(col, colId, pcEl) {
+    var prev = pcEl.previousElementSibling;
+    while (prev && prev.classList.contains('tooltip')) prev = prev.previousElementSibling;
+    if (!prev || !prev.classList.contains('tei-space')) return false;
+    var g = gapContext(col, colId, pcEl);
+    if (!g) return false;
+    var nx = g.line.words[g.idx + 1];
+    if (!nx || nx.text.trim() !== pcEl.textContent.trim()) return false;
+    drawBbox(colId, nx.bbox);
+    return true;
   }
 
   function wireColumns() {
@@ -1167,12 +1235,18 @@
       /* Puntuación: delega en la palabra de su misma caja */
       col.querySelectorAll('.tei-pc').forEach(function (pcEl) {
         pcEl.addEventListener('mouseenter', function () {
+          if (drawFreePc(col, colId, pcEl)) { clearBox(col); pcEl.classList.add('box-active'); return; }
           var w = ownerWordOfPc(pcEl, col);
           if (w) w.dispatchEvent(new Event('mouseenter'));
         });
         pcEl.addEventListener('mouseleave', function () {
           clearBox(col); clearCanvas(colId);
         });
+      });
+
+      col.querySelectorAll('.tei-space').forEach(function (spEl) {
+        spEl.addEventListener('mouseenter', function () { clearBox(col); spEl.classList.add('box-active'); drawGap(col, colId, spEl); });
+        spEl.addEventListener('mouseleave', function () { clearBox(col); clearCanvas(colId); });
       });
 
       col.addEventListener('mouseleave', function () { clearBox(col); clearCanvas(colId); });

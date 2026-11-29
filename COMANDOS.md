@@ -163,7 +163,7 @@ Después, el commit (sección 7).
 | `{sic\|corr}` | errata del impresor (forma impresa \| corrección) | `{inconſnltus\|inconsultus}` |
 | `{sic\|}` | error probable sin corrección | |
 | `{_}` / `{_N}` | hueco en blanco significativo del impreso | `dist. {_3}` |
-| `[-palabra]` | s redonda en medio de palabra (excepción a la regla) | `[-iust.]iust.` |
+| `[-palabra]` | s redonda en medio de palabra (excepción a la regla) | `[-iust.]iust.` | El punto va dentro de la marca solo si es abreviatura (`[-dist.]dist.`), no si es puntuación (`[-pestis]pestis.`).
 | `[+palabra]` | forzar la s larga | |
 | `[=forma]` | forma diplomática exacta (evita ligaduras automáticas) | `[=poeta]poeta` |
 | `%lg\|…%` | palabra en otra lengua | |
