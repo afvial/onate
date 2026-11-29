@@ -966,7 +966,7 @@
           <pc type="other">.</pc>
         </bibl>
         <bibl>
-          <w lemma="Petrus" lemmaRef="lila:18207" pos="PROPN" msd="Case=Nom|Gender=Masc|Number=Sing" n="30" head="79" deprel="nsubj">Petrus</w>
+          <w lemma="Petrus" lemmaRef="lila:18207" pos="PROPN" msd="Case=Nom|Gender=Masc|Number=Sing" n="30" head="2" deprel="conj">Petrus</w>
           <pc type="other">.</pc>
           <lb n="37"/>
           <choice>
@@ -1227,7 +1227,7 @@
               <w>n.</w>
             </abbr>
             <expan>
-              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="73" head="30" deprel="obl">numero</w>
+              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="73" head="30" deprel="conj">numero</w>
             </expan>
           </choice>
           <w lemma="6" pos="NUM" n="74" head="73" deprel="nummod">6</w>
@@ -1239,7 +1239,7 @@
               <w>Mol.</w>
             </abbr>
             <expan>
-              <w lemma="Molina" pos="PROPN" msd="Case=Nom|Gender=Masc|Number=Sing" manual="1" n="75" head="76" deprel="nmod">Molina</w>
+              <w lemma="Molina" pos="PROPN" msd="Case=Nom|Gender=Masc|Number=Sing" manual="1" n="75" head="76" deprel="amod">Molina</w>
             </expan>
           </choice>
           <lb n="41"/>
@@ -1260,7 +1260,21 @@
           </choice>
           <w lemma="348" pos="NUM" n="77" head="76" deprel="amod">348</w>
           <pc type="other">.</pc>
-          <w lemma="uers" pos="ADJ" msd="Case=Nom|Gender=Fem|Number=Sing" n="78" head="76" deprel="amod">vers</w>
+          <choice>
+            <abbr>
+              <choice>
+                <orig>
+                  <w>verſ</w>
+                </orig>
+                <reg>
+                  <w>vers</w>
+                </reg>
+              </choice>
+            </abbr>
+            <expan>
+              <w lemma="versiculus" lemmaRef="lila:129931" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="78" head="79" deprel="obl">versiculo</w>
+            </expan>
+          </choice>
           <choice>
             <orig>
               <w lemma="obseruo" lemmaRef="lila:114414" pos="VERB" msd="Aspect=Imp|Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act" n="79" head="0" deprel="ROOT">obſerua</w>
@@ -1269,7 +1283,7 @@
               <w lemma="obseruo" lemmaRef="lila:114414" pos="VERB" msd="Aspect=Imp|Mood=Imp|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act" n="79" head="0" deprel="ROOT">obserua</w>
             </reg>
           </choice>
-          <w lemma="tamen" lemmaRef="lila:127607" pos="ADV" n="80" head="79" deprel="advmod">tamen</w>
+          <w lemma="tamen" lemmaRef="lila:127607" pos="ADV" n="80" head="79" deprel="discourse">tamen</w>
           <pc type="other">.</pc>
         </bibl>
         <bibl>
@@ -1288,7 +1302,7 @@
               <w>lib.</w>
             </abbr>
             <expan>
-              <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="83" head="81" deprel="orphan">libro</w>
+              <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="83" head="79" deprel="obl">libro</w>
             </expan>
           </choice>
           <w lemma="3" pos="NUM" n="84" head="83" deprel="nummod">3</w>
@@ -1320,7 +1334,7 @@
               <w>Manuel.</w>
             </abbr>
             <expan>
-              <w lemma="Manuel" lemmaRef="lila:13355" pos="PROPN" msd="Case=Nom|Gender=Masc|Number=Sing" n="89" head="83" deprel="conj">Manuel</w>
+              <w lemma="Manuel" lemmaRef="lila:13355" pos="PROPN" msd="Case=Nom|Gender=Masc|Number=Sing" n="89" head="83" deprel="nmod">Manuel</w>
             </expan>
           </choice>
           <choice>
@@ -1335,7 +1349,7 @@
               </choice>
             </abbr>
             <expan>
-              <w lemma="summus" lemmaRef="lila:126705" pos="ADJ" msd="Case=Nom|Gender=Fem|Number=Sing" n="90" head="83" deprel="amod">summa</w>
+              <w lemma="summa" lemmaRef="lila:126706" pos="NOUN" msd="Case=Nom|Gender=Fem|Number=Sing" manual="1" n="90" head="91" deprel="nmod">Summa</w>
             </expan>
           </choice>
           <choice>
@@ -1343,18 +1357,18 @@
               <w>cap.</w>
             </abbr>
             <expan>
-              <w lemma="capitulum" lemmaRef="lila:92713" pos="NOUN" msd="Case=Abl|Gender=Neut|Number=Sing" n="91" head="83" deprel="conj">capitulo</w>
+              <w lemma="capitulum" lemmaRef="lila:92713" pos="NOUN" msd="Case=Abl|Gender=Neut|Number=Sing" n="91" head="92" deprel="obl">capitulo</w>
             </expan>
           </choice>
           <lb n="43"/>
-          <w lemma="173" pos="NUM" n="92" head="91" deprel="nummod">173</w>
+          <w lemma="173" pos="NUM" n="92" head="79" deprel="conj">173</w>
           <pc type="other">.</pc>
           <choice>
             <abbr>
               <w>n.</w>
             </abbr>
             <expan>
-              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="93" head="91" deprel="nmod">numero</w>
+              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="93" head="92" deprel="obl">numero</w>
             </expan>
           </choice>
           <w lemma="4" pos="NUM" n="94" head="93" deprel="nummod">4</w>
@@ -1364,10 +1378,10 @@
               <w>conc.</w>
             </abbr>
             <expan>
-              <w lemma="conclusio" lemmaRef="lila:95546" pos="NOUN" msd="Case=Nom|Gender=Fem|Number=Sing" n="95" head="79" deprel="obj">conclusio</w>
+              <w lemma="conclusio" lemmaRef="lila:95546" pos="NOUN" msd="Case=Nom|Gender=Fem|Number=Sing" n="95" head="79" deprel="conj">conclusio</w>
             </expan>
           </choice>
-          <w lemma="4" pos="NUM" n="96" head="95" deprel="nummod">4</w>
+          <w lemma="4" pos="NUM" n="96" head="79" deprel="punct">4</w>
           <pc type="other">.</pc>
         </bibl>
       </hi>
