@@ -109,7 +109,7 @@
           span.tei-w:hover { background-color: #fbd9b5; border-radius: 2px; border-bottom: 1px dotted #7a9abf; }
           span.tei-place { border-bottom: 1px dotted #2e7d32; }
           a.place-link { font-size: 0.7em; vertical-align: super; color: #2e7d32; text-decoration: none; margin-left: 1px; }
-          span.tei-space { display: inline-block; border-bottom: 1px dotted #999; height: 0.9em; vertical-align: baseline; cursor: help; }
+          span.tei-space { display: inline-block; border-bottom: 1px dotted #999; height: 0.9em; vertical-align: baseline; cursor: default; }
 
           span.tei-w[data-pos="VERB"]  { color: #1a4a8a; }
           span.tei-w[data-pos="NOUN"]  { color: #222; }
@@ -376,7 +376,7 @@
           }
         
           /* Texto: comportamiento base (hover oración y palabra desde CSS base) */
-          .tei-w.box-active, .tei-pc.box-active { background-color: #fbd9b5; border-radius: 2px; }
+          .tei-w.box-active, .tei-pc.box-active, .tei-space.box-active { background-color: #fbd9b5; border-radius: 2px; }
 
           /* Layout */
           .columns { display: block; }
@@ -485,9 +485,9 @@
 <h2>Disputatio LXIII</h2>
 <p class="nav-links"><a class="nav-btn" href="concordancia.html">Concordancia</a><a class="nav-btn" href="disp63_trad.html">Traducción</a><a class="nav-btn" href="oracion.html">Análisis por oración</a></p>
 <div class="stats">
-          Palabras: 20359 ·
-          Oraciones: 456 ·
-          Párrafos: 120</div>
+          Palabras: 20354 ·
+          Oraciones: 474 ·
+          Párrafos: 121</div>
 <div class="page-sep"><span class="page-sep-label">Página 33</span></div>
 <div class="columns single-col"><div class="col-wrap">
 <div class="col" data-col-id="pg_63_33_unica">
@@ -231981,7 +231981,7 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Act</td>
 </tr>
-</table></span>vendentis</span>⁠<span class="tei-pc">.</span><br><span class="lb-num lb-5">40</span><span class="tei-w" data-lemma="ad" data-pos="ADP" data-msd=""><span class="tooltip"><table>
+</table></span>vendentis</span><br><span class="lb-num lb-5">40</span><span class="tei-w" data-lemma="ad" data-pos="ADP" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/87344">ad</a></td>
@@ -281534,7 +281534,8 @@
 <div class="col-wrap">
 <div class="col" data-col-id="pg_63_53_izq">
 <div class="col-label">Col. izq.</div>
-<span class="tei-p tei-p-first"><span class="tei-s s-part" data-sid="s_29_I" data-next="s_29_F" data-prev="s_28_I"><br><span class="lb-num">1</span><span class="tei-w tei-choice-reg" data-lemma="interdum" data-pos="ADV" data-msd="" data-wpair="wp_28"><span class="tooltip"><table>
+<div class="tei-summarium"><ol class="tei-list">
+<li class="tei-item"><span class="tei-item-body"><span class="tei-s s-part" data-sid="s_28_F" data-prev="s_28_I"><span class="lb-num">1</span><span class="tei-w tei-choice-reg" data-lemma="interdum" data-pos="ADV" data-msd="" data-wpair="wp_28"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/108451">interdum</a></td>
@@ -281635,16 +281636,9 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Act</td>
 </tr>
-</table></span>contingunt</span>⁠<span class="tei-pc">.</span><br><span class="lb-num">2</span><span class="tei-w" data-lemma="106" data-pos="NUM" data-msd=""><span class="tooltip"><table>
-<tr>
-<td class="tip-key">lemma</td>
-<td class="tip-lemma">106</td>
-</tr>
-<tr>
-<td class="tip-key">POS</td>
-<td class="tip-pos">NUM</td>
-</tr>
-</table></span>106</span> <span class="tei-w" data-lemma="secundus" data-pos="ADJ" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>contingunt</span>⁠<span class="tei-pc">.</span> </span> </span></li>
+<li class="tei-item">
+<span class="tei-label">106</span><span class="tei-item-body"><span class="tei-s"><span class="lb-num">2</span><span class="tei-hi-italic"><span class="tei-w" data-lemma="secundus" data-pos="ADJ" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/127502">secundus</a></td>
@@ -281686,7 +281680,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>modus</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="per" data-pos="ADP" data-msd=""><span class="tooltip"><table>
+</table></span>modus</span></span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="per" data-pos="ADP" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/116569">per</a></td>
@@ -281695,18 +281689,14 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADP</td>
 </tr>
-</table></span>per</span> <span class="tei-w" data-lemma="proxeneta" data-pos="VERB" data-msd="Aspect=Perf|Case=Acc|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass"><span class="tooltip"><table>
+</table></span>per</span> <span class="tei-w" data-lemma="proxeneta" data-pos="NOUN" data-msd="Case=Acc|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">proxeneta</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/120214">proxeneta</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">VERB</td>
-</tr>
-<tr>
-<td class="tip-key">Aspect</td>
-<td class="tip-val">Perf</td>
+<td class="tip-pos">NOUN</td>
 </tr>
 <tr>
 <td class="tip-key">Case</td>
@@ -281721,17 +281711,13 @@
 <td class="tip-val">Plur</td>
 </tr>
 <tr>
-<td class="tip-key">VerbForm</td>
-<td class="tip-val">Part</td>
+<td class="tip-key">nota</td>
+<td class="tip-val">lemma/pos editado manualmente</td>
 </tr>
-<tr>
-<td class="tip-key">Voice</td>
-<td class="tip-val">Pass</td>
-</tr>
-</table></span>proxenetas</span><br><span class="lb-num">3</span><span class="tei-w" data-lemma="offero" data-pos="VERB" data-msd="Aspect=Prosp|Case=Gen|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass"><span class="tooltip"><table>
+</table></span>proxenetas</span><br><span class="lb-num">3</span><span class="tei-item-cont"> </span><span class="tei-w" data-lemma="offero" data-pos="VERB" data-msd="Aspect=Prosp|Case=Gen|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">offero</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/114795">offero</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -281761,10 +281747,10 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Pass</td>
 </tr>
-</table></span>offerendi</span> <span class="tei-w" data-lemma="merces" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
+</table></span>offerendi</span> <span class="tei-w" data-lemma="merx" data-pos="NOUN" data-msd="Case=Acc|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/112100">merces</a></td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/112157">merx</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -281772,7 +281758,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Nom</td>
+<td class="tip-val">Acc</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -281780,18 +281766,12 @@
 </tr>
 <tr>
 <td class="tip-key">Number</td>
-<td class="tip-val">Sing</td>
+<td class="tip-val">Plur</td>
 </tr>
-</table></span>merces</span>⁠<span class="tei-pc">.</span><br><span class="lb-num">4</span><span class="tei-w" data-lemma="107" data-pos="NUM" data-msd=""><span class="tooltip"><table>
-<tr>
-<td class="tip-key">lemma</td>
-<td class="tip-lemma">107</td>
-</tr>
-<tr>
-<td class="tip-key">POS</td>
-<td class="tip-pos">NUM</td>
-</tr>
-</table></span>107</span> <span class="tei-w" data-lemma="tertius" data-pos="ADJ" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>merces</span>⁠<span class="tei-pc">.</span> </span> </span>
+</li>
+<li class="tei-item">
+<span class="tei-label">107</span><span class="tei-item-body"><span class="tei-s"><span class="lb-num">4</span><span class="tei-hi-italic"><span class="tei-w" data-lemma="tertius" data-pos="ADJ" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/127957">tertius</a></td>
@@ -281833,7 +281813,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>modus</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="qui" data-pos="PRON" data-msd="Case=Nom|Gender=Neut|Number=Sing"><span class="tooltip"><table>
+</table></span>modus</span></span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="qui" data-pos="PRON" data-msd="Case=Nom|Gender=Neut|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/121354">qui</a></td>
@@ -281896,7 +281876,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADP</td>
 </tr>
-</table></span>à</span><br><span class="lb-num lb-5">5</span><span class="tei-w" data-lemma="mercator" data-pos="NOUN" data-msd="Case=Abl|Gender=Masc|Number=Plur"><span class="tooltip"><table>
+</table></span>à</span><br><span class="lb-num lb-5">5</span><span class="tei-item-cont"> </span><span class="tei-w" data-lemma="mercator" data-pos="NOUN" data-msd="Case=Abl|Gender=Masc|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/112091">mercator</a></td>
@@ -281954,13 +281934,13 @@
 <tr>
 <td class="tip-key">reg</td>
 <td class="tip-expan">
-          suis
-        </td>
+              suis
+            </td>
 </tr>
 </table></span>ſuis</span> <span class="tei-w" data-lemma="domus" data-pos="NOUN" data-msd="Case=Abl|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">domus</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/100071">domus</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -281978,7 +281958,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
 </tr>
-</table></span>domibus</span><br><span class="lb-num">6</span><span class="tei-w tei-choice-reg" data-lemma="cresco" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"><span class="tooltip"><table>
+</table></span>domibus</span><br><span class="lb-num">6</span><span class="tei-item-cont"> </span><span class="tei-w tei-choice-reg" data-lemma="cresco" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/96925">cresco</a></td>
@@ -282018,8 +281998,8 @@
 <tr>
 <td class="tip-key">reg</td>
 <td class="tip-expan">
-          crescit
-        </td>
+              crescit
+            </td>
 </tr>
 </table></span>creſcit</span> <span class="tei-w" data-lemma="in" data-pos="ADP" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -282051,27 +282031,21 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>pretio</span>⁠<span class="tei-pc">.</span><br><span class="lb-num">7</span><span class="tei-w" data-lemma="108" data-pos="NUM" data-msd=""><span class="tooltip"><table>
+</table></span>pretio</span>⁠<span class="tei-pc">.</span> </span> </span>
+</li>
+<li class="tei-item">
+<span class="tei-label">108</span><span class="tei-item-body"><span class="tei-s"><span class="lb-num">7</span><span class="tei-w tei-choice-reg" data-lemma="despectus" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">108</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/100413">despectus</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">NUM</td>
-</tr>
-</table></span>108</span> <span class="tei-w tei-choice-reg" data-lemma="Despectus" data-pos="PROPN" data-msd="Case=Abl|Gender=Fem|Number=Sing"><span class="tooltip"><table>
-<tr>
-<td class="tip-key">lemma</td>
-<td class="tip-lemma">Despectus</td>
-</tr>
-<tr>
-<td class="tip-key">POS</td>
-<td class="tip-pos">PROPN</td>
+<td class="tip-pos">NOUN</td>
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Abl</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -282082,10 +282056,14 @@
 <td class="tip-val">Sing</td>
 </tr>
 <tr>
+<td class="tip-key">nota</td>
+<td class="tip-val">lemma/pos editado manualmente</td>
+</tr>
+<tr>
 <td class="tip-key">reg</td>
 <td class="tip-expan">
-          Despectu
-        </td>
+              Despectu
+            </td>
 </tr>
 </table></span>Deſpectu</span> <span class="tei-w" data-lemma="tantum" data-pos="DET" data-msd="Case=Acc|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
@@ -282150,7 +282128,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>modi</span><br><span class="lb-num">8</span><span class="tei-w" data-lemma="uendo" data-pos="VERB" data-msd="Aspect=Prosp|Case=Gen|Number=Sing|VerbForm=Ger|Voice=Pass"><span class="tooltip"><table>
+</table></span>modi</span><br><span class="lb-num">8</span><span class="tei-item-cont"> </span><span class="tei-w" data-lemma="uendo" data-pos="VERB" data-msd="Aspect=Prosp|Case=Gen|Gender=Masc|Number=Sing|VerbForm=Gdv|Voice=Pass"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/129757">uendo</a></td>
@@ -282168,27 +282146,25 @@
 <td class="tip-val">Gen</td>
 </tr>
 <tr>
+<td class="tip-key">Gender</td>
+<td class="tip-val">Masc</td>
+</tr>
+<tr>
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
 <tr>
 <td class="tip-key">VerbForm</td>
-<td class="tip-val">Ger</td>
+<td class="tip-val">Gdv</td>
 </tr>
 <tr>
 <td class="tip-key">Voice</td>
 <td class="tip-val">Pass</td>
 </tr>
-</table></span>vendendi</span>⁠<span class="tei-pc">.</span><br><span class="lb-num">9</span><span class="tei-w" data-lemma="109" data-pos="NUM" data-msd=""><span class="tooltip"><table>
-<tr>
-<td class="tip-key">lemma</td>
-<td class="tip-lemma">109</td>
-</tr>
-<tr>
-<td class="tip-key">POS</td>
-<td class="tip-pos">NUM</td>
-</tr>
-</table></span>109</span> <span class="tei-w" data-lemma="cum" data-pos="SCONJ" data-msd=""><span class="tooltip"><table>
+</table></span>vendendi</span>⁠<span class="tei-pc">.</span> </span> </span>
+</li>
+<li class="tei-item">
+<span class="tei-label">109</span><span class="tei-item-body"><span class="tei-s"><span class="lb-num">9</span><span class="tei-w" data-lemma="cum" data-pos="SCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/97202">cum</a></td>
@@ -282206,7 +282182,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADV</td>
 </tr>
-</table></span>minutatim</span> <span class="tei-w" data-lemma="merx" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Plur"><span class="tooltip"><table>
+</table></span>minutatim</span> <span class="tei-w" data-lemma="merx" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/112157">merx</a></td>
@@ -282225,7 +282201,7 @@
 </tr>
 <tr>
 <td class="tip-key">Number</td>
-<td class="tip-val">Plur</td>
+<td class="tip-val">Sing</td>
 </tr>
 </table></span>merces</span> <span class="tei-w" data-lemma="uendo" data-pos="VERB" data-msd="Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass"><span class="tooltip"><table>
 <tr>
@@ -282260,7 +282236,7 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Pass</td>
 </tr>
-</table></span>venduntur</span>⁠<span class="tei-pc">.</span><br><span class="lb-num lb-5">10</span><span class="tei-w tei-choice-reg" data-lemma="cresco" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"><span class="tooltip"><table>
+</table></span>venduntur</span><br><span class="lb-num lb-5">10</span><span class="tei-item-cont"> </span><span class="tei-w tei-choice-reg" data-lemma="cresco" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/96925">cresco</a></td>
@@ -282300,8 +282276,8 @@
 <tr>
 <td class="tip-key">reg</td>
 <td class="tip-expan">
-          crescit
-        </td>
+              crescit
+            </td>
 </tr>
 </table></span>creſcit</span> <span class="tei-w" data-lemma="pretium" data-pos="NOUN" data-msd="Case=Nom|Gender=Neut|Number=Sing"><span class="tooltip"><table>
 <tr>
@@ -282324,14 +282300,14 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>pretium</span> <span class="tei-w" data-lemma="Regaton" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Plur"><span class="tooltip"><table>
+</table></span>pretium</span> <span class="tei-w" data-lemma="regato" data-pos="NOUN" data-msd="Case=Nom|Gender=Masc|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">Regaton</td>
+<td class="tip-lemma">regato</td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">PROPN</td>
+<td class="tip-pos">NOUN</td>
 </tr>
 <tr>
 <td class="tip-key">Case</td>
@@ -282344,6 +282320,10 @@
 <tr>
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
+</tr>
+<tr>
+<td class="tip-key">nota</td>
+<td class="tip-val">lemma/pos editado manualmente</td>
 </tr>
 </table></span>Regatones</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="quis" data-pos="PRON" data-msd="Case=Nom|Gender=Masc|Number=Plur"><span class="tooltip"><table>
 <tr>
@@ -282366,7 +282346,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
 </tr>
-</table></span>qui</span><br><span class="lb-num">11</span><span class="tei-w tei-choice-reg" data-lemma="sum" data-pos="AUX" data-msd="Aspect=Imp|Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"><span class="tooltip"><table>
+</table></span>qui</span><br><span class="lb-num">11</span><span class="tei-item-cont"> </span><span class="tei-w tei-choice-reg" data-lemma="sum" data-pos="AUX" data-msd="Aspect=Imp|Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/126689">sum</a></td>
@@ -282402,19 +282382,13 @@
 <tr>
 <td class="tip-key">reg</td>
 <td class="tip-expan">
-          sint
-        </td>
+              sint
+            </td>
 </tr>
-</table></span>ſint</span><br><span class="lb-num">12</span><span class="tei-w" data-lemma="110" data-pos="NUM" data-msd=""><span class="tooltip"><table>
-<tr>
-<td class="tip-key">lemma</td>
-<td class="tip-lemma">110</td>
-</tr>
-<tr>
-<td class="tip-key">POS</td>
-<td class="tip-pos">NUM</td>
-</tr>
-</table></span>110</span> <span class="tei-w" data-lemma="cum" data-pos="SCONJ" data-msd=""><span class="tooltip"><table>
+</table></span>ſint</span> </span> </span>
+</li>
+<li class="tei-item">
+<span class="tei-label">110</span><span class="tei-item-body"><span class="tei-s"><span class="lb-num">12</span><span class="tei-w" data-lemma="cum" data-pos="SCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/97202">cum</a></td>
@@ -282459,7 +282433,7 @@
 </table></span>venditur</span> <span class="tei-w" data-lemma="intrudo" data-pos="VERB" data-msd="Case=Abl|VerbForm=Ger"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">intrudo</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/156557">intrudo</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -282494,7 +282468,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
 </tr>
-</table></span>merces</span>⁠<span class="tei-pc">,</span><br><span class="lb-num">13</span><span class="tei-w tei-choice-expan" data-lemma="et" data-pos="CCONJ" data-msd=""><span class="tooltip"><table>
+</table></span>merces</span>⁠<span class="tei-pc">,</span><br><span class="lb-num">13</span><span class="tei-item-cont"> </span><span class="tei-w tei-choice-expan" data-lemma="et" data-pos="CCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/101542">et</a></td>
@@ -282506,8 +282480,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          et
-        </td>
+              et
+            </td>
 </tr>
 </table></span>&amp;</span> <span class="tei-w" data-lemma="rogo" data-pos="VERB" data-msd="Aspect=Prosp|Case=Abl|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass"><span class="tooltip"><table>
 <tr>
@@ -282567,16 +282541,10 @@
 <td class="tip-key">nota</td>
 <td class="tip-val">lemma/pos editado manualmente</td>
 </tr>
-</table></span>emptores</span>⁠<span class="tei-pc">.</span><br><span class="lb-num">14</span><span class="tei-w" data-lemma="111" data-pos="NUM" data-msd=""><span class="tooltip"><table>
-<tr>
-<td class="tip-key">lemma</td>
-<td class="tip-lemma">111</td>
-</tr>
-<tr>
-<td class="tip-key">POS</td>
-<td class="tip-pos">NUM</td>
-</tr>
-</table></span>111</span> <span class="tei-w" data-lemma="quidam" data-pos="DET" data-msd="Case=Nom|Gender=Masc|Number=Plur"><span class="tooltip"><table>
+</table></span>emptores</span>⁠<span class="tei-pc">.</span> </span> </span>
+</li>
+<li class="tei-item">
+<span class="tei-label">111</span><span class="tei-item-body"><span class="tei-s"><span class="lb-num">14</span><span class="tei-w" data-lemma="quidam" data-pos="DET" data-msd="Case=Nom|Gender=Masc|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/121313">quidam</a></td>
@@ -282685,7 +282653,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>titulo</span> <span class="tei-w" data-lemma="tertius" data-pos="ADJ" data-msd="Case=Acc|Gender=Fem|Number=Sing"><span class="tooltip"><table>
+</table></span>titulo</span> <span class="tei-w tei-choice-expan" data-lemma="tertius" data-pos="ADJ" data-msd="Case=Acc|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/127957">tertius</a></td>
@@ -282706,7 +282674,13 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>tertiam</span><br><span class="lb-num lb-5">15</span><span class="tei-w" data-lemma="pars" data-pos="NOUN" data-msd="Case=Acc|Gender=Fem|Number=Sing"><span class="tooltip"><table>
+<tr>
+<td class="tip-key">expan</td>
+<td class="tip-expan">
+              tertiam
+            </td>
+</tr>
+</table></span>tertiā</span><br><span class="lb-num lb-5">15</span><span class="tei-item-cont"> </span><span class="tei-w" data-lemma="pars" data-pos="NOUN" data-msd="Case=Acc|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/116084">pars</a></td>
@@ -282764,10 +282738,10 @@
 <tr>
 <td class="tip-key">reg</td>
 <td class="tip-expan">
-          esse
-        </td>
+              esse
+            </td>
 </tr>
-</table></span>eſſe</span> <span class="tei-w" data-lemma="minuo" data-pos="VERB" data-msd="Case=Acc|Gender=Fem|Number=Sing|VerbForm=Gdv"><span class="tooltip"><table>
+</table></span>eſſe</span> <span class="tei-w" data-lemma="minuo" data-pos="VERB" data-msd="Aspect=Prosp|Case=Acc|Gender=Fem|Number=Sing|VerbForm=Gdv|Voice=Pass"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/112408">minuo</a></td>
@@ -282775,6 +282749,10 @@
 <tr>
 <td class="tip-key">POS</td>
 <td class="tip-pos">VERB</td>
+</tr>
+<tr>
+<td class="tip-key">Aspect</td>
+<td class="tip-val">Prosp</td>
 </tr>
 <tr>
 <td class="tip-key">Case</td>
@@ -282792,23 +282770,21 @@
 <td class="tip-key">VerbForm</td>
 <td class="tip-val">Gdv</td>
 </tr>
-</table></span>minuendam</span>⁠<span class="tei-pc">.</span><br><span class="lb-num">16</span><span class="tei-w" data-lemma="112" data-pos="NUM" data-msd=""><span class="tooltip"><table>
+<tr>
+<td class="tip-key">Voice</td>
+<td class="tip-val">Pass</td>
+</tr>
+</table></span>minuendam</span>⁠<span class="tei-pc">.</span> </span> </span>
+</li>
+<li class="tei-item">
+<span class="tei-label">112</span><span class="tei-item-body"><span class="tei-s"><span class="lb-num">16</span><span class="tei-hi-italic"><span class="tei-w" data-lemma="sextus" data-pos="ADJ" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">112</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/124672">sextus</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">NUM</td>
-</tr>
-</table></span>112</span> <span class="tei-w" data-lemma="Sextus" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
-<tr>
-<td class="tip-key">lemma</td>
-<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/21508">Sextus</a></td>
-</tr>
-<tr>
-<td class="tip-key">POS</td>
-<td class="tip-pos">PROPN</td>
+<td class="tip-pos">ADJ</td>
 </tr>
 <tr>
 <td class="tip-key">Case</td>
@@ -282843,7 +282819,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>modus</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="in" data-pos="ADP" data-msd=""><span class="tooltip"><table>
+</table></span>modus</span></span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="in" data-pos="ADP" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/106748">in</a></td>
@@ -282873,10 +282849,10 @@
 <td class="tip-key">nota</td>
 <td class="tip-val">lemma/pos editado manualmente</td>
 </tr>
-</table></span>fine</span> <span class="tei-w" data-lemma="nundina" data-pos="NOUN" data-msd="Case=Gen|Gender=Fem|Number=Plur"><span class="tooltip"><table>
+</table></span>fine</span> <span class="tei-w tei-choice-expan" data-lemma="nundina" data-pos="NOUN" data-msd="Case=Gen|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">nundina</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/113451">nundina</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -282894,7 +282870,13 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
 </tr>
-</table></span>nundinarum</span><br><span class="lb-num">17</span><span class="tei-w" data-lemma="licet" data-pos="SCONJ" data-msd=""><span class="tooltip"><table>
+<tr>
+<td class="tip-key">expan</td>
+<td class="tip-expan">
+              nundinarum
+            </td>
+</tr>
+</table></span>nundinarū</span><br><span class="lb-num">17</span><span class="tei-item-cont"> </span><span class="tei-w" data-lemma="licet" data-pos="SCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/110432">licet</a></td>
@@ -282945,35 +282927,33 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Act</td>
 </tr>
-</table></span>vendere</span>⁠<span class="tei-pc">.</span><br><span class="lb-num">18</span><span class="tei-w" data-lemma="113" data-pos="NUM" data-msd=""><span class="tooltip"><table>
-<tr>
-<td class="tip-key">lemma</td>
-<td class="tip-lemma">113</td>
-</tr>
-<tr>
-<td class="tip-key">POS</td>
-<td class="tip-pos">NUM</td>
-</tr>
-</table></span>113</span> <span class="tei-w" data-lemma="idem" data-pos="DET" data-msd="Case=Acc|Gender=Neut|Number=Sing"><span class="tooltip"><table>
+</table></span>vendere</span>⁠<span class="tei-pc">.</span> </span> </span>
+</li>
+<li class="tei-item">
+<span class="tei-label">113</span><span class="tei-item-body"><span class="tei-s"><span class="lb-num">18</span><span class="tei-w" data-lemma="idem" data-pos="PRON" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/109082">idem</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">DET</td>
+<td class="tip-pos">PRON</td>
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Acc</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Neut</td>
+<td class="tip-val">Masc</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
+</tr>
+<tr>
+<td class="tip-key">nota</td>
+<td class="tip-val">lemma/pos editado manualmente</td>
 </tr>
 </table></span>Idem</span> <span class="tei-w" data-lemma="in" data-pos="ADP" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -283026,35 +283006,21 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>vrbis</span>⁠<span class="tei-pc">.</span><br><span class="lb-num">19</span><span class="tei-w" data-lemma="114" data-pos="NUM" data-msd=""><span class="tooltip"><table>
-<tr>
-<td class="tip-key">lemma</td>
-<td class="tip-lemma">114</td>
-</tr>
-<tr>
-<td class="tip-key">POS</td>
-<td class="tip-pos">NUM</td>
-</tr>
-</table></span>114</span> <span class="tei-w" data-lemma="idem" data-pos="DET" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>vrbis</span>⁠<span class="tei-pc">.</span> </span> </span>
+</li>
+<li class="tei-item">
+<span class="tei-label">114</span><span class="tei-item-body"><span class="tei-s"><span class="lb-num">19</span><span class="tei-w" data-lemma="idem" data-pos="PRON" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/109082">idem</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">DET</td>
+<td class="tip-pos">PRON</td>
 </tr>
 <tr>
-<td class="tip-key">Case</td>
-<td class="tip-val">Nom</td>
-</tr>
-<tr>
-<td class="tip-key">Gender</td>
-<td class="tip-val">Masc</td>
-</tr>
-<tr>
-<td class="tip-key">Number</td>
-<td class="tip-val">Sing</td>
+<td class="tip-key">nota</td>
+<td class="tip-val">lemma/pos editado manualmente</td>
 </tr>
 </table></span>Idem</span> <span class="tei-w" data-lemma="in" data-pos="ADP" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -283086,7 +283052,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>tempore</span> <span class="tei-w tei-choice-reg" data-lemma="pestis" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
+</table></span>tempore</span> <span class="tei-w" data-lemma="pestis" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/117524">pestis</a></td>
@@ -283107,22 +283073,10 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-<tr>
-<td class="tip-key">reg</td>
-<td class="tip-expan">
-          pestis
-        </td>
-</tr>
-</table></span>peſtis</span>⁠<span class="tei-pc">.</span><br><span class="lb-num lb-5">20</span><span class="tei-w" data-lemma="115" data-pos="NUM" data-msd=""><span class="tooltip"><table>
-<tr>
-<td class="tip-key">lemma</td>
-<td class="tip-lemma">115</td>
-</tr>
-<tr>
-<td class="tip-key">POS</td>
-<td class="tip-pos">NUM</td>
-</tr>
-</table></span>115</span> <span class="tei-w" data-lemma="nonus" data-pos="ADJ" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>pestis</span>⁠<span class="tei-pc">.</span> </span> </span>
+</li>
+<li class="tei-item">
+<span class="tei-label">115</span><span class="tei-item-body"><span class="tei-s"><span class="lb-num lb-5">20</span><span class="tei-hi-italic"><span class="tei-w" data-lemma="nonus" data-pos="ADJ" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/113508">nonus</a></td>
@@ -283164,7 +283118,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>modus</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="quando" data-pos="SCONJ" data-msd=""><span class="tooltip"><table>
+</table></span>modus</span></span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="quando" data-pos="SCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/121084">quando</a></td>
@@ -283210,7 +283164,7 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Pass</td>
 </tr>
-</table></span>emuntur</span><br><span class="lb-num">21</span><span class="tei-w" data-lemma="in" data-pos="ADP" data-msd=""><span class="tooltip"><table>
+</table></span>emuntur</span><br><span class="lb-num">21</span><span class="tei-item-cont"> </span><span class="tei-w" data-lemma="in" data-pos="ADP" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/106748">in</a></td>
@@ -283261,16 +283215,10 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>quantitate</span>⁠<span class="tei-pc">.</span><br><span class="lb-num">22</span><span class="tei-w" data-lemma="116" data-pos="NUM" data-msd=""><span class="tooltip"><table>
-<tr>
-<td class="tip-key">lemma</td>
-<td class="tip-lemma">116</td>
-</tr>
-<tr>
-<td class="tip-key">POS</td>
-<td class="tip-pos">NUM</td>
-</tr>
-</table></span>116</span> <span class="tei-w" data-lemma="sed" data-pos="CCONJ" data-msd=""><span class="tooltip"><table>
+</table></span>quantitate</span>⁠<span class="tei-pc">.</span> </span> </span>
+</li>
+<li class="tei-item">
+<span class="tei-label">116</span><span class="tei-item-body"><span class="tei-s"><span class="lb-num">22</span><span class="tei-w" data-lemma="sed" data-pos="CCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/123994">sed</a></td>
@@ -283379,7 +283327,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>opinioni</span><br><span class="lb-num">23</span><span class="tei-w" data-lemma="refragor" data-pos="VERB" data-msd="Aspect=Imp|VerbForm=Inf|Voice=Pass"><span class="tooltip"><table>
+</table></span>opinioni</span><br><span class="lb-num">23</span><span class="tei-item-cont"> </span><span class="tei-w" data-lemma="refragor" data-pos="VERB" data-msd="Aspect=Imp|VerbForm=Inf|Voice=Pass"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/122519">refragor</a></td>
@@ -283400,51 +283348,42 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Pass</td>
 </tr>
-</table></span>refragari</span>⁠<span class="tei-pc">.</span><br><span class="lb-num">24</span><span class="tei-w" data-lemma="tx" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Fut|VerbForm=Fin|Voice=Pass"><span class="tooltip"><table>
+</table></span>refragari</span>⁠<span class="tei-pc">.</span> </span> </span>
+</li>
+</ol></div>
+<span class="tei-p tei-p-first"><span class="tei-s"><br><span class="lb-num">24</span><span class="tei-w" data-lemma="ex" data-pos="ADP" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">tx</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/101716">ex</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">VERB</td>
+<td class="tip-pos">ADP</td>
 </tr>
 <tr>
-<td class="tip-key">Aspect</td>
-<td class="tip-val">Imp</td>
+<td class="tip-key">nota</td>
+<td class="tip-val">lemma/pos editado manualmente</td>
+</tr>
+</table></span>EX</span> <span class="tei-w" data-lemma="modus" data-pos="NOUN" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+<tr>
+<td class="tip-key">lemma</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/112553">modus</a></td>
 </tr>
 <tr>
-<td class="tip-key">Mood</td>
-<td class="tip-val">Ind</td>
+<td class="tip-key">POS</td>
+<td class="tip-pos">NOUN</td>
+</tr>
+<tr>
+<td class="tip-key">Case</td>
+<td class="tip-val">Abl</td>
+</tr>
+<tr>
+<td class="tip-key">Gender</td>
+<td class="tip-val">Masc</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
-</tr>
-<tr>
-<td class="tip-key">Person</td>
-<td class="tip-val">2</td>
-</tr>
-<tr>
-<td class="tip-key">Tense</td>
-<td class="tip-val">Fut</td>
-</tr>
-<tr>
-<td class="tip-key">VerbForm</td>
-<td class="tip-val">Fin</td>
-</tr>
-<tr>
-<td class="tip-key">Voice</td>
-<td class="tip-val">Pass</td>
-</tr>
-</table></span>TX</span> <span class="tei-w" data-lemma="modus" data-pos="ADV" data-msd=""><span class="tooltip"><table>
-<tr>
-<td class="tip-key">lemma</td>
-<td class="tip-lemma">modus</td>
-</tr>
-<tr>
-<td class="tip-key">POS</td>
-<td class="tip-pos">ADV</td>
 </tr>
 </table></span>modo</span> <span class="tei-w" data-lemma="uendo" data-pos="VERB" data-msd="Aspect=Prosp|Case=Gen|Number=Sing|VerbForm=Ger|Voice=Pass"><span class="tooltip"><table>
 <tr>
@@ -283502,7 +283441,7 @@
           crescere
         </td>
 </tr>
-</table></span>creſcere</span> <span class="tei-w" data-lemma="pretium" data-pos="NOUN" data-msd="Case=Nom|Gender=Neut|Number=Sing"><span class="tooltip"><table>
+</table></span>creſcere</span> <span class="tei-w tei-choice-expan" data-lemma="pretium" data-pos="NOUN" data-msd="Case=Nom|Gender=Neut|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/119455">pretium</a></td>
@@ -283523,7 +283462,13 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>pretium</span>⁠<span class="tei-pc">,</span><br><span class="lb-num lb-5">25</span><span class="tei-w" data-lemma="uel" data-pos="CCONJ" data-msd=""><span class="tooltip"><table>
+<tr>
+<td class="tip-key">expan</td>
+<td class="tip-expan">
+          pretium
+        </td>
+</tr>
+</table></span>pretiū</span>⁠<span class="tei-pc">,</span><br><span class="lb-num lb-5">25</span><span class="tei-w" data-lemma="uel" data-pos="CCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/129695">uel</a></td>
@@ -283659,10 +283604,10 @@
           scholis
         </td>
 </tr>
-</table></span>ſcholis</span> <span class="tei-w tei-choice-reg" data-lemma="conpertus" data-pos="ADJ" data-msd="Case=Nom|Gender=Masc|Number=Plur"><span class="tooltip"><table>
+</table></span>ſcholis</span> <span class="tei-w tei-choice-expan" data-lemma="compertus" data-pos="ADJ" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/hypolemma/8000">conpertus</a></td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/hypolemma/8000">compertus</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -283674,19 +283619,23 @@
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Masc</td>
+<td class="tip-val">Fem</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
-<td class="tip-val">Plur</td>
+<td class="tip-val">Sing</td>
 </tr>
 <tr>
 <td class="tip-key">reg</td>
+<td class="tip-expan">cōpertissima</td>
+</tr>
+<tr>
+<td class="tip-key">expan</td>
 <td class="tip-expan">
-          conpertissima
+          compertissima
         </td>
 </tr>
-</table></span>con-<br><span class="lb-num lb-break">26</span>pertiſſima</span>⁠<span class="tei-pc">.</span> <span class="tei-w" data-lemma="ita" data-pos="ADV" data-msd=""><span class="tooltip"><table>
+</table></span>cō-<br><span class="lb-num lb-break">26</span>pertiſſima</span>⁠<span class="tei-pc">.</span> </span> <span class="tei-s"><span class="tei-w" data-lemma="ita" data-pos="ADV" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/109126">ita</a></td>
@@ -283704,7 +283653,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">PART</td>
 </tr>
-</table></span>enim</span> <span class="tei-w tei-choice-reg" data-lemma="assero" data-pos="VERB" data-msd="Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"><span class="tooltip"><table>
+</table></span>enim</span> <span class="tei-w tei-choice-reg" data-lemma="assero" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/90321">assero</a></td>
@@ -283712,6 +283661,10 @@
 <tr>
 <td class="tip-key">POS</td>
 <td class="tip-pos">VERB</td>
+</tr>
+<tr>
+<td class="tip-key">Aspect</td>
+<td class="tip-val">Imp</td>
 </tr>
 <tr>
 <td class="tip-key">Mood</td>
@@ -283743,10 +283696,10 @@
           asserunt
         </td>
 </tr>
-</table></span>aſſerunt</span> <span class="tei-w tei-choice-expan" data-lemma="Azor" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>aſſerunt</span> <span class="tei-hi-italic"><span class="tei-cit" id="cit_p53_izq_Azor_InstMor_1"><span class="tei-bibl" data-corresp="#bib_Azor_InstMor"><span class="tooltip cit-tooltip"><span class="ct-author">Ioannes Azorius</span><span class="ct-ids"><a class="ct-link" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/Q3810776">Wikidata</a><a class="ct-link" target="_blank" rel="noopener" href="https://viaf.org/viaf/61889251">VIAF</a></span> · <span class="ct-work">Institutionum Moralium</span></span><span class="tei-author" data-ref="#pers_Azor"><span class="tei-w tei-choice-expan" data-lemma="Azor" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">Azor</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en Wikidata" href="https://www.wikidata.org/wiki/Q3810776">Azor</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -283771,10 +283724,10 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          Azorius
-        </td>
+                  Azorius
+                </td>
 </tr>
-</table></span>Azor.</span> <span class="tei-w tei-choice-expan" data-lemma="liber" data-pos="NOUN" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>Azor.</span> </span><span class="tei-w tei-choice-expan" data-lemma="liber" data-pos="NOUN" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/110382">liber</a></td>
@@ -283798,8 +283751,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          libro
-        </td>
+                libro
+              </td>
 </tr>
 </table></span>lib.</span><br><span class="lb-num">27</span><span class="tei-w" data-lemma="8" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -283834,8 +283787,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          capitulo
-        </td>
+                capitulo
+              </td>
 </tr>
 </table></span>cap.</span> <span class="tei-w" data-lemma="21" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -283870,8 +283823,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          quaestio
-        </td>
+                quaestio
+              </td>
 </tr>
 </table></span>qu.</span> <span class="tei-w" data-lemma="6" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -283914,13 +283867,13 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          versiculo
-        </td>
+                versiculo
+              </td>
 </tr>
 </table></span>verſ.</span> <span class="tei-w" data-lemma="at" data-pos="ADV" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">at</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/87415">at</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -283938,8 +283891,8 @@
 <tr>
 <td class="tip-key">reg</td>
 <td class="tip-expan">
-          si
-        </td>
+                si
+              </td>
 </tr>
 </table></span>ſi</span> <span class="tei-w" data-lemma="quis" data-pos="PRON" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
@@ -283995,10 +283948,10 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Act</td>
 </tr>
-</table></span>roget</span> <span class="tei-w" data-lemma="Reginaldus" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>roget</span> </span></span><span class="tei-cit" id="cit_p53_izq_Reginald_Praxis_2"><span class="tei-bibl" data-corresp="#bib_Reginald_Praxis"><span class="tooltip cit-tooltip"><span class="ct-author">Valerius Reginaldus</span><span class="ct-ids"><a class="ct-link" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/Q7912868">Wikidata</a><a class="ct-link" target="_blank" rel="noopener" href="https://viaf.org/viaf/69866239">VIAF</a></span> · <span class="ct-work">Praxis Fori Poenitentialis</span></span><span class="tei-author" data-ref="#pers_Reginaldus"><span class="tei-w" data-lemma="Reginaldus" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">Reginaldus</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en Wikidata" href="https://www.wikidata.org/wiki/Q7912868">Reginaldus</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -284020,7 +283973,7 @@
 <td class="tip-key">nota</td>
 <td class="tip-val">lemma/pos editado manualmente</td>
 </tr>
-</table></span>Regi-<br><span class="lb-num lb-break">28</span>naldus</span> <span class="tei-w tei-choice-expan" data-lemma="liber" data-pos="NOUN" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>Regi-<br><span class="lb-num lb-break">28</span>naldus</span> </span><span class="tei-w tei-choice-expan" data-lemma="liber" data-pos="NOUN" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/110382">liber</a></td>
@@ -284044,8 +283997,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          libro
-        </td>
+                libro
+              </td>
 </tr>
 </table></span>lib.</span> <span class="tei-w" data-lemma="25" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -284080,8 +284033,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          capitulo
-        </td>
+                capitulo
+              </td>
 </tr>
 </table></span>cap.</span> <span class="tei-w" data-lemma="16" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -284116,8 +284069,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          numero
-        </td>
+                numero
+              </td>
 </tr>
 </table></span>n.</span> <span class="tei-w" data-lemma="278" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -284128,10 +284081,10 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">NUM</td>
 </tr>
-</table></span>278</span>⁠<span class="tei-pc">.</span> <span class="tei-w tei-choice-expan" data-lemma="Caietanus" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>278</span>⁠<span class="tei-pc">.</span> </span></span><span class="tei-cit" id="cit_p53_izq_Caietanus_ST_3"><span class="tei-bibl" data-corresp="#bib_Caietanus_ST"><span class="tooltip cit-tooltip"><span class="ct-author">Thomas de Vio Caietanus</span><span class="ct-ids"><a class="ct-link" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/Q435853">Wikidata</a><a class="ct-link" target="_blank" rel="noopener" href="https://viaf.org/viaf/49196005">VIAF</a></span> · <span class="ct-work">Commentaria in Summam Theologicam</span></span><span class="tei-author" data-ref="#pers_Caietanus"><span class="tei-w tei-choice-expan" data-lemma="Caietanus" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/2005">Caietanus</a></td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en Wikidata" href="https://www.wikidata.org/wiki/Q435853">Caietanus</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -284156,10 +284109,10 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          Caietanus
-        </td>
+                  Caietanus
+                </td>
 </tr>
-</table></span>Caiet.</span> <span class="tei-w" data-lemma="2" data-pos="NUM" data-msd=""><span class="tooltip"><table>
+</table></span>Caiet.</span> </span><span class="tei-w" data-lemma="2" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma">2</td>
@@ -284201,8 +284154,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          quaestio
-        </td>
+                quaestio
+              </td>
 </tr>
 </table></span>qu.</span><br><span class="lb-num">29</span><span class="tei-w" data-lemma="77" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -284237,8 +284190,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          articulo
-        </td>
+                articulo
+              </td>
 </tr>
 </table></span>art.</span> <span class="tei-w" data-lemma="1" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -284261,8 +284214,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          et
-        </td>
+                et
+              </td>
 </tr>
 </table></span>&amp;</span> <span class="tei-w" data-lemma="in" data-pos="ADP" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -284301,8 +284254,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          summa
-        </td>
+                summa
+              </td>
 </tr>
 </table></span>ſum.</span> <span class="tei-w tei-choice-expan" data-lemma="uerbum" data-pos="NOUN" data-msd="Case=Abl|Gender=Neut|Number=Sing"><span class="tooltip"><table>
 <tr>
@@ -284328,8 +284281,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          verbo
-        </td>
+                verbo
+              </td>
 </tr>
 </table></span>verb.</span> <span class="tei-w" data-lemma="emptio" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
@@ -284376,13 +284329,13 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          numero
-        </td>
+                numero
+              </td>
 </tr>
-</table></span>nu.</span><br><span class="lb-num lb-5">30</span><span class="tei-w tei-choice-expan" data-lemma="Medina" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>nu.</span> <span class="tei-space" title="Espacio en blanco en el impreso" style="width:1.2em"></span>⁠<span class="tei-pc">.</span><br><span class="lb-num lb-5">30</span></span></span><span class="tei-cit" id="cit_p53_izq_Medina_Restit_4"><span class="tei-bibl" data-corresp="#bib_Medina_Restit"><span class="tooltip cit-tooltip"><span class="ct-author">Ioannes de Medina</span><span class="ct-ids"><a class="ct-link" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/Q6301292">Wikidata</a><a class="ct-link" target="_blank" rel="noopener" href="https://viaf.org/viaf/59430948">VIAF</a></span> · <span class="ct-work">Codex de Restitutione et Contractibus</span></span><span class="tei-author" data-ref="#pers_Medina"><span class="tei-w tei-choice-expan" data-lemma="Medina" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">Medina</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en Wikidata" href="https://www.wikidata.org/wiki/Q6301292">Medina</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -284407,13 +284360,13 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          Medina
-        </td>
+                  Medina
+                </td>
 </tr>
 </table></span>Medin.</span> <span class="tei-w tei-choice-expan" data-lemma="Codex" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">Codex</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en Wikidata" href="https://www.wikidata.org/wiki/Q6301292">Codex</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -284434,10 +284387,10 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          Codex
-        </td>
+                  Codex
+                </td>
 </tr>
-</table></span>C.</span> <span class="tei-w" data-lemma="de" data-pos="ADP" data-msd=""><span class="tooltip"><table>
+</table></span>C.</span> </span><span class="tei-w" data-lemma="de" data-pos="ADP" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/97932">de</a></td>
@@ -284474,8 +284427,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          restitutione
-        </td>
+                restitutione
+              </td>
 </tr>
 </table></span>reſtitut.</span> <span class="tei-w tei-choice-expan" data-lemma="quaestio" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
@@ -284501,8 +284454,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          quaestio
-        </td>
+                quaestio
+              </td>
 </tr>
 </table></span>q.</span> <span class="tei-w" data-lemma="31" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -284513,10 +284466,10 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">NUM</td>
 </tr>
-</table></span>31</span>⁠<span class="tei-pc">.</span> <span class="tei-w tei-choice-expan" data-lemma="Covarrubias" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>31</span>⁠<span class="tei-pc">.</span> </span></span><span class="tei-cit" id="cit_p53_izq_Covarrubias_Var_5"><span class="tei-bibl" data-corresp="#bib_Covarrubias_Var"><span class="tooltip cit-tooltip"><span class="ct-author">Didacus de Covarrubias y Leyva</span><span class="ct-ids"><a class="ct-link" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/Q1220593">Wikidata</a><a class="ct-link" target="_blank" rel="noopener" href="https://viaf.org/viaf/45099200">VIAF</a></span> · <span class="ct-work">Variarum Resolutionum ex Iure Pontificio, Regio et Caesareo</span></span><span class="tei-author" data-ref="#pers_Covarrubias"><span class="tei-w tei-choice-expan" data-lemma="Covarrubias" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">Covarrubias</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en Wikidata" href="https://www.wikidata.org/wiki/Q1220593">Covarrubias</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -284541,10 +284494,10 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          Covarrubias
-        </td>
+                  Covarrubias
+                </td>
 </tr>
-</table></span>Couar.</span> <span class="tei-w" data-lemma="2" data-pos="NUM" data-msd=""><span class="tooltip"><table>
+</table></span>Couar.</span> </span><span class="tei-w" data-lemma="2" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma">2</td>
@@ -284553,14 +284506,14 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">NUM</td>
 </tr>
-</table></span>2</span>⁠<span class="tei-pc">.</span> <span class="tei-w tei-choice-expan" data-lemma="uarius" data-pos="NOUN" data-msd="Case=Gen|Gender=Fem|Number=Plur"><span class="tooltip"><table>
+</table></span>2</span>⁠<span class="tei-pc">.</span> <span class="tei-w tei-choice-expan" data-lemma="uarius" data-pos="ADJ" data-msd="Case=Gen|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">uarius</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/129584">uarius</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">NOUN</td>
+<td class="tip-pos">ADJ</td>
 </tr>
 <tr>
 <td class="tip-key">Case</td>
@@ -284575,10 +284528,14 @@
 <td class="tip-val">Plur</td>
 </tr>
 <tr>
+<td class="tip-key">nota</td>
+<td class="tip-val">lemma/pos editado manualmente</td>
+</tr>
+<tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          variarum
-        </td>
+                variarum
+              </td>
 </tr>
 </table></span>var.</span><br><span class="lb-num">31</span><span class="tei-w tei-choice-expan" data-lemma="capitulum" data-pos="NOUN" data-msd="Case=Abl|Gender=Neut|Number=Sing"><span class="tooltip"><table>
 <tr>
@@ -284604,8 +284561,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          capitulo
-        </td>
+                capitulo
+              </td>
 </tr>
 </table></span>cap.</span> <span class="tei-w" data-lemma="3" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -284640,8 +284597,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          numero
-        </td>
+                numero
+              </td>
 </tr>
 </table></span>n.</span> <span class="tei-w" data-lemma="5" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -284652,10 +284609,10 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">NUM</td>
 </tr>
-</table></span>5</span>⁠<span class="tei-pc">.</span> <span class="tei-w tei-choice-expan" data-lemma="Navarrus" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>5</span>⁠<span class="tei-pc">.</span> </span></span><span class="tei-cit" id="cit_p53_izq_Navarrus_Manual_6"><span class="tei-bibl" data-corresp="#bib_Navarrus_Manual"><span class="tooltip cit-tooltip"><span class="ct-author">Martinus de Azpilcueta</span><span class="ct-ids"><a class="ct-link" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/Q1340260">Wikidata</a><a class="ct-link" target="_blank" rel="noopener" href="https://viaf.org/viaf/59883617">VIAF</a></span> · <span class="ct-work">Enchiridion sive Manuale Confessariorum et Poenitentium</span></span><span class="tei-author" data-ref="#pers_Navarrus"><span class="tei-w tei-choice-expan" data-lemma="Navarrus" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">Navarrus</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en Wikidata" href="https://www.wikidata.org/wiki/Q1340260">Navarrus</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -284680,10 +284637,10 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          Navarrus
-        </td>
+                  Navarrus
+                </td>
 </tr>
-</table></span>Nauar.</span> <span class="tei-w tei-choice-expan" data-lemma="capitulum" data-pos="NOUN" data-msd="Case=Abl|Gender=Neut|Number=Sing"><span class="tooltip"><table>
+</table></span>Nauar.</span> </span><span class="tei-w tei-choice-expan" data-lemma="capitulum" data-pos="NOUN" data-msd="Case=Abl|Gender=Neut|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/92713">capitulum</a></td>
@@ -284707,8 +284664,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          capitulo
-        </td>
+                capitulo
+              </td>
 </tr>
 </table></span>cap.</span> <span class="tei-w" data-lemma="23" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -284743,8 +284700,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          numero
-        </td>
+                numero
+              </td>
 </tr>
 </table></span>n.</span> <span class="tei-w" data-lemma="78" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -284767,8 +284724,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          et
-        </td>
+                et
+              </td>
 </tr>
 </table></span>&amp;</span> <span class="tei-w" data-lemma="87" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -284779,10 +284736,10 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">NUM</td>
 </tr>
-</table></span>87</span>⁠<span class="tei-pc">.</span> <span class="tei-w tei-choice-expan" data-lemma="Molina" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>87</span>⁠<span class="tei-pc">.</span> </span></span><span class="tei-cit" id="cit_p53_izq_Molina_IurIure_7"><span class="tei-bibl" data-corresp="#bib_Molina_IurIure"><span class="tooltip cit-tooltip"><span class="ct-author">Ludovicus de Molina</span><span class="ct-ids"><a class="ct-link" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/Q436077">Wikidata</a><a class="ct-link" target="_blank" rel="noopener" href="https://viaf.org/viaf/5030712">VIAF</a></span> · <span class="ct-work">De Iustitia et Iure</span></span><span class="tei-author" data-ref="#pers_Molina"><span class="tei-w tei-choice-expan" data-lemma="Molina" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">Molina</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en Wikidata" href="https://www.wikidata.org/wiki/Q436077">Molina</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -284807,10 +284764,10 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          Molina
-        </td>
+                  Molina
+                </td>
 </tr>
-</table></span>Mol.</span><br><span class="lb-num">32</span><span class="tei-w tei-choice-expan" data-lemma="disputatio" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
+</table></span>Mol.</span> </span><br><span class="lb-num">32</span><span class="tei-w tei-choice-expan" data-lemma="disputatio" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/99758">disputatio</a></td>
@@ -284838,8 +284795,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          disputatio
-        </td>
+                disputatio
+              </td>
 </tr>
 </table></span>diſp.</span> <span class="tei-w" data-lemma="348" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -284874,8 +284831,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          verbo
-        </td>
+                verbo
+              </td>
 </tr>
 </table></span>verb.</span> <span class="tei-w" data-lemma="4" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -284923,8 +284880,8 @@
 <tr>
 <td class="tip-key">reg</td>
 <td class="tip-expan">
-          obseruandum
-        </td>
+                obseruandum
+              </td>
 </tr>
 </table></span>obſeruandum</span> <span class="tei-w tei-choice-reg" data-lemma="sum" data-pos="AUX" data-msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"><span class="tooltip"><table>
 <tr>
@@ -284962,13 +284919,13 @@
 <tr>
 <td class="tip-key">reg</td>
 <td class="tip-expan">
-          est
-        </td>
+                est
+              </td>
 </tr>
-</table></span>eſt</span>⁠<span class="tei-pc">.</span> <span class="tei-w" data-lemma="Soto" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>eſt</span>⁠<span class="tei-pc">.</span> </span></span><span class="tei-cit" id="cit_p53_izq_Soto_IusIure_8"><span class="tei-bibl" data-corresp="#bib_Soto_IusIure"><span class="tooltip cit-tooltip"><span class="ct-author">Dominicus de Soto</span><span class="ct-ids"><a class="ct-link" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/Q1237514">Wikidata</a><a class="ct-link" target="_blank" rel="noopener" href="https://viaf.org/viaf/88774753">VIAF</a></span> · <span class="ct-work">De Iustitia et Iure</span></span><span class="tei-author" data-ref="#pers_Soto"><span class="tei-w" data-lemma="Soto" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">Soto</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en Wikidata" href="https://www.wikidata.org/wiki/Q1237514">Soto</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -284990,7 +284947,7 @@
 <td class="tip-key">nota</td>
 <td class="tip-val">lemma/pos editado manualmente</td>
 </tr>
-</table></span>Soto</span><br><span class="lb-num">33</span><span class="tei-w" data-lemma="6" data-pos="NUM" data-msd=""><span class="tooltip"><table>
+</table></span>Soto</span> </span><br><span class="lb-num">33</span><span class="tei-w" data-lemma="6" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma">6</td>
@@ -285036,8 +284993,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          iustitia
-        </td>
+                iustitia
+              </td>
 </tr>
 </table></span>iuſt.</span> <span class="tei-w tei-choice-expan" data-lemma="quaestio" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
@@ -285063,8 +285020,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          quaestio
-        </td>
+                quaestio
+              </td>
 </tr>
 </table></span>q.</span> <span class="tei-w" data-lemma="2" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -285099,8 +285056,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          articulo
-        </td>
+                articulo
+              </td>
 </tr>
 </table></span>art.</span> <span class="tei-w" data-lemma="3" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -285111,10 +285068,10 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">NUM</td>
 </tr>
-</table></span>3</span>⁠<span class="tei-pc">.</span> <span class="tei-w tei-choice-expan" data-lemma="Bonacina" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>3</span>⁠<span class="tei-pc">.</span> </span></span><span class="tei-cit" id="cit_p53_izq_Bonacina_Contr_9"><span class="tei-bibl" data-corresp="#bib_Bonacina_Contr"><span class="tooltip cit-tooltip"><span class="ct-author">Martinus Bonacina</span><span class="ct-ids"><a class="ct-link" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/Q23806331">Wikidata</a><a class="ct-link" target="_blank" rel="noopener" href="https://viaf.org/viaf/72503315">VIAF</a></span> · <span class="ct-work">Tractatus de Contractibus</span></span><span class="tei-author" data-ref="#pers_Bonacina"><span class="tei-w tei-choice-expan" data-lemma="Bonacina" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">Bonacina</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en Wikidata" href="https://www.wikidata.org/wiki/Q23806331">Bonacina</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -285139,10 +285096,10 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          Bonacina
-        </td>
+                  Bonacina
+                </td>
 </tr>
-</table></span>Bonac.</span> <span class="tei-w tei-choice-expan" data-lemma="disputatio" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
+</table></span>Bonac.</span> </span><span class="tei-w tei-choice-expan" data-lemma="disputatio" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/99758">disputatio</a></td>
@@ -285170,8 +285127,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          disputatio
-        </td>
+                disputatio
+              </td>
 </tr>
 </table></span>diſp.</span> <span class="tei-w" data-lemma="3" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -285206,8 +285163,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          quaestio
-        </td>
+                quaestio
+              </td>
 </tr>
 </table></span>q.</span> <span class="tei-w" data-lemma="2" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -285218,28 +285175,34 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">NUM</td>
 </tr>
-</table></span>2</span>⁠<span class="tei-pc">.</span> <span class="tei-w" data-lemma="pun" data-pos="NOUN" data-msd="Case=Nom|Gender=Neut|Number=Sing"><span class="tooltip"><table>
+</table></span>2</span>⁠<span class="tei-pc">.</span> <span class="tei-w tei-choice-expan" data-lemma="punctus" data-pos="ADJ" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">pun</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/hypolemma/36410">punctus</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">NOUN</td>
+<td class="tip-pos">ADJ</td>
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Nom</td>
+<td class="tip-val">Abl</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Neut</td>
+<td class="tip-val">Masc</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>pun</span>⁠<span class="tei-pc">.</span><br><span class="lb-num">34</span><span class="tei-w" data-lemma="4" data-pos="NUM" data-msd=""><span class="tooltip"><table>
+<tr>
+<td class="tip-key">expan</td>
+<td class="tip-expan">
+                puncto
+              </td>
+</tr>
+</table></span>pun.</span><br><span class="lb-num">34</span><span class="tei-w" data-lemma="4" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma">4</td>
@@ -285272,8 +285235,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          numero
-        </td>
+                numero
+              </td>
 </tr>
 </table></span>n.</span> <span class="tei-w" data-lemma="13" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -285296,8 +285259,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          et
-        </td>
+                et
+              </td>
 </tr>
 </table></span>&amp;</span> <span class="tei-w tei-choice-reg" data-lemma="expresse" data-pos="ADV" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -285311,8 +285274,8 @@
 <tr>
 <td class="tip-key">reg</td>
 <td class="tip-expan">
-          expressius
-        </td>
+                expressius
+              </td>
 </tr>
 </table></span>expreſſius</span> <span class="tei-w tei-choice-expan" data-lemma="numerus" data-pos="NOUN" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
@@ -285338,8 +285301,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          numero
-        </td>
+                numero
+              </td>
 </tr>
 </table></span>n.</span> <span class="tei-w" data-lemma="21" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -285350,10 +285313,10 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">NUM</td>
 </tr>
-</table></span>21</span>⁠<span class="tei-pc">.</span> <span class="tei-w tei-choice-expan" data-lemma="Filliucius" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>21</span>⁠<span class="tei-pc">.</span> </span></span><span class="tei-cit" id="cit_p53_izq_Filliucci_QMor_10"><span class="tei-bibl" data-corresp="#bib_Filliucci_QMor"><span class="tooltip cit-tooltip"><span class="ct-author">Vincentius Filliucius</span><span class="ct-ids"><a class="ct-link" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/Q7932231">Wikidata</a><a class="ct-link" target="_blank" rel="noopener" href="https://viaf.org/viaf/10281025">VIAF</a></span> · <span class="ct-work">Quaestiones Morales de Christianis Officiis</span></span><span class="tei-author" data-ref="#pers_Filliucci"><span class="tei-w tei-choice-expan" data-lemma="Filliucius" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">Filliucius</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en Wikidata" href="https://www.wikidata.org/wiki/Q7932231">Filliucius</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -285378,10 +285341,10 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          Filliucius
-        </td>
+                  Filliucius
+                </td>
 </tr>
-</table></span>Filliuc.</span> <span class="tei-w tei-choice-expan" data-lemma="tractatus" data-pos="NOUN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>Filliuc.</span> </span><span class="tei-w tei-choice-expan" data-lemma="tractatus" data-pos="NOUN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/129418">tractatus</a></td>
@@ -285409,8 +285372,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          tractatus
-        </td>
+                tractatus
+              </td>
 </tr>
 </table></span>tract.</span><br><span class="lb-num lb-5">35</span><span class="tei-w" data-lemma="38" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -285445,8 +285408,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          capitulo
-        </td>
+                capitulo
+              </td>
 </tr>
 </table></span>cap.</span> <span class="tei-w" data-lemma="3" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -285481,8 +285444,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          numero
-        </td>
+                numero
+              </td>
 </tr>
 </table></span>n.</span> <span class="tei-w" data-lemma="58" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -285505,8 +285468,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          et
-        </td>
+                et
+              </td>
 </tr>
 </table></span>&amp;</span> <span class="tei-w" data-lemma="70" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -285517,7 +285480,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">NUM</td>
 </tr>
-</table></span>70</span>⁠<span class="tei-pc">.</span> <span class="tei-w tei-choice-expan" data-lemma="Rebellus" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>70</span>⁠<span class="tei-pc">.</span> </span></span><span class="tei-cit" id="cit_p53_izq_Rebellus_Obl_11"><span class="tei-bibl" data-corresp="#bib_Rebellus_Obl"><span class="tooltip cit-tooltip"><span class="ct-author">Fernandus Rebellus</span> · <span class="ct-work">De obligationibus iustitiae, religionis et caritatis</span></span><span class="tei-author" data-ref="#pers_Rebellus"><span class="tei-w tei-choice-expan" data-lemma="Rebellus" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma">Rebellus</td>
@@ -285545,10 +285508,10 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          Rebellus
-        </td>
+                  Rebellus
+                </td>
 </tr>
-</table></span>Rebel.</span> <span class="tei-w tei-choice-expan" data-lemma="liber" data-pos="NOUN" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>Rebel.</span> </span><span class="tei-w tei-choice-expan" data-lemma="liber" data-pos="NOUN" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/110382">liber</a></td>
@@ -285572,8 +285535,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          libro
-        </td>
+                libro
+              </td>
 </tr>
 </table></span>lib.</span> <span class="tei-w" data-lemma="9" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -285612,8 +285575,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          sectio
-        </td>
+                sectio
+              </td>
 </tr>
 </table></span>ſect.</span> <span class="tei-w" data-lemma="7" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -285648,8 +285611,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          numero
-        </td>
+                numero
+              </td>
 </tr>
 </table></span>n.</span><br><span class="lb-num">36</span><span class="tei-w" data-lemma="36" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -285660,10 +285623,10 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">NUM</td>
 </tr>
-</table></span>36</span>⁠<span class="tei-pc">.</span> <span class="tei-w tei-choice-expan" data-lemma="Conradus" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>36</span>⁠<span class="tei-pc">.</span> </span></span><span class="tei-cit" id="cit_p53_izq_Summenhart_Contr_12"><span class="tei-bibl" data-corresp="#bib_Summenhart_Contr"><span class="tooltip cit-tooltip"><span class="ct-author">Conradus Summenhart</span><span class="ct-ids"><a class="ct-link" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/Q1371865">Wikidata</a><a class="ct-link" target="_blank" rel="noopener" href="https://viaf.org/viaf/100216531">VIAF</a></span> · <span class="ct-work">De Contractibus</span></span><span class="tei-author" data-ref="#pers_Summenhart"><span class="tei-w tei-choice-expan" data-lemma="Conradus" data-pos="PROPN" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">Conradus</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en Wikidata" href="https://www.wikidata.org/wiki/Q1371865">Conradus</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -285688,10 +285651,10 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          Conradus
-        </td>
+                  Conradus
+                </td>
 </tr>
-</table></span>Conrad.</span> <span class="tei-w tei-choice-expan" data-lemma="quaestio" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
+</table></span>Conrad.</span> </span><span class="tei-w tei-choice-expan" data-lemma="quaestio" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/121052">quaestio</a></td>
@@ -285715,8 +285678,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          quaestio
-        </td>
+                quaestio
+              </td>
 </tr>
 </table></span>q.</span> <span class="tei-w" data-lemma="56" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -285751,8 +285714,8 @@
 <tr>
 <td class="tip-key">expan</td>
 <td class="tip-expan">
-          conclusio
-        </td>
+                conclusio
+              </td>
 </tr>
 </table></span>conc.</span> <span class="tei-w" data-lemma="3" data-pos="NUM" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -285766,7 +285729,7 @@
 </table></span>3</span>⁠<span class="tei-pc">.</span> <span class="tei-w" data-lemma="manuductiuus" data-pos="ADJ" data-msd="Case=Dat|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">manuductiuus</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/159791">manuductiuus</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -285793,7 +285756,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">NUM</td>
 </tr>
-</table></span>7</span>⁠<span class="tei-pc">.</span><br><span class="lb-num">37</span><span class="tei-w tei-choice-expan" data-lemma="et" data-pos="CCONJ" data-msd=""><span class="tooltip"><table>
+</table></span>7</span>⁠<span class="tei-pc">.</span><br><span class="lb-num">37</span></span></span></span><span class="tei-w tei-choice-expan" data-lemma="et" data-pos="CCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/101542">et</a></td>
@@ -286090,7 +286053,7 @@
           supra
         </td>
 </tr>
-</table></span>ſu-<br><span class="lb-num lb-break">39</span>pra</span> <span class="tei-w" data-lemma="communis" data-pos="ADJ" data-msd="Case=Acc|Gender=Neut|Number=Sing"><span class="tooltip"><table>
+</table></span>ſu-<br><span class="lb-num lb-break">39</span>pra</span> <span class="tei-w" data-lemma="communis" data-pos="ADJ" data-msd="Case=Nom|Gender=Neut|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/97171">communis</a></td>
@@ -286101,7 +286064,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Acc</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -286163,7 +286126,7 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Act</td>
 </tr>
-</table></span>patebit</span>⁠<span class="tei-pc">.</span><br><span class="lb-num lb-5">40</span><span class="tei-w" data-lemma="primus" data-pos="ADJ" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>patebit</span>⁠<span class="tei-pc">.</span> </span> </span><span class="tei-p"><span class="tei-s"><span class="lb-num lb-5">40</span><span class="tei-w" data-lemma="primus" data-pos="ADJ" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/119498">primus</a></td>
@@ -286614,7 +286577,7 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Act</td>
 </tr>
-</table></span>videmus</span>⁠<span class="tei-pc">.</span> <span class="tei-w" data-lemma="dico" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass"><span class="tooltip"><table>
+</table></span>videmus</span>⁠<span class="tei-pc">.</span> </span> <span class="tei-s"><span class="tei-w" data-lemma="dico" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/99302">dico</a></td>
@@ -286651,14 +286614,14 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Pass</td>
 </tr>
-</table></span>Dicitur</span> <span class="tei-w" data-lemma="autem" data-pos="CCONJ" data-msd=""><span class="tooltip"><table>
+</table></span>Dicitur</span> <span class="tei-w" data-lemma="autem" data-pos="PART" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/90828">autem</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">CCONJ</td>
+<td class="tip-pos">PART</td>
 </tr>
 </table></span>autem</span> <span class="tei-w" data-lemma="hic" data-pos="DET" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
@@ -286906,7 +286869,7 @@
           necessitate
         </td>
 </tr>
-</table></span>neceſſitate</span> <span class="tei-w tei-choice-reg" data-lemma="uendo" data-pos="VERB" data-msd="Aspect=Prosp|Case=Nom|Gender=Fem|Number=Plur|VerbForm=Gdv|Voice=Pass"><span class="tooltip"><table>
+</table></span>neceſſitate</span> <span class="tei-w tei-choice-expan" data-lemma="uendo" data-pos="VERB" data-msd="Aspect=Prosp|Case=Nom|Gender=Fem|Number=Plur|VerbForm=Gdv|Voice=Pass"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/129757">uendo</a></td>
@@ -286940,12 +286903,12 @@
 <td class="tip-val">Pass</td>
 </tr>
 <tr>
-<td class="tip-key">reg</td>
+<td class="tip-key">expan</td>
 <td class="tip-expan">
           vendendae
         </td>
 </tr>
-</table></span>venden-<br><span class="lb-num lb-break">47</span>dæ</span> <span class="tei-w" data-lemma="infero" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass"><span class="tooltip"><table>
+</table></span>vendē-<br><span class="lb-num lb-break">47</span>dae</span> <span class="tei-w" data-lemma="infero" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Pass"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/107649">infero</a></td>
@@ -287264,7 +287227,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
 </tr>
-</table></span>auctionibus</span> <span class="tei-w" data-lemma="contendo" data-pos="VERB" data-msd="Aspect=Imp|Case=Gen|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act"><span class="tooltip"><table>
+</table></span>auctionibus</span> <span class="tei-w tei-choice-expan" data-lemma="contendo" data-pos="VERB" data-msd="Aspect=Imp|Case=Gen|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/96251">contendo</a></td>
@@ -287297,7 +287260,13 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Act</td>
 </tr>
-</table></span>contendentium</span> <span class="tei-w" data-lemma="emo" data-pos="VERB" data-msd="Aspect=Imp|VerbForm=Inf|Voice=Act"><span class="tooltip"><table>
+<tr>
+<td class="tip-key">expan</td>
+<td class="tip-expan">
+          contendentium
+        </td>
+</tr>
+</table></span>contendentiū</span> <span class="tei-w" data-lemma="emo" data-pos="VERB" data-msd="Aspect=Imp|VerbForm=Inf|Voice=Act"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/100998">emo</a></td>
@@ -287318,7 +287287,7 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Act</td>
 </tr>
-</table></span>eme-<br><span class="lb-num lb-5 lb-break">50</span>re</span>⁠<span class="tei-pc">.</span> <span class="tei-w" data-lemma="quando" data-pos="ADV" data-msd=""><span class="tooltip"><table>
+</table></span>eme-<br><span class="lb-num lb-5 lb-break">50</span>re</span>⁠<span class="tei-pc">.</span> </span> <span class="tei-s"><span class="tei-w" data-lemma="quando" data-pos="ADV" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/121084">quando</a></td>
@@ -287327,14 +287296,14 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADV</td>
 </tr>
-</table></span>Quando</span> <span class="tei-w" data-lemma="autem" data-pos="CCONJ" data-msd=""><span class="tooltip"><table>
+</table></span>Quando</span> <span class="tei-w" data-lemma="autem" data-pos="PART" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/90828">autem</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">CCONJ</td>
+<td class="tip-pos">PART</td>
 </tr>
 </table></span>autem</span> <span class="tei-w tei-choice-reg" data-lemma="hasta" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
@@ -287636,7 +287605,7 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Pass</td>
 </tr>
-</table></span>perficiebatur</span>⁠<span class="tei-pc">.</span><br><span class="lb-num">53</span><span class="tei-w" data-lemma="cum" data-pos="ADP" data-msd=""><span class="tooltip"><table>
+</table></span>perficiebatur</span><br><span class="lb-num">53</span><span class="tei-w" data-lemma="cum" data-pos="ADP" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/97201">cum</a></td>
@@ -287645,26 +287614,18 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADP</td>
 </tr>
-</table></span>cum</span> <span class="tei-w" data-lemma="eo" data-pos="PRON" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>cum</span> <span class="tei-w" data-lemma="is" data-pos="PRON" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">eo</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/109083">is</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
 <td class="tip-pos">PRON</td>
 </tr>
 <tr>
-<td class="tip-key">Case</td>
-<td class="tip-val">Abl</td>
-</tr>
-<tr>
-<td class="tip-key">Gender</td>
-<td class="tip-val">Masc</td>
-</tr>
-<tr>
-<td class="tip-key">Number</td>
-<td class="tip-val">Sing</td>
+<td class="tip-key">nota</td>
+<td class="tip-val">lemma/pos editado manualmente</td>
 </tr>
 </table></span>eo</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="qui" data-pos="PRON" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
@@ -287858,7 +287819,7 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Pass</td>
 </tr>
-</table></span>tradebatur</span>⁠<span class="tei-pc">.</span> <span class="tei-w" data-lemma="modo" data-pos="ADV" data-msd=""><span class="tooltip"><table>
+</table></span>tradebatur</span>⁠<span class="tei-pc">.</span> </span> <span class="tei-s"><span class="tei-w" data-lemma="modo" data-pos="ADV" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/113289">modo</a></td>
@@ -287867,16 +287828,16 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADV</td>
 </tr>
-</table></span>Modo</span> <span class="tei-w" data-lemma="autem" data-pos="CCONJ" data-msd=""><span class="tooltip"><table>
+</table></span>Modo</span> <span class="tei-w" data-lemma="autem" data-pos="PART" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/90828">autem</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">CCONJ</td>
+<td class="tip-pos">PART</td>
 </tr>
-</table></span>autem</span> <span class="tei-w" data-lemma="ille" data-pos="DET" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
+</table></span>autem</span> <span class="tei-w" data-lemma="ille" data-pos="DET" data-msd="Case=Abl|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/106221">ille</a></td>
@@ -287887,7 +287848,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Nom</td>
+<td class="tip-val">Abl</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -288134,7 +288095,7 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Pass</td>
 </tr>
-</table></span>retinetur</span>⁠<span class="tei-pc">.</span> <span class="tei-w" data-lemma="in" data-pos="ADP" data-msd=""><span class="tooltip"><table>
+</table></span>retinetur</span>⁠<span class="tei-pc">.</span> </span> <span class="tei-s s-part" data-sid="s_29_I" data-next="s_29_F"><span class="tei-w" data-lemma="in" data-pos="ADP" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/106748">in</a></td>
@@ -288315,14 +288276,14 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">SCONJ</td>
 </tr>
-</table></span>quam</span> <span class="tei-w" data-lemma="fio" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"><span class="tooltip"><table>
+</table></span>quam</span> <span class="tei-w tei-choice-reg" data-lemma="sum" data-pos="AUX" data-msd="Aspect=Imp|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/103328">fio</a></td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/126689">sum</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">VERB</td>
+<td class="tip-pos">AUX</td>
 </tr>
 <tr>
 <td class="tip-key">Aspect</td>
@@ -288330,7 +288291,7 @@
 </tr>
 <tr>
 <td class="tip-key">Mood</td>
-<td class="tip-val">Ind</td>
+<td class="tip-val">Sub</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
@@ -288349,10 +288310,12 @@
 <td class="tip-val">Fin</td>
 </tr>
 <tr>
-<td class="tip-key">Voice</td>
-<td class="tip-val">Act</td>
+<td class="tip-key">reg</td>
+<td class="tip-expan">
+          sit
+        </td>
 </tr>
-</table></span>fit</span> <span class="tei-w" data-lemma="communis" data-pos="ADJ" data-msd="Case=Nom|Gender=Neut|Number=Sing"><span class="tooltip"><table>
+</table></span>ſit</span> <span class="tei-w" data-lemma="communis" data-pos="ADJ" data-msd="Case=Nom|Gender=Neut|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/97171">communis</a></td>
@@ -313853,11 +313816,19 @@
      Cada <Word> del PAGE XML puede contener palabra + puntuación
      ("[Pretia", "textus,"). Al pasar el ratón se resaltan en el texto
      todos los tokens (tei-w y tei-pc) que caen en la misma caja. */
+  /* ¿Va el signo justo después de un hueco del impreso (<space>)? */
+  function precededBySpace(col, el) {
+    var toks = Array.prototype.slice.call(col.querySelectorAll('.tei-w, .tei-space, .tei-pc'));
+    var i = toks.indexOf(el);
+    return i > 0 && toks[i - 1].classList.contains('tei-space');
+  }
+
   function ownerWordOfPc(pcEl, col) {
     var lb = pcEl.dataset.lb;
     var toks = Array.from(col.querySelectorAll(
       '.tei-w[data-lb="' + lb + '"],.tei-pc[data-lb="' + lb + '"]'));
     var i = toks.indexOf(pcEl);
+    if (precededBySpace(col, pcEl)) return null;   /* tras un hueco: signo suelto */
     var opening = /^[\[\(]$/.test((pcEl.textContent || '').trim());
     var step = opening ? 1 : -1;            /* [ ( → siguiente; resto → anterior */
     for (var j = i + step; j >= 0 && j < toks.length; j += step)
@@ -313884,6 +313855,66 @@
       var w = t.classList.contains('tei-w') ? t : ownerWordOfPc(t, col);
       if (w && findTessWord(line, w, toks) === target) t.classList.add('box-active');
     });
+  }
+
+  /* ── Huecos del impreso (<space>) y puntuación suelta tras un hueco ── */
+  function drawBbox(colId, r) {
+    document.querySelectorAll('.facs-panel[data-col-id="' + colId + '"]').forEach(function (panel) {
+      var canvas = panel.querySelector('.facs-canvas');
+      var ctx = canvas.getContext('2d');
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      var sx = canvas._sx || 1, sy = canvas._sy || 1;
+      ctx.fillStyle = 'rgba(186,117,23,0.22)';
+      ctx.fillRect(r.x*sx-2, r.y*sy-2, r.w*sx+4, r.h*sy+4);
+      ctx.strokeStyle = '#BA7517';
+      ctx.lineWidth = 1.5;
+      ctx.strokeRect(r.x*sx-2, r.y*sy-2, r.w*sx+4, r.h*sy+4);
+    });
+  }
+
+  /* Caja (en las coordenadas) de la última palabra anterior a el */
+  function gapContext(col, colId, el) {
+    var data = cache[colId];
+    if (!data || !data.lines) return null;
+    var toks = Array.prototype.slice.call(col.querySelectorAll('.tei-w, .tei-space, .tei-pc'));
+    var i = toks.indexOf(el), pw = null;
+    for (var k = i - 1; k >= 0; k--) {
+      if (toks[k].classList.contains('tei-w')) { pw = toks[k]; break; }
+    }
+    if (!pw) return null;
+    var line = data.lines[String(parseInt(pw.dataset.lb, 10))];
+    if (!line || !line.words) return null;
+    var c = pw.cloneNode(true), t = c.querySelector('.tooltip');
+    if (t) t.remove();
+    var vis = normAdv(c.textContent.replace(/\s+/g, ' ').trim());
+    for (var j = line.words.length - 1; j >= 0; j--) {
+      if (normAdv(line.words[j].text) === vis) return { line: line, idx: j };
+    }
+    return null;
+  }
+
+  /* Hueco: la zona vacía entre la palabra anterior y la siguiente */
+  function drawGap(col, colId, spEl) {
+    var g = gapContext(col, colId, spEl);
+    if (!g) return false;
+    var a = g.line.words[g.idx].bbox, nx = g.line.words[g.idx + 1];
+    var x = a.x + a.w;
+    var w = nx ? nx.bbox.x - x : Math.round(a.w / 2);
+    drawBbox(colId, { x: x, y: a.y, w: Math.max(w, 4), h: a.h });
+    return true;
+  }
+
+  /* Puntuación precedida de un hueco: usa su propia caja, si la tiene */
+  function drawFreePc(col, colId, pcEl) {
+    var prev = pcEl.previousElementSibling;
+    while (prev && prev.classList.contains('tooltip')) prev = prev.previousElementSibling;
+    if (!prev || !prev.classList.contains('tei-space')) return false;
+    var g = gapContext(col, colId, pcEl);
+    if (!g) return false;
+    var nx = g.line.words[g.idx + 1];
+    if (!nx || nx.text.trim() !== pcEl.textContent.trim()) return false;
+    drawBbox(colId, nx.bbox);
+    return true;
   }
 
   function wireColumns() {
@@ -313915,12 +313946,18 @@
       /* Puntuación: delega en la palabra de su misma caja */
       col.querySelectorAll('.tei-pc').forEach(function (pcEl) {
         pcEl.addEventListener('mouseenter', function () {
+          if (drawFreePc(col, colId, pcEl)) { clearBox(col); pcEl.classList.add('box-active'); return; }
           var w = ownerWordOfPc(pcEl, col);
           if (w) w.dispatchEvent(new Event('mouseenter'));
         });
         pcEl.addEventListener('mouseleave', function () {
           clearBox(col); clearCanvas(colId);
         });
+      });
+
+      col.querySelectorAll('.tei-space').forEach(function (spEl) {
+        spEl.addEventListener('mouseenter', function () { clearBox(col); spEl.classList.add('box-active'); drawGap(col, colId, spEl); });
+        spEl.addEventListener('mouseleave', function () { clearBox(col); clearCanvas(colId); });
       });
 
       col.addEventListener('mouseleave', function () { clearBox(col); clearCanvas(colId); });
