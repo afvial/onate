@@ -37,7 +37,7 @@ ABBREV_WITH_DOT = {
     "Bonac.", "Bonacin.", "Regin.", "Reginal.", "Reginald.",
     "Azor.", "Tolet.", "Sot.", "Sotus.", "Med.", "Medin.",
     "Filliuc.", "Filliucc.", "Gabr.", "Manuel.", "Leff.",
-    "Anton.", "Sylu.", "Angel.", "Rosel.", "Innocent.", "Ioan.", "Andr.", "Panormit.", "Salic.", "Ioann.", "Ancharan.", "Hostien.", "Maior.", "Salyc.", "Paul.", "Viuian.", "Emanu.", "Mercad.", "Graffes.", "Vazq.", "Conr.", "Corrad.", "Pinel.", "Bonaci.", "Nauarr.", "Conrad.",
+    "Anton.", "Sylu.", "Angel.", "Rosel.", "Innocent.", "Ioan.", "Andr.", "Panormit.", "Salic.", "Ioann.", "Ancharan.", "Hostien.", "Maior.", "Salyc.", "Paul.", "Viuian.", "Emanu.", "Mercad.", "Graffes.", "Vazq.", "Conr.", "Corrad.", "Richard.", "Gandau.", "Pinel.", "Bonaci.", "Nauarr.", "Conrad.",
     "Faustus.", "Faust.", "Valent.", "Aragon.", "Caiet.",
     "Bannes.", "Bann.", "Hieron.", "B.", "Bart.", "Mai.", "Maior.", "Scot.",
     "Ledes.", "Ledesm.", "Ioan.", "Io.", "Ludou.", "Lop.",
@@ -73,6 +73,9 @@ ABBREV_WITH_DOT = {
     "fin.",      # in fine
     "fi.",       # ad finem
     "ma.",       # mandati (forma ultracorta)
+    "quodlib.",     # quodlibeto
+    "magn.",        # magnorum
+    "rempub.",      # rempublicam
     "trac.",     # tractatu
     "moral.",    # moralium (institut. moral.)
     "republic.",    # republica
@@ -218,6 +221,9 @@ ABBREV_EXPAN = {
     "fin.":       "fine",
     "fi.":        "finem",
     "ma.":        "mandati",
+    "quodlib.":  "quodlibeto",
+    "magn.":     "magnorum",
+    "rempub.":   "rempublicam",
     "trac.":      "tractatu",
     "moral.":     "moralium",
     "republic.": "republica",
@@ -329,6 +335,8 @@ ABBREV_EXPAN = {
     "Gabr.":      "Gabriel",
     "Anton.":     "Antoninus",
     "Sylu.":      "Sylvester",
+    "Gandau.":    "Gandauensis",
+    "Richard.":   "Richardus",
     "Corrad.":    "Conradus",
     "Conr.":      "Conradus",
     "Vazq.":      "Vazquez",

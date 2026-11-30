@@ -59,6 +59,20 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+MANUAL_LEMMA["quodlibeto"] = ("quodlibetum", "NOUN", None)   # quodlib. (LiLa 74857)
+MANUAL_LEMMA["Gandauensis"] = ("Gandauensis", "PROPN", None)   # Gandau. (Enrique de Gante)
+for _f in ("varias", "varia", "varij", "uarias", "uaria"):
+    MANUAL_LEMMA[_f] = ("uarius", "ADJ", None)
+for _f in ("occultissimis", "occultissimus", "occultissima", "occultissimum"):
+    MANUAL_LEMMA[_f] = ("occultus", "ADJ", None)
+for _f in ("DVæ", "DVAE", "DVae", "Duae"):
+    MANUAL_LEMMA[_f] = ("duo", "NUM", None)
+MANUAL_LEMMA["PRIMVM"] = ("primus", "ADJ", None)
+MANUAL_LEMMA["proposita"] = ("propono", "VERB", None)   # in re proposita
+for _f in ("leucis", "leuca", "leucas", "leucae"):
+    MANUAL_LEMMA[_f] = ("leuca", "NOUN", None)
+for _f in ("circunstantiarum", "circunstantia", "circunstantiis", "circunstantias"):
+    MANUAL_LEMMA[_f] = ("circumstantia", "NOUN", None)
 for _f in ("Tertio", "Tertiò"):
     MANUAL_LEMMA[_f] = ("tertio", "ADV", "")
 for _f in ("Secundo", "Secundò", "Primo", "Primò"):

@@ -14727,13 +14727,15 @@
   }
  },
  "pg_63_38_der": {
-  "pRIMUM\tNUM": {
-   "estado": "pos_distinta",
-   "ref": null,
-   "candidatos": "lila:116338 noun; lilah:35374 adverb (variante)",
-   "n": 1,
+  "primus\tADJ": {
+   "estado": "ok",
+   "ref": "lila:119498",
+   "candidatos": "lila:119498 adjective",
+   "n": 3,
    "lineas": [
-    "1"
+    "1",
+    "7",
+    "50"
    ]
   },
   "dubium\tNOUN": {
@@ -14878,9 +14880,9 @@
    ]
   },
   "solus\tADV": {
-   "estado": "pos_distinta",
-   "ref": null,
-   "candidatos": "lila:125109 determiner",
+   "estado": "excepcion",
+   "ref": "lilah:111490",
+   "candidatos": "",
    "n": 1,
    "lineas": [
     "3"
@@ -14914,12 +14916,13 @@
    "estado": "ok",
    "ref": "lila:105044",
    "candidatos": "lila:105044 verb",
-   "n": 7,
+   "n": 8,
    "lineas": [
     "4",
     "14",
     "18",
     "20",
+    "27",
     "34",
     "43",
     "54"
@@ -14938,9 +14941,9 @@
     "34"
    ]
   },
-  "dUae\tINTJ": {
-   "estado": "no_encontrado",
-   "ref": null,
+  "duo\tNUM": {
+   "estado": "excepcion",
+   "ref": "lila:100246",
    "candidatos": "",
    "n": 1,
    "lineas": [
@@ -14965,9 +14968,9 @@
     "49"
    ]
   },
-  "propono\tNOUN": {
-   "estado": "pos_distinta",
-   "ref": null,
+  "propono\tVERB": {
+   "estado": "ok",
+   "ref": "lila:119973",
    "candidatos": "lila:119973 verb",
    "n": 1,
    "lineas": [
@@ -14984,16 +14987,6 @@
     "13",
     "19",
     "42"
-   ]
-  },
-  "primus\tADJ": {
-   "estado": "ok",
-   "ref": "lila:119498",
-   "candidatos": "lila:119498 adjective",
-   "n": 2,
-   "lineas": [
-    "7",
-    "50"
    ]
   },
   "affirmo\tVERB": {
@@ -15066,15 +15059,14 @@
     "20"
    ]
   },
-  "circunstantia\tNOUN": {
+  "circumstantia\tNOUN": {
    "estado": "ok",
-   "ref": "lila:41689",
-   "candidatos": "lila:41689 noun",
+   "ref": "lila:97769",
+   "candidatos": "lila:97769 noun",
    "n": 2,
    "lineas": [
     "9",
-    "44",
-    "45"
+    "21"
    ]
   },
   "uideo\tVERB": {
@@ -15372,15 +15364,6 @@
     "22"
    ]
   },
-  "circunstantiarum\tNOUN": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
-   "n": 1,
-   "lineas": [
-    "21"
-   ]
-  },
   "aestimatio\tNOUN": {
    "estado": "ok",
    "ref": "lila:87934",
@@ -15482,15 +15465,6 @@
     "43"
    ]
   },
-  "habiturem\tVERB": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
-   "n": 1,
-   "lineas": [
-    "27"
-   ]
-  },
   "sed\tCCONJ": {
    "estado": "ok",
    "ref": "lila:123994",
@@ -15575,9 +15549,9 @@
     "31"
    ]
   },
-  "rempub\tNOUN": {
-   "estado": "no_encontrado",
-   "ref": null,
+  "respublica\tNOUN": {
+   "estado": "excepcion",
+   "ref": "lila:122962",
    "candidatos": "",
    "n": 1,
    "lineas": [
@@ -15733,9 +15707,9 @@
    ]
   },
   "sol\tNOUN": {
-   "estado": "ambiguo",
-   "ref": null,
-   "candidatos": "lila:125027 noun; lila:81101 noun",
+   "estado": "excepcion",
+   "ref": "lila:125027",
+   "candidatos": "",
    "n": 1,
    "lineas": [
     "38"
@@ -15768,10 +15742,10 @@
     "38"
    ]
   },
-  "leucus\tNOUN": {
-   "estado": "pos_distinta",
-   "ref": null,
-   "candidatos": "lila:11854 proper_noun",
+  "leuca\tNOUN": {
+   "estado": "ok",
+   "ref": "lila:110331",
+   "candidatos": "lila:110331 noun (variante)",
    "n": 1,
    "lineas": [
     "38"
@@ -15849,10 +15823,10 @@
     "41"
    ]
   },
-  "uario\tADJ": {
-   "estado": "pos_distinta",
-   "ref": null,
-   "candidatos": "lila:129583 verb",
+  "uarius\tADJ": {
+   "estado": "ok",
+   "ref": "lila:129584",
+   "candidatos": "lila:129584 adjective",
    "n": 1,
    "lineas": [
     "42"
@@ -15921,10 +15895,20 @@
     "44"
    ]
   },
-  "occulo\tADJ": {
-   "estado": "pos_distinta",
-   "ref": null,
-   "candidatos": "lila:114609 verb",
+  "circunstantia\tNOUN": {
+   "estado": "ok",
+   "ref": "lila:41689",
+   "candidatos": "lila:41689 noun",
+   "n": 1,
+   "lineas": [
+    "44",
+    "45"
+   ]
+  },
+  "occultus\tADJ": {
+   "estado": "ok",
+   "ref": "lilah:29814",
+   "candidatos": "lilah:29814 adjective",
    "n": 1,
    "lineas": [
     "45"
@@ -15986,7 +15970,7 @@
    ]
   },
   "Aluarez\tPROPN": {
-   "estado": "no_encontrado",
+   "estado": "excepcion",
    "ref": null,
    "candidatos": "",
    "n": 1,
@@ -16041,10 +16025,10 @@
     "52"
    ]
   },
-  "Richard\tPROPN": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
+  "Richardus\tPROPN": {
+   "estado": "ok",
+   "ref": "lila:136103",
+   "candidatos": "lila:136103 proper_noun",
    "n": 1,
    "lineas": [
     "49"
@@ -16068,8 +16052,8 @@
     "49"
    ]
   },
-  "Gandau\tPROPN": {
-   "estado": "no_encontrado",
+  "Gandauensis\tPROPN": {
+   "estado": "excepcion",
    "ref": null,
    "candidatos": "",
    "n": 1,
@@ -16077,10 +16061,10 @@
     "49"
    ]
   },
-  "quodlib\tDET": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
+  "quodlibetum\tNOUN": {
+   "estado": "ok",
+   "ref": "lila:74857",
+   "candidatos": "lila:74857 noun",
    "n": 1,
    "lineas": [
     "50"
@@ -16149,10 +16133,10 @@
     "51"
    ]
   },
-  "magn\tADJ": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
+  "magnus\tADJ": {
+   "estado": "ok",
+   "ref": "lila:111319",
+   "candidatos": "lila:111319 adjective",
    "n": 1,
    "lineas": [
     "52"
@@ -16230,10 +16214,10 @@
     "54"
    ]
   },
-  "poſ\tADV": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
+  "post\tADP": {
+   "estado": "ok",
+   "ref": "lila:118572",
+   "candidatos": "lila:118572 adposition",
    "n": 1,
    "lineas": [
     "54"
