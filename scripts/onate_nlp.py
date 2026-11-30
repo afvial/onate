@@ -59,6 +59,13 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+MANUAL_LEMMA["interse"] = ("inter", "ADP", None)   # inter se en una palabra (in-terse)
+for _f in ("Angelorum", "Angeli", "Angelis", "Angelos"):
+    MANUAL_LEMMA[_f] = ("angelus", "NOUN", None)
+for _f in ("geometrica", "geometricam", "geometricae", "Geometrica", "Geometricam"):
+    MANUAL_LEMMA[_f] = ("geometricus", "ADJ", None)
+for _f in ("grannorum", "granna", "grannis"):
+    MANUAL_LEMMA[_f] = ("granum", "NOUN", None)
 MANUAL_LEMMA["quodlibeto"] = ("quodlibetum", "NOUN", None)   # quodlib. (LiLa 74857)
 MANUAL_LEMMA["Gandauensis"] = ("Gandauensis", "PROPN", None)   # Gandau. (Enrique de Gante)
 for _f in ("varias", "varia", "varij", "uarias", "uaria"):
@@ -134,7 +141,7 @@ for _f in ("volenti", "volens", "volentem", "volentes"):
     MANUAL_LEMMA[_f] = ("uolo", "VERB", None)
 MANUAL_LEMMA["vendique"] = ("uendo", "VERB", None)
 MANUAL_LEMMA["Contractus"] = ("contractus", "NOUN", None)
-for _f in ("arithmetica", "arithmeticam", "arithmeticae"):
+for _f in ("arithmetica", "arithmeticam", "arithmeticae", "Arithmetica", "Arithmeticam"):
     MANUAL_LEMMA[_f] = ("arithmeticus", "ADJ", None)
 MANUAL_LEMMA["numero"] = ("numerus", "NOUN", None)
 MANUAL_LEMMA["caro"] = ("caro", "ADV", "")   # caro vendere/emere (de carus)

@@ -35,11 +35,12 @@
    "estado": "ok",
    "ref": "lila:87822",
    "candidatos": "lila:87822 noun",
-   "n": 3,
+   "n": 4,
    "lineas": [
     "1",
     "3",
     "4",
+    "5",
     "6"
    ]
   },
@@ -58,10 +59,11 @@
    "estado": "ok",
    "ref": "lila:106748",
    "candidatos": "lila:106748 adposition",
-   "n": 7,
+   "n": 8,
    "lineas": [
     "1",
     "3",
+    "5",
     "11",
     "17",
     "20",
@@ -141,10 +143,10 @@
     "3"
    ]
   },
-  "geometrica\tADJ": {
-   "estado": "pos_distinta",
-   "ref": null,
-   "candidatos": "lila:104517 noun (variante); lila:104519 noun",
+  "geometricus\tADJ": {
+   "estado": "ok",
+   "ref": "lila:104516",
+   "candidatos": "lila:104516 adjective",
    "n": 1,
    "lineas": [
     "4"
@@ -166,15 +168,6 @@
    "n": 1,
    "lineas": [
     "4"
-   ]
-  },
-  "inaequalitas\tNOUN": {
-   "estado": "ok",
-   "ref": "lila:106776",
-   "candidatos": "lila:106776 noun",
-   "n": 1,
-   "lineas": [
-    "5"
    ]
   },
   "arithmeticus\tADJ": {
@@ -248,10 +241,10 @@
     "29"
    ]
   },
-  "grannus\tNOUN": {
-   "estado": "pos_distinta",
-   "ref": null,
-   "candidatos": "lila:8354 proper_noun",
+  "granum\tNOUN": {
+   "estado": "ok",
+   "ref": "lila:105017",
+   "candidatos": "lila:105017 noun",
    "n": 1,
    "lineas": [
     "8"
@@ -275,10 +268,10 @@
     "8"
    ]
   },
-  "angelus\tADJ": {
-   "estado": "pos_distinta",
-   "ref": null,
-   "candidatos": "lila:17805 proper_noun; lila:89018 noun",
+  "angelus\tNOUN": {
+   "estado": "ok",
+   "ref": "lila:89018",
+   "candidatos": "lila:89018 noun",
    "n": 1,
    "lineas": [
     "8"
@@ -376,8 +369,8 @@
    ]
   },
   "empyreus\tADJ": {
-   "estado": "no_encontrado",
-   "ref": null,
+   "estado": "excepcion",
+   "ref": "lila:101047",
    "candidatos": "",
    "n": 1,
    "lineas": [
@@ -385,9 +378,9 @@
    ]
   },
   "caelum\tNOUN": {
-   "estado": "ambiguo",
-   "ref": null,
-   "candidatos": "lila:92231 noun; lila:97622 noun",
+   "estado": "excepcion",
+   "ref": "lila:92231",
+   "candidatos": "",
    "n": 1,
    "lineas": [
     "11"
@@ -641,7 +634,7 @@
    "estado": "ok",
    "ref": "lila:119455",
    "candidatos": "lila:119455 noun",
-   "n": 13,
+   "n": 14,
    "lineas": [
     "18",
     "20",
@@ -654,6 +647,7 @@
     "45",
     "49",
     "53",
+    "55",
     "57",
     "59"
    ]
@@ -793,10 +787,10 @@
     "46"
    ]
   },
-  "interse\tADV": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
+  "inter\tADP": {
+   "estado": "ok",
+   "ref": "lila:108392",
+   "candidatos": "lila:108392 adposition",
    "n": 1,
    "lineas": [
     "22",
@@ -839,9 +833,13 @@
    "estado": "ok",
    "ref": "lila:97769",
    "candidatos": "lila:97769 noun",
-   "n": 1,
+   "n": 3,
    "lineas": [
-    "24"
+    "24",
+    "48",
+    "49",
+    "52",
+    "53"
    ]
   },
   "uendo\tVERB": {
@@ -854,10 +852,10 @@
     "25"
    ]
   },
-  "comprehendents\tADJ": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
+  "comprehendo\tVERB": {
+   "estado": "ok",
+   "ref": "lila:95381",
+   "candidatos": "lila:95381 verb",
    "n": 1,
    "lineas": [
     "25"
@@ -872,9 +870,9 @@
     "26"
    ]
   },
-  "utor\tSCONJ": {
-   "estado": "pos_distinta",
-   "ref": null,
+  "utor\tVERB": {
+   "estado": "ok",
+   "ref": "lila:130923",
    "candidatos": "lila:130923 verb",
    "n": 1,
    "lineas": [
@@ -899,13 +897,12 @@
     "26"
    ]
   },
-  "diseut\tADJ": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
+  "disputatio\tNOUN": {
+   "estado": "ok",
+   "ref": "lila:99758",
+   "candidatos": "lila:99758 noun",
    "n": 1,
    "lineas": [
-    "26",
     "27"
    ]
   },
@@ -1073,13 +1070,9 @@
    "estado": "ok",
    "ref": "lila:41689",
    "candidatos": "lila:41689 noun",
-   "n": 3,
+   "n": 1,
    "lineas": [
-    "33",
-    "48",
-    "49",
-    "52",
-    "53"
+    "33"
    ]
   },
   "qui\tPRON": {
@@ -1251,9 +1244,9 @@
    ]
   },
   "attingo\tVERB": {
-   "estado": "ambiguo",
-   "ref": null,
-   "candidatos": "lila:90596 verb; lila:90555 verb",
+   "estado": "excepcion",
+   "ref": "lila:90555",
+   "candidatos": "",
    "n": 1,
    "lineas": [
     "41"
@@ -1504,15 +1497,6 @@
     "55"
    ]
   },
-  "prerium\tNOUN": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
-   "n": 1,
-   "lineas": [
-    "55"
-   ]
-  },
   "quinto\tADV": {
    "estado": "ok",
    "ref": "lilah:111701",
@@ -1613,7 +1597,7 @@
    ]
   },
   "culia\tNOUN": {
-   "estado": "no_encontrado",
+   "estado": "excepcion",
    "ref": null,
    "candidatos": "",
    "n": 1,
