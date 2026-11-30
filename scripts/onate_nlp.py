@@ -59,6 +59,22 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+for _f in ("arctis", "arctus", "arcta", "arctum", "arctos"):
+    MANUAL_LEMMA[_f] = ("artus", "ADJ", None)
+for _f in ("in re mandata", "de mandato"):
+    MANUAL_LEMMA[_f] = ("mandatum", "NOUN", None)   # expansiones (cita jurídica)
+for _f in ("vnguem", "unguem", "vnguis", "vngue"):
+    MANUAL_LEMMA[_f] = ("unguis", "NOUN", None)
+for _f in ("Quinto", "Quintò"):
+    MANUAL_LEMMA[_f] = ("quinto", "ADV", "")
+for _f in ("Quarto", "Quartò"):
+    MANUAL_LEMMA[_f] = ("quarto", "ADV", "")
+MANUAL_LEMMA["mandati"] = ("mandatum", "NOUN", None)   # ma. (ff. mandati)
+for _f in ("grandioris", "grandior", "grandiorem", "grandiori"):
+    MANUAL_LEMMA[_f] = ("grandis", "ADJ", None)
+MANUAL_LEMMA["funibuli"] = ("funambulus", "NOUN", None)   # variante del impreso (36 der)
+for _f in ("indifferente", "indifferens", "indifferentem", "indifferenter"):
+    MANUAL_LEMMA[_f] = ("indifferens", "ADJ", None)
 for _f in ("Summistae", "Summistas", "Summista", "summistae"):
     MANUAL_LEMMA[_f] = ("summista", "NOUN", None)
 for _f in ("probatissimam", "probatissimus", "probatissima", "probatissimum"):
