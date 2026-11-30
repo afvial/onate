@@ -59,6 +59,10 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+for _f in ("SECVNDVM", "TERTIVM", "QVARTVM"):
+    MANUAL_LEMMA[_f] = ({"SECVNDVM": "secundus", "TERTIVM": "tertius", "QVARTVM": "quartus"}[_f], "ADJ", None)
+for _f in ("immodicè", "immodice"):
+    MANUAL_LEMMA[_f] = ("immodice", "ADV", "")
 for _f in ("appositissimum", "appositissimus", "appositissima"):
     MANUAL_LEMMA[_f] = ("appositus", "ADJ", None)
 MANUAL_LEMMA["Demum"] = ("demum", "ADV", "")
