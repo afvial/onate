@@ -487,6 +487,9 @@ ORIG_REG = {
 # otra puntuación): el tokenizador las ve como palabras normales, así que
 # se expanden aquí. Clave = forma exacta del texto.
 ABBREV_NO_DOT = {
+    "Nau": "Nauarrus",   # sin punto en el impreso (37 der)
+    "ar": "articulo",   # sin punto en el impreso (37 der)
+    "pecca": "peccatis",   # sin punto en el impreso (37 der)
     "punct": "puncto",   # punct sin punto (54 der)
     "vers": "versiculo",   # vers sin punto (54 izq)
     "DD":    "Doctores",

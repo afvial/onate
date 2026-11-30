@@ -59,6 +59,17 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+for _f in ("Tertio", "Tertiò"):
+    MANUAL_LEMMA[_f] = ("tertio", "ADV", "")
+for _f in ("Secundo", "Secundò", "Primo", "Primò"):
+    MANUAL_LEMMA[_f] = (_f.rstrip("òo").lower() + "o", "ADV", "")
+MANUAL_LEMMA["libito"] = ("libitum", "NOUN", None)   # pro libito
+for _f in ("praxi", "praxis", "praxim"):
+    MANUAL_LEMMA[_f] = ("praxis", "NOUN", None)
+for _f in ("Canùm", "Canum", "Canus", "Cani"):
+    MANUAL_LEMMA[_f] = ("Canus", "PROPN", None)   # Melchor Cano
+MANUAL_LEMMA["scutus"] = ("sequor", "VERB", None)   # «scutus» por secutus en el impreso (37 der)
+MANUAL_LEMMA["venalum"] = ("uenalis", "ADJ", None)   # «venalum» por venalium en el impreso (37 der)
 for _f in ("arctis", "arctus", "arcta", "arctum", "arctos"):
     MANUAL_LEMMA[_f] = ("artus", "ADJ", None)
 for _f in ("in re mandata", "de mandato"):
