@@ -59,6 +59,19 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+MANUAL_LEMMA["Digestis"] = ("Digesta", "PROPN", None)   # ff sin punto
+for _f in ("Efficacius", "efficacius"):
+    MANUAL_LEMMA[_f] = ("efficaciter", "ADV", "")
+for _f in ("Baratæ", "Baratae", "baratas", "baratis"):
+    MANUAL_LEMMA[_f] = ("barata", "NOUN", None)   # baratas (castellano)
+for _f in ("borocholæ", "borocholae", "borrocholas", "borocholas"):
+    MANUAL_LEMMA[_f] = ("borochola", "NOUN", None)   # borrocholas (italiano)
+for _f in ("haeredem", "hæredem", "haeres", "hæres", "haeredes", "hæredes", "haeredi", "hæredi", "haeredis", "hæredis"):
+    MANUAL_LEMMA[_f] = ("heres", "NOUN", None)
+for _f in ("regularum", "regularū"):
+    MANUAL_LEMMA[_f] = ("regula", "NOUN", None)
+for _f in ("suffulta", "suffultus", "suffultum"):
+    MANUAL_LEMMA[_f] = ("suffulcio", "VERB", None)
 for _f in ("SECVNDVM", "TERTIVM", "QVARTVM"):
     MANUAL_LEMMA[_f] = ({"SECVNDVM": "secundus", "TERTIVM": "tertius", "QVARTVM": "quartus"}[_f], "ADJ", None)
 for _f in ("immodicè", "immodice"):

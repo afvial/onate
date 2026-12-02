@@ -19624,8 +19624,8 @@
     "11"
    ]
   },
-  "Baratae\tPROPN": {
-   "estado": "no_encontrado",
+  "barata\tNOUN": {
+   "estado": "excepcion",
    "ref": null,
    "candidatos": "",
    "n": 1,
@@ -19634,7 +19634,7 @@
    ]
   },
   "borochola\tNOUN": {
-   "estado": "no_encontrado",
+   "estado": "excepcion",
    "ref": null,
    "candidatos": "",
    "n": 1,
@@ -19693,11 +19693,12 @@
    "estado": "excepcion",
    "ref": "lila:121686",
    "candidatos": "",
-   "n": 3,
+   "n": 4,
    "lineas": [
     "15",
     "21",
-    "48"
+    "48",
+    "49"
    ]
   },
   "neque\tCCONJ": {
@@ -19737,12 +19738,13 @@
    "estado": "excepcion",
    "ref": "lila:87344",
    "candidatos": "",
-   "n": 6,
+   "n": 7,
    "lineas": [
     "16",
     "19",
     "29",
     "30",
+    "38",
     "44",
     "55"
    ]
@@ -19872,11 +19874,12 @@
    "estado": "ok",
    "ref": "lila:124676",
    "candidatos": "lila:124676 subordinating_conjunction",
-   "n": 4,
+   "n": 5,
    "lineas": [
     "23",
     "29",
     "30",
+    "34",
     "44"
    ]
   },
@@ -20015,9 +20018,9 @@
     "28"
    ]
   },
-  "suffulcio\tADJ": {
-   "estado": "pos_distinta",
-   "ref": null,
+  "suffulcio\tVERB": {
+   "estado": "ok",
+   "ref": "lila:126640",
    "candidatos": "lila:126640 verb",
    "n": 1,
    "lineas": [
@@ -20044,61 +20047,56 @@
     "50"
    ]
   },
-  "l\tADV": {
-   "estado": "pos_distinta",
-   "ref": null,
-   "candidatos": "lila:11004 proper_noun; lila:109595 noun",
-   "n": 1,
-   "lineas": [
-    "29"
-   ]
-  },
-  "haereo\tVERB": {
-   "estado": "ok",
-   "ref": "lila:105089",
-   "candidatos": "lila:105089 verb",
-   "n": 2,
-   "lineas": [
-    "29",
-    "44"
-   ]
-  },
-  "Digesta\tPROPN": {
-   "estado": "excepcion",
-   "ref": null,
-   "candidatos": "",
-   "n": 5,
-   "lineas": [
-    "29",
-    "30",
-    "31",
-    "35",
-    "55"
-   ]
-  },
-  "Trebells\tPROPN": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
-   "n": 1,
-   "lineas": [
-    "29"
-   ]
-  },
   "lex\tNOUN": {
    "estado": "ok",
    "ref": "lila:110351",
    "candidatos": "lila:110351 noun",
-   "n": 10,
+   "n": 12,
    "lineas": [
     "29",
     "30",
+    "31",
     "34",
     "37",
     "38",
     "40",
     "44",
     "55"
+   ]
+  },
+  "heres\tNOUN": {
+   "estado": "excepcion",
+   "ref": "lila:105377",
+   "candidatos": "",
+   "n": 3,
+   "lineas": [
+    "29",
+    "44",
+    "59"
+   ]
+  },
+  "Digesta\tPROPN": {
+   "estado": "excepcion",
+   "ref": null,
+   "candidatos": "",
+   "n": 6,
+   "lineas": [
+    "29",
+    "30",
+    "31",
+    "35",
+    "38",
+    "55"
+   ]
+  },
+  "Trebellianus\tADJ": {
+   "estado": "ok",
+   "ref": "lila:23976",
+   "candidatos": "lila:23976 adjective",
+   "n": 2,
+   "lineas": [
+    "29",
+    "44"
    ]
   },
   "quaero\tVERB": {
@@ -20169,15 +20167,6 @@
     "31"
    ]
   },
-  "ll\tPRON": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
-   "n": 1,
-   "lineas": [
-    "31"
-   ]
-  },
   "uis\tNOUN": {
    "estado": "excepcion",
    "ref": "lila:130360",
@@ -20225,9 +20214,9 @@
    ]
   },
   "scopulus\tNOUN": {
-   "estado": "ambiguo",
-   "ref": null,
-   "candidatos": "lila:127309 noun; lila:123791 noun",
+   "estado": "excepcion",
+   "ref": "lila:123791",
+   "candidatos": "",
    "n": 1,
    "lineas": [
     "33"
@@ -20280,10 +20269,10 @@
     "34"
    ]
   },
-  "siseruus\tADJ": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
+  "seruus\tNOUN": {
+   "estado": "ok",
+   "ref": "lila:124560",
+   "candidatos": "lila:124560 noun",
    "n": 1,
    "lineas": [
     "34"
@@ -20364,31 +20353,14 @@
     "43"
    ]
   },
-  "dictum\tVERB": {
-   "estado": "pos_distinta",
-   "ref": null,
-   "candidatos": "lila:100416 noun",
-   "n": 1,
-   "lineas": [
-    "37"
-   ]
-  },
-  "ff\tCCONJ": {
-   "estado": "pos_distinta",
-   "ref": null,
-   "candidatos": "lila:52005 noun",
-   "n": 1,
-   "lineas": [
-    "38"
-   ]
-  },
-  "ad\tADV": {
+  "dico\tVERB": {
    "estado": "excepcion",
-   "ref": "lila:87344",
+   "ref": "lila:99302",
    "candidatos": "",
-   "n": 1,
+   "n": 2,
    "lineas": [
-    "38"
+    "37",
+    "40"
    ]
   },
   "nomen\tNOUN": {
@@ -20457,15 +20429,6 @@
     "46"
    ]
   },
-  "dico\tVERB": {
-   "estado": "excepcion",
-   "ref": "lila:99302",
-   "candidatos": "",
-   "n": 1,
-   "lineas": [
-    "40"
-   ]
-  },
   "qui\tSCONJ": {
    "estado": "excepcion",
    "ref": "lilah:110471",
@@ -20530,9 +20493,9 @@
     "43"
    ]
   },
-  "ffficacius\tADJ": {
-   "estado": "no_encontrado",
-   "ref": null,
+  "efficaciter\tADV": {
+   "estado": "excepcion",
+   "ref": "lilah:13664",
    "candidatos": "",
    "n": 1,
    "lineas": [
@@ -20543,15 +20506,6 @@
    "estado": "ok",
    "ref": "lila:21508",
    "candidatos": "lila:21508 proper_noun",
-   "n": 1,
-   "lineas": [
-    "44"
-   ]
-  },
-  "Trebellus\tPROPN": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
    "n": 1,
    "lineas": [
     "44"
@@ -20594,10 +20548,10 @@
     "46"
    ]
   },
-  "lio\tVERB": {
-   "estado": "ambiguo",
-   "ref": null,
-   "candidatos": "lila:110732 verb; lila:110605 verb",
+  "littera\tNOUN": {
+   "estado": "ok",
+   "ref": "lila:110668",
+   "candidatos": "lila:110668 noun",
    "n": 1,
    "lineas": [
     "46"
@@ -20662,15 +20616,6 @@
    "estado": "ok",
    "ref": "lila:114954",
    "candidatos": "lila:114954 determiner",
-   "n": 1,
-   "lineas": [
-    "49"
-   ]
-  },
-  "regulo\tNOUN": {
-   "estado": "pos_distinta",
-   "ref": null,
-   "candidatos": "lila:122547 verb",
    "n": 1,
    "lineas": [
     "49"
@@ -20859,15 +20804,6 @@
     "59"
    ]
   },
-  "haereo\tNOUN": {
-   "estado": "pos_distinta",
-   "ref": null,
-   "candidatos": "lila:105089 verb",
-   "n": 1,
-   "lineas": [
-    "59"
-   ]
-  },
   "post\tADP": {
    "estado": "ok",
    "ref": "lila:118572",
@@ -20877,10 +20813,10 @@
     "59"
    ]
   },
-  "mor\tNOUN": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
+  "mors\tNOUN": {
+   "estado": "ok",
+   "ref": "lila:112807",
+   "candidatos": "lila:112807 noun",
    "n": 1,
    "lineas": [
     "59"
@@ -23783,10 +23719,10 @@
   }
  },
  "pg_63_41_izq": {
-  "tes\tNOUN": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
+  "mors\tNOUN": {
+   "estado": "ok",
+   "ref": "lila:112807",
+   "candidatos": "lila:112807 noun",
    "n": 1,
    "lineas": [
     "1"

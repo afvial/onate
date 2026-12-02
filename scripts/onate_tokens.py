@@ -73,6 +73,9 @@ ABBREV_WITH_DOT = {
     "fin.",      # in fine
     "fi.",       # ad finem
     "ma.",       # mandati (forma ultracorta)
+    "lit.",      # littera (gloss. lit.)
+    "ll.",          # leges
+    "Trebell.",     # Trebellianum
     "quodlib.",     # quodlibeto
     "magn.",        # magnorum
     "rempub.",      # rempublicam
@@ -221,6 +224,9 @@ ABBREV_EXPAN = {
     "fin.":       "fine",
     "fi.":        "finem",
     "ma.":        "mandati",
+    "lit.":       "littera",
+    "ll.":       "leges",
+    "Trebell.":  "Trebellianum",
     "quodlib.":  "quodlibeto",
     "magn.":     "magnorum",
     "rempub.":   "rempublicam",
@@ -495,6 +501,8 @@ ORIG_REG = {
 # otra puntuación): el tokenizador las ve como palabras normales, así que
 # se expanden aquí. Clave = forma exacta del texto.
 ABBREV_NO_DOT = {
+    "l": "lege",   # sin punto (40 der)
+    "ff": "Digestis",   # sin punto (40 der)
     "Nau": "Nauarrus",   # sin punto en el impreso (37 der)
     "ar": "articulo",   # sin punto en el impreso (37 der)
     "pecca": "peccatis",   # sin punto en el impreso (37 der)
