@@ -37,7 +37,7 @@ ABBREV_WITH_DOT = {
     "Bonac.", "Bonacin.", "Regin.", "Reginal.", "Reginald.",
     "Azor.", "Tolet.", "Sot.", "Sotus.", "Med.", "Medin.",
     "Filliuc.", "Filliucc.", "Gabr.", "Manuel.", "Leff.",
-    "Anton.", "Sylu.", "Angel.", "Rosel.", "Innocent.", "Ioan.", "Andr.", "Panormit.", "Salic.", "Ioann.", "Ancharan.", "Hostien.", "Maior.", "Salyc.", "Paul.", "Viuian.", "Emanu.", "Mercad.", "Graffes.", "Vazq.", "Conr.", "Corrad.", "Richard.", "Gandau.", "Pinel.", "Bonaci.", "Nauarr.", "Conrad.",
+    "Anton.", "Sylu.", "Angel.", "Rosel.", "Innocent.", "Ioan.", "Andr.", "Panormit.", "Salic.", "Ioann.", "Ancharan.", "Hostien.", "Maior.", "Salyc.", "Paul.", "Viuian.", "Emanu.", "Mercad.", "Graffes.", "Vazq.", "Conr.", "Corrad.", "Richard.", "Gandau.", "Bald.", "Pinel.", "Bonaci.", "Nauarr.", "Conrad.",
     "Faustus.", "Faust.", "Valent.", "Aragon.", "Caiet.",
     "Bannes.", "Bann.", "Hieron.", "B.", "Bart.", "Mai.", "Maior.", "Scot.",
     "Ledes.", "Ledesm.", "Ioan.", "Io.", "Ludou.", "Lop.",
@@ -73,6 +73,7 @@ ABBREV_WITH_DOT = {
     "fin.",      # in fine
     "fi.",       # ad finem
     "ma.",       # mandati (forma ultracorta)
+    "litt.",     # littera (gloss. litt.)
     "lit.",      # littera (gloss. lit.)
     "ll.",          # leges
     "Trebell.",     # Trebellianum
@@ -224,6 +225,7 @@ ABBREV_EXPAN = {
     "fin.":       "fine",
     "fi.":        "finem",
     "ma.":        "mandati",
+    "litt.":      "littera",
     "lit.":       "littera",
     "ll.":       "leges",
     "Trebell.":  "Trebellianum",
@@ -341,6 +343,7 @@ ABBREV_EXPAN = {
     "Gabr.":      "Gabriel",
     "Anton.":     "Antoninus",
     "Sylu.":      "Sylvester",
+    "Bald.":      "Baldus",
     "Gandau.":    "Gandauensis",
     "Richard.":   "Richardus",
     "Corrad.":    "Conradus",
