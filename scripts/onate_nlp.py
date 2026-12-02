@@ -99,6 +99,8 @@ for _f in ("suffulta", "suffultus", "suffultum"):
     MANUAL_LEMMA[_f] = ("suffulcio", "VERB", None)
 for _f in ("SECVNDVM", "TERTIVM", "QVARTVM"):
     MANUAL_LEMMA[_f] = ({"SECVNDVM": "secundus", "TERTIVM": "tertius", "QVARTVM": "quartus"}[_f], "ADJ", None)
+for _f, _l in (("SECUNDUM", "secundus"), ("TERTIUM", "tertius"), ("QUARTUM", "quartus")):
+    MANUAL_LEMMA[_f] = (_l, "ADJ", None)
 for _f in ("immodicè", "immodice"):
     MANUAL_LEMMA[_f] = ("immodice", "ADV", "")
 for _f in ("appositissimum", "appositissimus", "appositissima"):

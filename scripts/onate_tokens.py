@@ -73,6 +73,7 @@ ABBREV_WITH_DOT = {
     "fin.",      # in fine
     "fi.",       # ad finem
     "ma.",       # mandati (forma ultracorta)
+    "reipubl.",  # reipublicae
     "corp.",     # corpore (in corp. articuli)
     "med.",      # medio (in med.); Med. con mayúscula es Medina
     "qq.",          # quaestionibus
@@ -231,6 +232,7 @@ ABBREV_EXPAN = {
     "fin.":       "fine",
     "fi.":        "finem",
     "ma.":        "mandati",
+    "reipubl.":   "reipublicae",
     "corp.":      "corpore",
     "med.":       "medio",
     "qq.":       "quaestionibus",
