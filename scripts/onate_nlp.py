@@ -59,6 +59,9 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+MANUAL_LEMMA["Mexia"] = ("Mexia", "PROPN", None)
+for _f in ("colophone", "colophon", "colophonem"):
+    MANUAL_LEMMA[_f] = ("colophon", "NOUN", None)
 MANUAL_LEMMA["prudentum"] = ("prudens", "ADJ", None)   # grafía por prudentium
 for _f in ("pullices", "pullex", "pulices", "pulex"):
     MANUAL_LEMMA[_f] = ("pulex", "NOUN", None)

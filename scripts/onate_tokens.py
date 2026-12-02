@@ -37,7 +37,7 @@ ABBREV_WITH_DOT = {
     "Bonac.", "Bonacin.", "Regin.", "Reginal.", "Reginald.",
     "Azor.", "Tolet.", "Sot.", "Sotus.", "Med.", "Medin.",
     "Filliuc.", "Filliucc.", "Gabr.", "Manuel.", "Leff.",
-    "Anton.", "Sylu.", "Angel.", "Rosel.", "Innocent.", "Ioan.", "Andr.", "Panormit.", "Salic.", "Ioann.", "Ancharan.", "Hostien.", "Maior.", "Salyc.", "Paul.", "Viuian.", "Emanu.", "Mercad.", "Graffes.", "Vazq.", "Conr.", "Corrad.", "Richard.", "Gandau.", "Bald.", "Ledesm.", "Pinel.", "Bonaci.", "Nauarr.", "Conrad.",
+    "Anton.", "Sylu.", "Angel.", "Rosel.", "Innocent.", "Ioan.", "Andr.", "Panormit.", "Salic.", "Ioann.", "Ancharan.", "Hostien.", "Maior.", "Salyc.", "Paul.", "Viuian.", "Emanu.", "Mercad.", "Graffes.", "Vazq.", "Conr.", "Corrad.", "Richard.", "Gandau.", "Bald.", "Ledesm.", "Gutier.", "Cordub.", "Syluest.", "Grassis.", "Pinel.", "Bonaci.", "Nauarr.", "Conrad.",
     "Faustus.", "Faust.", "Valent.", "Aragon.", "Caiet.",
     "Bannes.", "Bann.", "Hieron.", "B.", "Bart.", "Mai.", "Maior.", "Scot.",
     "Ledes.", "Ledesm.", "Ioan.", "Io.", "Ludou.", "Lop.",
@@ -73,6 +73,10 @@ ABBREV_WITH_DOT = {
     "fin.",      # in fine
     "fi.",       # ad finem
     "ma.",       # mandati (forma ultracorta)
+    "qq.",          # quaestionibus
+    "decis.",       # decisionum
+    "controuer.",   # controuersia
+    "prac.",        # practicarum
     "litt.",     # littera (gloss. litt.)
     "lit.",      # littera (gloss. lit.)
     "ll.",          # leges
@@ -203,7 +207,7 @@ ABBREV_EXPAN = {
     "inst.":      "institutio",
     "instit.":    "institutio",
     "sum.":       "Summa",
-    "summ.":      "summa",
+    "summ.":      "Summa",
     "var.":       "variarum",
     "verb.":      "verbo",
     # Términos jurídico-escolásticos
@@ -225,6 +229,10 @@ ABBREV_EXPAN = {
     "fin.":       "fine",
     "fi.":        "finem",
     "ma.":        "mandati",
+    "qq.":       "quaestionibus",
+    "decis.":    "decisionum",
+    "controuer.":"controuersia",
+    "prac.":     "practicarum",
     "litt.":      "littera",
     "lit.":       "littera",
     "ll.":       "leges",
@@ -343,6 +351,10 @@ ABBREV_EXPAN = {
     "Gabr.":      "Gabriel",
     "Anton.":     "Antoninus",
     "Sylu.":      "Sylvester",
+    "Grassis.":   "Graffis",
+    "Syluest.":   "Sylvester",
+    "Cordub.":    "Corduba",
+    "Gutier.":    "Gutierrez",
     "Ledesm.":    "Ledesma",
     "Bald.":      "Baldus",
     "Gandau.":    "Gandauensis",
@@ -505,6 +517,7 @@ ORIG_REG = {
 # otra puntuación): el tokenizador las ve como palabras normales, así que
 # se expanden aquí. Clave = forma exacta del texto.
 ABBREV_NO_DOT = {
+    "Guttier": "Gutierrez",   # sin punto (43 izq)
     "l": "lege",   # sin punto (40 der)
     "ff": "Digestis",   # sin punto (40 der)
     "Nau": "Nauarrus",   # sin punto en el impreso (37 der)
