@@ -5,12 +5,12 @@
       <lb n="1"/>
       <w lemma="emptor" lemmaRef="lila:101043" pos="NOUN" msd="Case=Gen|Gender=Masc|Number=Sing" manual="1" n="1" head="3" deprel="nmod">emptoris</w>
       <w lemma="non" lemmaRef="lila:114108" pos="PART" n="2" head="3" deprel="advmod:neg">non</w>
-      <w lemma="ueaditor" pos="NOUN" msd="Case=Gen|Gender=Masc|Number=Sing" n="3" head="7" deprel="vocative">veaditoris</w>
+      <w lemma="venditor" lemmaRef="lila:129755" pos="NOUN" msd="Case=Gen|Gender=Masc|Number=Sing" manual="1" n="3" head="0" deprel="ROOT">venditoris</w>
       <pc type="comma">,</pc>
       <w lemma="unde" lemmaRef="lila:130603" pos="ADV" n="4" head="7" deprel="advmod:lmod">vnde</w>
       <w lemma="res" lemmaRef="lila:121868" pos="NOUN" msd="Case=Acc|Gender=Fem|Number=Sing" n="5" head="7" deprel="obj">rem</w>
       <w lemma="alienus" lemmaRef="lila:88330" pos="ADJ" msd="Case=Acc|Gender=Fem|Number=Sing" n="6" head="5" deprel="amod">a<lb break="no" n="2"/>lienam</w>
-      <w lemma="uendo" lemmaRef="lila:129757" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act" n="7" head="0" deprel="ROOT">vendit</w>
+      <w lemma="uendo" lemmaRef="lila:129757" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act" n="7" head="3" deprel="acl">vendit</w>
       <choice>
         <abbr>
           <w>quādo</w>
@@ -447,31 +447,31 @@
         </choice>
         <w lemma="3" pos="NUM" n="64" head="65" deprel="nummod">3</w>
         <pc type="other">.</pc>
-        <w lemma="manus" pos="NOUN" msd="Case=Abl|Gender=Fem|Number=Sing" n="65" head="3" deprel="obl">manu</w>
-        <w lemma="ductiuus" lemmaRef="lila:48409" pos="ADJ" msd="Case=Dat|Gender=Masc|Number=Sing" n="66" head="65" deprel="amod">ductiuo</w>
+        <w lemma="manuductiuus" lemmaRef="lila:159791" pos="ADJ" n="65" head="68" deprel="obl" manual="1">manu</w>
+        <w lemma="manuductiuus" lemmaRef="lila:159791" pos="ADJ" n="66" head="65" deprel="amod" manual="1">ductiuo</w>
         <pc type="other">.</pc>
         <w lemma="15" pos="NUM" n="67" head="66" deprel="nummod">15</w>
         <pc type="other">.</pc>
         <lb n="19"/>
-        <w lemma="Salis" pos="PROPN" msd="Case=Gen|Gender=Masc|Number=Sing" n="68" head="67" deprel="flat">Salis</w>
+        <w lemma="Salas" pos="PROPN" msd="Case=Nom|Gender=Masc|Number=Sing" manual="1" n="68" head="76" deprel="amod">Salas</w>
         <w lemma="de" lemmaRef="lila:97932" pos="ADP" n="69" head="70" deprel="case">de</w>
-        <w lemma="emptio" lemmaRef="lila:101040" pos="NOUN" msd="Case=Abl|Gender=Fem|Number=Sing" n="70" head="3" deprel="obl">emptione</w>
+        <w lemma="emptio" lemmaRef="lila:101040" pos="NOUN" msd="Case=Abl|Gender=Fem|Number=Sing" n="70" head="68" deprel="orphan">emptione</w>
         <choice>
           <abbr>
             <w>dub.</w>
           </abbr>
           <expan>
-            <w lemma="dubium" lemmaRef="lila:48364" pos="NOUN" msd="Case=Nom|Gender=Neut|Number=Sing" manual="1" n="71" head="72" deprel="nmod">dubium</w>
+            <w lemma="dubium" lemmaRef="lila:48364" pos="NOUN" msd="Case=Acc|Gender=Masc|Number=Sing" manual="1" n="71" head="72" deprel="nmod">dubium</w>
           </expan>
         </choice>
-        <w lemma="25" pos="NUM" n="72" head="3" deprel="obl">25</w>
+        <w lemma="25" pos="NUM" n="72" head="68" deprel="orphan">25</w>
         <pc type="other">.</pc>
         <choice>
           <abbr>
             <w>n.</w>
           </abbr>
           <expan>
-            <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="73" head="72" deprel="fixed">numero</w>
+            <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="73" head="68" deprel="obl">numero</w>
           </expan>
         </choice>
         <w lemma="6" pos="NUM" n="74" head="73" deprel="nummod">6</w>
@@ -692,7 +692,7 @@
       <lb n="28"/>
       <w lemma="uel" lemmaRef="lila:129695" pos="CCONJ" n="41" head="42" deprel="cc">vel</w>
       <w lemma="canis" lemmaRef="lila:92575" pos="NOUN" msd="Case=Gen|Gender=Fem|Number=Sing" n="42" head="37" deprel="conj">canis</w>
-      <w lemma="uenaticus" pos="NOUN" msd="Case=Gen|Gender=Masc|Number=Sing" n="43" head="37" deprel="conj">venatici</w>
+      <w lemma="uenaticus" lemmaRef="lila:129743" pos="NOUN" msd="Case=Gen|Gender=Masc|Number=Sing" n="43" head="37" deprel="conj">venatici</w>
       <pc type="comma">,</pc>
       <choice>
         <orig>
@@ -719,14 +719,14 @@
       <w lemma="quam" lemmaRef="lila:74492" pos="SCONJ" n="50" head="51" deprel="mark">quam</w>
       <w lemma="alius" lemmaRef="lilah:1834" pos="ADV" n="51" head="48" deprel="advcl:cmp">alias</w>
       <pc type="colon">:</pc>
-      <w lemma="quia" lemmaRef="lila:121166" pos="SCONJ" n="52" head="30" deprel="dislocated">quia</w>
+      <w lemma="quia" lemmaRef="lila:121166" pos="SCONJ" n="52" head="73" deprel="mark">quia</w>
       <lb n="30"/>
       <choice>
         <orig>
-          <w lemma="sicut" lemmaRef="lila:124723" pos="SCONJ" n="53" head="56" deprel="mark">ſicut</w>
+          <w lemma="sicut" lemmaRef="lila:124723" pos="SCONJ" n="53" head="64" deprel="advcl">ſicut</w>
         </orig>
         <reg>
-          <w lemma="sicut" lemmaRef="lila:124723" pos="SCONJ" n="53" head="56" deprel="mark">sicut</w>
+          <w lemma="sicut" lemmaRef="lila:124723" pos="SCONJ" n="53" head="64" deprel="advcl">sicut</w>
         </reg>
       </choice>
       <w lemma="quando" lemmaRef="lila:121084" pos="SCONJ" n="54" head="56" deprel="mark">quando</w>
@@ -739,7 +739,7 @@
         </reg>
       </choice>
       <w lemma="priuo" lemmaRef="lila:119530" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act" n="56" head="64" deprel="advcl">priuat</w>
-      <w lemma="proptrer" pos="CCONJ" n="57" head="56" deprel="dep">proptrer</w>
+      <w lemma="propter" lemmaRef="lila:119992" pos="ADP" n="57" head="59" deprel="case">propter</w>
       <w lemma="mutuum" lemmaRef="lila:113184" pos="NOUN" msd="Case=Acc|Gender=Neut|Number=Sing" manual="1" n="58" head="59" deprel="amod">mutuum</w>
       <lb n="31"/>
       <w lemma="damnum" lemmaRef="lila:97898" pos="NOUN" msd="Case=Dat|Gender=Neut|Number=Sing" n="59" head="60" deprel="obl">damno</w>
@@ -758,10 +758,10 @@
       <lb n="32"/>
       <choice>
         <orig>
-          <w lemma="possum" lemmaRef="lila:118569" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act" n="64" head="20" deprel="conj">poteſt</w>
+          <w lemma="possum" lemmaRef="lila:118569" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act" n="64" head="73" deprel="advcl">poteſt</w>
         </orig>
         <reg>
-          <w lemma="possum" lemmaRef="lila:118569" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act" n="64" head="20" deprel="conj">potest</w>
+          <w lemma="possum" lemmaRef="lila:118569" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act" n="64" head="73" deprel="advcl">potest</w>
         </reg>
       </choice>
       <w lemma="is" lemmaRef="lila:109083" pos="PRON" msd="Case=Acc|Gender=Masc|Number=Sing" n="65" head="68" deprel="obj">eum</w>
@@ -788,7 +788,7 @@
           <w lemma="ut" lemmaRef="lila:130906" pos="SCONJ" n="72" head="73" deprel="advcl">ut</w>
         </reg>
       </choice>
-      <w lemma="uideo" lemmaRef="lila:130163" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Fut|VerbForm=Fin|Voice=Act" n="73" head="20" deprel="acl">videbimus</w>
+      <w lemma="uideo" lemmaRef="lila:130163" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Fut|VerbForm=Fin|Voice=Act" n="73" head="30" deprel="advcl">videbimus</w>
       <pc type="colon">:</pc>
       <w lemma="ita" lemmaRef="lila:109126" pos="ADV" n="74" head="5" deprel="dep">ita</w>
       <w lemma="in" lemmaRef="lila:106748" pos="ADP" n="75" head="76" deprel="case">in</w>
@@ -915,7 +915,7 @@
               <w>n.</w>
             </abbr>
             <expan>
-              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="22" head="20" deprel="conj">numero</w>
+              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="22" head="20" deprel="conj">numero</w>
             </expan>
           </choice>
           <w lemma="81" pos="NUM" n="23" head="22" deprel="nummod">81</w>
@@ -982,7 +982,7 @@
               <w>lib.</w>
             </abbr>
             <expan>
-              <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="32" head="30" deprel="obl">libro</w>
+              <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="32" head="30" deprel="obl">libro</w>
             </expan>
           </choice>
           <w lemma="3" pos="NUM" n="33" head="32" deprel="nummod">3</w>
@@ -1002,7 +1002,7 @@
               <w>n.</w>
             </abbr>
             <expan>
-              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="36" head="34" deprel="conj">numero</w>
+              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="36" head="34" deprel="conj">numero</w>
             </expan>
           </choice>
           <w lemma="23" pos="NUM" n="37" head="36" deprel="nummod">23</w>
@@ -1070,7 +1070,7 @@
               <w>lib.</w>
             </abbr>
             <expan>
-              <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="46" head="45" deprel="obl">libro</w>
+              <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="46" head="45" deprel="obl">libro</w>
             </expan>
           </choice>
           <w lemma="9" pos="NUM" n="47" head="46" deprel="nummod">9</w>
@@ -1124,7 +1124,7 @@
               <w>lib.</w>
             </abbr>
             <expan>
-              <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="53" head="30" deprel="obl">libro</w>
+              <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="53" head="30" deprel="obl">libro</w>
             </expan>
           </choice>
           <lb n="39"/>
@@ -1155,7 +1155,7 @@
               <w>n.</w>
             </abbr>
             <expan>
-              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="59" head="30" deprel="conj">numero</w>
+              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="59" head="30" deprel="conj">numero</w>
             </expan>
           </choice>
           <w lemma="27" pos="NUM" n="60" head="59" deprel="nummod">27</w>
@@ -1175,7 +1175,7 @@
               <w>lib.</w>
             </abbr>
             <expan>
-              <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="62" head="30" deprel="obl">libro</w>
+              <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="62" head="30" deprel="obl">libro</w>
             </expan>
           </choice>
           <w lemma="25" pos="NUM" n="63" head="64" deprel="nummod">25</w>
@@ -1195,7 +1195,7 @@
               <w>nu.</w>
             </abbr>
             <expan>
-              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="66" head="64" deprel="nmod">numero</w>
+              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="66" head="64" deprel="nmod">numero</w>
             </expan>
           </choice>
           <w lemma="274" pos="NUM" n="67" head="62" deprel="flat">274</w>
@@ -1227,7 +1227,7 @@
               <w>n.</w>
             </abbr>
             <expan>
-              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="73" head="30" deprel="conj">numero</w>
+              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="73" head="30" deprel="conj">numero</w>
             </expan>
           </choice>
           <w lemma="6" pos="NUM" n="74" head="73" deprel="nummod">6</w>
@@ -1302,7 +1302,7 @@
               <w>lib.</w>
             </abbr>
             <expan>
-              <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="83" head="79" deprel="obl">libro</w>
+              <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="83" head="79" deprel="obl">libro</w>
             </expan>
           </choice>
           <w lemma="3" pos="NUM" n="84" head="83" deprel="nummod">3</w>
@@ -1322,7 +1322,7 @@
               <w>n.</w>
             </abbr>
             <expan>
-              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="87" head="85" deprel="nmod">numero</w>
+              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="87" head="85" deprel="nmod">numero</w>
             </expan>
           </choice>
           <w lemma="23" pos="NUM" n="88" head="87" deprel="nummod">23</w>
@@ -1368,7 +1368,7 @@
               <w>n.</w>
             </abbr>
             <expan>
-              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="93" head="92" deprel="obl">numero</w>
+              <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="93" head="92" deprel="obl">numero</w>
             </expan>
           </choice>
           <w lemma="4" pos="NUM" n="94" head="93" deprel="nummod">4</w>
@@ -1421,7 +1421,7 @@
             <w>n.</w>
           </abbr>
           <expan>
-            <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="10" head="8" deprel="conj">numero</w>
+            <w lemma="numerus" lemmaRef="lila:113981" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="10" head="8" deprel="conj">numero</w>
           </expan>
         </choice>
         <w lemma="4" pos="NUM" n="11" head="10" deprel="nummod">4</w>
