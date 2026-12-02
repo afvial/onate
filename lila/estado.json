@@ -22322,8 +22322,8 @@
     "38"
    ]
   },
-  "Ledesm\tPROPN": {
-   "estado": "no_encontrado",
+  "Ledesma\tPROPN": {
+   "estado": "excepcion",
    "ref": null,
    "candidatos": "",
    "n": 1,
@@ -22446,9 +22446,9 @@
    ]
   },
   "Penna\tPROPN": {
-   "estado": "pos_distinta",
+   "estado": "excepcion",
    "ref": null,
-   "candidatos": "lila:116494 noun",
+   "candidatos": "",
    "n": 1,
    "lineas": [
     "9"
@@ -22680,13 +22680,14 @@
     "23"
    ]
   },
-  "ll\tADP": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
-   "n": 1,
+  "lex\tNOUN": {
+   "estado": "ok",
+   "ref": "lila:110351",
+   "candidatos": "lila:110351 noun",
+   "n": 2,
    "lineas": [
-    "15"
+    "15",
+    "20"
    ]
   },
   "supra\tADV": {
@@ -22806,15 +22807,6 @@
     "20",
     "27",
     "56"
-   ]
-  },
-  "lex\tNOUN": {
-   "estado": "ok",
-   "ref": "lila:110351",
-   "candidatos": "lila:110351 noun",
-   "n": 1,
-   "lineas": [
-    "20"
    ]
   },
   "consuetudo\tNOUN": {
@@ -23277,10 +23269,10 @@
     "38"
    ]
   },
-  "falso\tADJ": {
-   "estado": "pos_distinta",
-   "ref": null,
-   "candidatos": "lilah:16177 adverb; lila:102865 verb; lila:51332 noun",
+  "falso\tADV": {
+   "estado": "excepcion",
+   "ref": "lilah:16177",
+   "candidatos": "",
    "n": 1,
    "lineas": [
     "38"
@@ -23709,9 +23701,9 @@
    ]
   },
   "decerno\tVERB": {
-   "estado": "ambiguo",
-   "ref": null,
-   "candidatos": "lila:46219 verb; lila:98047 verb",
+   "estado": "excepcion",
+   "ref": "lila:98047",
+   "candidatos": "",
    "n": 1,
    "lineas": [
     "60"

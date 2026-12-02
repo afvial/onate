@@ -59,6 +59,10 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+for _f in ("Probant", "Probat", "Probatur", "Probantur"):
+    MANUAL_LEMMA[_f] = ("probo", "VERB", None)
+for _f in ("falsò", "falso"):
+    MANUAL_LEMMA[_f] = ("falso", "ADV", "")   # falsò citat
 MANUAL_LEMMA["Digestis"] = ("Digesta", "PROPN", None)   # ff sin punto
 for _f in ("Efficacius", "efficacius"):
     MANUAL_LEMMA[_f] = ("efficaciter", "ADV", "")
