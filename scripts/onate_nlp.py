@@ -59,6 +59,9 @@ MANUAL_LEMMA = {name: (name, "PROPN", "Case=Nom|Gender=Masc|Number=Sing") for na
 MANUAL_LEMMA["republica"] = ("respublica", "NOUN", "Case=Abl|Gender=Fem|Number=Sing")
 MANUAL_LEMMA["sanctissimum"] = ("sanctus", "ADJ", "Case=Acc|Degree=Sup|Gender=Masc|Number=Sing")
 MANUAL_LEMMA["Patriarcham"] = ("patriarcha", "NOUN", "Case=Acc|Gender=Masc|Number=Sing")
+MANUAL_LEMMA["Pretia"] = ("pretium", "NOUN", None)
+for _f in ("vulgare", "vulgari", "Vulgare", "Vulgari"):
+    MANUAL_LEMMA[_f] = ("uulgaris", "ADJ", None)
 for _f in ("vltroneae", "vltroneæ", "vltroneus", "vltronea", "vltroneas"):
     MANUAL_LEMMA[_f] = ("ultroneus", "ADJ", None)
 MANUAL_LEMMA["Vasquez"] = ("Vazquez", "PROPN", None)   # grafía con s
