@@ -127,6 +127,7 @@ WORKS = {
     "anton":      ("bib_Antoninus_Summa",    "pers_Antoninus",      "high"),
     "sylu":       ("bib_Sylvestrina",        "pers_Prierias",       "high"),
     "bald":       ("bib_Baldus_Comm",        "pers_Baldus",         "high"),
+    "bart":       ("bib_Bartolus_Comm",      "pers_Bartolus",       "high"),
     "palacios":   ("bib_Palacios_Annot",     "pers_Palacios",       "high"),
     "mercad":    ("bib_Mercado_Summa",       "pers_Mercado",         "high"),
     "vi":        ("bib_Vivianus_Casus",      "pers_Vivianus",        "high"),

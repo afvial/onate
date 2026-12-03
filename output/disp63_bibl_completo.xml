@@ -213,6 +213,11 @@
           <title level="m" xml:lang="la">Commentaria in Corpus iuris civilis</title>
         </bibl>
 
+        <bibl xml:id="bib_Bartolus_Comm">
+          <author ref="#pers_Bartolus">Bartolus de Saxoferrato</author>
+          <title level="m" xml:lang="la">Commentaria in Corpus iuris civilis</title>
+        </bibl>
+
         <bibl xml:id="bib_Medina_Restit">
           <author ref="#pers_Medina">Ioannes de Medina</author>
           <title level="m" xml:lang="la">Codex de Restitutione et Contractibus</title>
@@ -734,6 +739,12 @@
           <persName xml:lang="la">Baldus de Ubaldis</persName>
           <persName xml:lang="it">Baldo degli Ubaldi</persName>
           <birth when="1327"/><death when="1400"/>
+        </person>
+
+        <person xml:id="pers_Bartolus">
+          <persName xml:lang="la">Bartolus de Saxoferrato</persName>
+          <persName xml:lang="it">Bartolo da Sassoferrato</persName>
+          <birth when="1313"/><death when="1357"/>
         </person>
 
         <person xml:id="pers_Medina">
@@ -36869,16 +36880,18 @@
           <w lemma="et" lemmaRef="lila:101541" pos="ADV" n="40" head="43" deprel="cc">et</w>
         </expan>
       </choice>
-      <cit xml:id="cit_p45_der_noref_1">
-        <bibl>
-          <choice>
-            <abbr>
-              <w>Bart.</w>
-            </abbr>
-            <expan>
-              <w lemma="Bartolus" pos="PROPN" msd="Case=Nom|Gender=Masc|Number=Sing" manual="1" n="41" head="43" deprel="nsubj">Bartolus</w>
-            </expan>
-          </choice>
+      <cit xml:id="cit_p45_der_Bartolus_Comm_1">
+        <bibl corresp="#bib_Bartolus_Comm" cert="high">
+          <author ref="#pers_Bartolus">
+            <choice>
+              <abbr>
+                <w>Bart.</w>
+              </abbr>
+              <expan>
+                <w lemma="Bartolus" pos="PROPN" msd="Case=Nom|Gender=Masc|Number=Sing" manual="1" n="41" head="43" deprel="nsubj">Bartolus</w>
+              </expan>
+            </choice>
+          </author>
         </bibl>
       </cit>
       <w lemma="res" lemmaRef="lila:121868" pos="NOUN" msd="Case=Nom|Gender=Fem|Number=Sing" n="42" head="43" deprel="nsubj">res</w>
@@ -37172,7 +37185,7 @@
                 <w>lib.</w>
               </abbr>
               <expan>
-                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="2" head="1" deprel="obl">libro</w>
+                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="2" head="1" deprel="obl">libro</w>
               </expan>
             </choice>
             <biblScope unit="book">
@@ -37443,7 +37456,7 @@
                 <w>lib.</w>
               </abbr>
               <expan>
-                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="16" head="2" deprel="obl">libro</w>
+                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="16" head="2" deprel="obl">libro</w>
               </expan>
             </choice>
             <biblScope unit="book">
@@ -37654,7 +37667,7 @@
                 <w>lib.</w>
               </abbr>
               <expan>
-                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="46" head="41" deprel="nmod">libro</w>
+                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="46" head="41" deprel="nmod">libro</w>
               </expan>
             </choice>
             <lb n="19"/>
@@ -38438,7 +38451,7 @@
           <w lemma="sum" lemmaRef="lila:126689" pos="AUX" msd="Aspect=Imp|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin" n="22" head="23" deprel="cop">sit</w>
         </reg>
       </choice>
-      <w lemma="fugio" pos="VERB" msd="Aspect=Prosp|Case=Nom|Gender=Neut|Number=Sing|VerbForm=Gdv|Voice=Pass" n="23" head="1" deprel="conj">fu<lb break="no" rend="no-hyphen" n="35"/>giendum</w>
+      <w lemma="fugio" lemmaRef="lila:103923" pos="VERB" msd="Aspect=Prosp|Case=Nom|Gender=Neut|Number=Sing|VerbForm=Gdv|Voice=Pass" n="23" head="1" deprel="conj">fu<lb break="no" rend="no-hyphen" n="35"/>giendum</w>
       <pc type="other">.</pc>
     </s>
     <s>
@@ -38556,7 +38569,7 @@
                 <w>lib.</w>
               </abbr>
               <expan>
-                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="29" head="28" deprel="obl">libro</w>
+                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="29" head="28" deprel="obl">libro</w>
               </expan>
             </choice>
             <w lemma="8" pos="NUM" n="30" head="29" deprel="nummod">8</w>
