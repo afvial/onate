@@ -39429,9 +39429,9 @@
    ]
   },
   "lego\tVERB": {
-   "estado": "ambiguo",
-   "ref": null,
-   "candidatos": "lila:110176 verb; lila:110177 verb",
+   "estado": "excepcion",
+   "ref": "lila:110177",
+   "candidatos": "",
    "n": 1,
    "lineas": [
     "38"
@@ -39446,10 +39446,10 @@
     "38"
    ]
   },
-  "sumptus\tNOUN": {
-   "estado": "ambiguo",
-   "ref": null,
-   "candidatos": "lila:158195 noun; lila:127492 noun",
+  "sumo\tVERB": {
+   "estado": "ok",
+   "ref": "lila:126707",
+   "candidatos": "lila:126707 verb",
    "n": 1,
    "lineas": [
     "39"
@@ -39975,19 +39975,19 @@
     "58"
    ]
   },
-  "indius\tADJ": {
-   "estado": "no_encontrado",
-   "ref": null,
+  "India\tPROPN": {
+   "estado": "excepcion",
+   "ref": "lila:10278",
    "candidatos": "",
    "n": 1,
    "lineas": [
     "58"
    ]
   },
-  "occidentalibus\tADJ": {
-   "estado": "no_encontrado",
-   "ref": null,
-   "candidatos": "",
+  "occidentalis\tADJ": {
+   "estado": "ok",
+   "ref": "lila:114581",
+   "candidatos": "lila:114581 adjective",
    "n": 1,
    "lineas": [
     "58"
@@ -40038,10 +40038,10 @@
     "60"
    ]
   },
-  "Potus\tPROPN": {
-   "estado": "pos_distinta",
+  "Potosi\tPROPN": {
+   "estado": "excepcion",
    "ref": null,
-   "candidatos": "lilah:34161 adjective (variante); lila:72872 noun; lila:120922 noun (variante)",
+   "candidatos": "",
    "n": 1,
    "lineas": [
     "60"
@@ -40049,15 +40049,13 @@
   }
  },
  "pg_63_46_der": {
-  "si\tSCONJ": {
-   "estado": "ok",
-   "ref": "lila:124676",
-   "candidatos": "lila:124676 subordinating_conjunction",
-   "n": 3,
+  "Potosi\tPROPN": {
+   "estado": "excepcion",
+   "ref": null,
+   "candidatos": "",
+   "n": 1,
    "lineas": [
-    "1",
-    "48",
-    "52"
+    "1"
    ]
   },
   "quia\tSCONJ": {
@@ -41403,6 +41401,16 @@
    "n": 1,
    "lineas": [
     "48"
+   ]
+  },
+  "si\tSCONJ": {
+   "estado": "ok",
+   "ref": "lila:124676",
+   "candidatos": "lila:124676 subordinating_conjunction",
+   "n": 2,
+   "lineas": [
+    "48",
+    "52"
    ]
   },
   "autem\tPART": {

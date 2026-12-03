@@ -733,7 +733,7 @@
                 <w lemma="canon" lemmaRef="lila:92601" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="38" head="39" deprel="obl">canone</w>
               </expan>
             </choice>
-            <w lemma="lego" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act" n="39" head="36" deprel="parataxis">legimus</w>
+            <w lemma="lego" lemmaRef="lila:110177" pos="VERB" msd="Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act" n="39" head="36" deprel="parataxis">legimus</w>
             <w lemma="97" pos="NUM" n="40" head="39" deprel="obl">97</w>
             <pc type="other">.</pc>
             <choice>
@@ -756,10 +756,10 @@
         </cit>
         <choice>
           <orig>
-            <w lemma="sumptus" pos="NOUN" msd="Case=Acc|Gender=Masc|Number=Sing" n="42" head="39" deprel="obj">ſumptum</w>
+            <w lemma="sumo" lemmaRef="lila:126707" pos="VERB" n="42" head="39" deprel="obj" manual="1">ſumptum</w>
           </orig>
           <reg>
-            <w lemma="sumptus" pos="NOUN" msd="Case=Acc|Gender=Masc|Number=Sing" n="42" head="39" deprel="obj">sumptum</w>
+            <w lemma="sumo" lemmaRef="lila:126707" pos="VERB" n="42" head="39" deprel="obj" manual="1">sumptum</w>
           </reg>
         </choice>
         <w lemma="ex" lemmaRef="lila:101716" pos="ADP" n="43" head="45" deprel="case">ex</w>
@@ -1153,7 +1153,7 @@
                 <w>lib.</w>
               </abbr>
               <expan>
-                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="44" head="42" deprel="obl">libro</w>
+                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="44" head="42" deprel="obl">libro</w>
               </expan>
             </choice>
             <biblScope unit="book">
@@ -1204,7 +1204,7 @@
                 <w>lib.</w>
               </abbr>
               <expan>
-                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Dat|Gender=Masc|Number=Sing" n="51" head="50" deprel="obl">libro</w>
+                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Dat|Gender=Masc|Number=Sing" manual="1" n="51" head="50" deprel="obl">libro</w>
               </expan>
             </choice>
             <biblScope unit="book">
@@ -1366,7 +1366,7 @@
                 <w>lib.</w>
               </abbr>
               <expan>
-                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="76" head="75" deprel="obl">libro</w>
+                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="76" head="75" deprel="obl">libro</w>
               </expan>
             </choice>
             <w lemma="2" pos="NUM" n="77" head="78" deprel="nummod">2</w>
@@ -1411,7 +1411,7 @@
                 <w>lib.</w>
               </abbr>
               <expan>
-                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="83" head="82" deprel="obl">libro</w>
+                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="83" head="82" deprel="obl">libro</w>
               </expan>
             </choice>
             <biblScope unit="book">
@@ -1627,8 +1627,8 @@
     <s>
       <w lemma="item" lemmaRef="lila:109131" pos="ADV" n="1" head="12" deprel="advmod">Item</w>
       <w lemma="in" lemmaRef="lila:106748" pos="ADP" n="2" head="3" deprel="case">in</w>
-      <w lemma="indius" pos="ADJ" msd="Case=Abl|Gender=Masc|Number=Plur" n="3" head="12" deprel="obl">Indijs</w>
-      <w lemma="occidentalibus" pos="ADJ" msd="Case=Abl|Number=Plur" n="4" head="3" deprel="amod">Oc<lb break="no" n="59"/>cidentalibus</w>
+      <w lemma="India" lemmaRef="lila:10278" pos="PROPN" msd="Case=Abl|Gender=Masc|Number=Plur" manual="1" n="3" head="12" deprel="obl">Indijs</w>
+      <w lemma="occidentalis" lemmaRef="lila:114581" pos="ADJ" msd="Case=Abl|Number=Plur" manual="1" n="4" head="3" deprel="amod">Oc<lb break="no" n="59"/>cidentalibus</w>
       <pc type="comma">,</pc>
       <w lemma="qui" lemmaRef="lila:121354" pos="PRON" msd="Case=Acc|Gender=Fem|Number=Sing" n="5" head="11" deprel="mark">quam</w>
       <w lemma="in" lemmaRef="lila:106748" pos="ADP" n="6" head="7" deprel="case">in</w>
@@ -1668,7 +1668,9 @@
       </placeName>
       <pc type="comma">,</pc>
       <w lemma="quam" lemmaRef="lilah:110471" pos="ADV" n="14" head="1" deprel="advmod">quam</w>
-      <w lemma="Potus" pos="PROPN" msd="Case=Acc|Gender=Masc|Number=Plur" n="15" head="14" deprel="obj">Potos<lb break="no" rend="no-hyphen"/></w>
+      <placeName ref="#place_Potosi">
+        <w lemma="Potosi" pos="PROPN" n="15" head="14" deprel="obj" manual="1">Potos<lb break="no" rend="no-hyphen"/></w>
+      </placeName>
     </s>
   </p>
 </div>
