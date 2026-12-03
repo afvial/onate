@@ -105,9 +105,9 @@ def load_index(path):
 
 def load_lila(path):
     """Lemas que LiLa no tiene (estado no_encontrado en lila/pendientes.tsv)."""
-    out = set()
     if not path or not Path(path).exists():
-        return out
+        return None
+    out = set()
     for line in Path(path).read_text(encoding="utf-8").splitlines()[1:]:
         c = line.split("\t")
         if len(c) > 2 and c[0] == "no_encontrado":
@@ -186,7 +186,7 @@ def main():
             reasons.append("dígitos")
         # palabra desconocida: su lema no está en LiLa (o, sin pendientes.tsv,
         # LatinCy no le encontró lema y devolvió la propia forma)
-        unknown = (t["l"] in no_lila) if no_lila else (not t["l"] or canon(t["l"]) == w)
+        unknown = (t["l"] in no_lila) if no_lila is not None else (not t["l"] or canon(t["l"]) == w)
         if unknown and freq[w] <= a.max_frec and len(w) >= 4:
             # una forma flexiva del mismo lema no es una corrección (legem / lege)
             sug = [x for x in suggest(w, abbr(t)) if lemma_of[x[2]] != t["l"]]
@@ -277,7 +277,7 @@ document.getElementById("only").onchange = e => document.getElementById("list").
     out = Path(a.html); out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page, encoding="utf-8")
     print(f"✓ {len(found)} sospechosas ({n_by[0]} corrección probable, {n_by[1]} dígitos, {n_by[2]} sin LiLa)"
-          + (f" — {len(no_lila)} lemas sin LiLa leídos de {a.lila}" if no_lila else " — sin lila/pendientes.tsv"), file=sys.stderr)
+          + (f" — {len(no_lila)} lemas sin LiLa leídos de {a.lila}" if no_lila is not None else " — sin lila/pendientes.tsv"), file=sys.stderr)
     print(f"  → {out}\n  → {tsv}", file=sys.stderr)
 
 
