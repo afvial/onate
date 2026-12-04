@@ -1915,7 +1915,14 @@ lex:ago_VERB
         [ a ontolex:Form ; ontolex:writtenRep "agendum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "agimus"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "agunt"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "egimus"@la ] .
+        [ a ontolex:Form ; ontolex:writtenRep "egimus"@la ] ;
+    ontolex:sense lex:ago_VERB_01036184-v .
+
+lex:ago_VERB_01036184-v
+    a ontolex:LexicalSense ;
+    ontolex:isLexicalizedSenseOf lwn:01036184-v ;
+    skos:definition "to consider or examine in speech or writing"@en ;
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_2_t24 ] .
 
 lex:aio_VERB
     a ontolex:Word ;
@@ -4155,7 +4162,15 @@ lex:dico_VERB
         [ a ontolex:Form ; ontolex:writtenRep "dixerit"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "dixi"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "diximus"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "dixit"@la ] .
+        [ a ontolex:Form ; ontolex:writtenRep "dixit"@la ] ;
+    ontolex:sense lex:dico_VERB_00973047-v .
+
+lex:dico_VERB_00973047-v
+    a ontolex:LexicalSense ;
+    ontolex:isLexicalizedSenseOf lwn:00973047-v ;
+    skos:definition "ascribe a quality to or give a name of a common noun that reflects a quality"@en ;
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_2_t4 ] ,
+        [ a frac:Attestation ; frac:locus tok:s_p34der_2_t10 ] .
 
 lex:dicto_VERB
     a ontolex:Word ;
@@ -4169,8 +4184,7 @@ lex:dictum_NOUN
     rdfs:label "dictum"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
     ontolex:canonicalForm lilalem:100416 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "dictis"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "dictum"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "dictis"@la ] .
 
 lex:dictus_ADJ
     a ontolex:Word ;
@@ -4796,7 +4810,15 @@ lex:emptio_NOUN
         [ a ontolex:Form ; ontolex:writtenRep "emptioni"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "emptionibus"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "emptionis"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "emptionum"@la ] .
+        [ a ontolex:Form ; ontolex:writtenRep "emptionum"@la ] ;
+    ontolex:sense lex:emptio_NOUN_06535833-n .
+
+lex:emptio_NOUN_06535833-n
+    a ontolex:LexicalSense ;
+    ontolex:isLexicalizedSenseOf lwn:06535833-n ;
+    skos:definition "a contract stating the terms of a purchase"@en ;
+    skos:editorialNote "Materia del tratado: el contrato de compraventa (emptio-venditio)"@es ;
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_2_t17 ] .
 
 lex:emptor_NOUN
     a ontolex:Word ;
@@ -6712,7 +6734,15 @@ lex:inuenio_VERB
         [ a ontolex:Form ; ontolex:writtenRep "inueniendum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "inueniet"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "inuenire"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "inuenitur"@la ] .
+        [ a ontolex:Form ; ontolex:writtenRep "inuenitur"@la ] ;
+    ontolex:sense lex:inuenio_VERB_02158938-v .
+
+lex:inuenio_VERB_02158938-v
+    a ontolex:LexicalSense ;
+    ontolex:isLexicalizedSenseOf lwn:02158938-v ;
+    skos:definition "discover or determine the existence, presence, or fact of"@en ;
+    skos:editorialNote "'Se da, existe en'; ningún synset exacto"@es ;
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_2_t27 ] .
 
 lex:inuicem_ADV
     a ontolex:Word ;
@@ -7577,14 +7607,28 @@ lex:materia_NOUN
     ontolex:canonicalForm lilalem:111691 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "materia"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "materiae"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "materiam"@la ] .
+        [ a ontolex:Form ; ontolex:writtenRep "materiam"@la ] ;
+    ontolex:sense lex:materia_NOUN_06612141-n .
+
+lex:materia_NOUN_06612141-n
+    a ontolex:LexicalSense ;
+    ontolex:isLexicalizedSenseOf lwn:06612141-n ;
+    skos:definition "the subject matter of a conversation or discussion"@en ;
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_2_t16 ] .
 
 lex:materialis_ADJ
     a ontolex:Word ;
     rdfs:label "materialis"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
     ontolex:canonicalForm lilalem:111693 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "materialibus"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "materialibus"@la ] ;
+    ontolex:sense lex:materialis_ADJ_00629641-a .
+
+lex:materialis_ADJ_00629641-a
+    a ontolex:LexicalSense ;
+    ontolex:isLexicalizedSenseOf lwn:00629641-a ;
+    skos:definition "derived from or composed of matter"@en ;
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_2_t32 ] .
 
 lex:mediocris_ADJ
     a ontolex:Word ;
@@ -9671,8 +9715,16 @@ lex:pretium_NOUN
         [ a ontolex:Form ; ontolex:writtenRep "pretiorum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "pretium"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "pretiùm"@la ] ;
+    ontolex:sense lex:pretium_NOUN_05145473-n ;
     ontolex:sense lex:pretium_NOUN_05171334-n ;
     ontolex:sense lex:pretium_NOUN_13434666-n .
+
+lex:pretium_NOUN_05145473-n
+    a ontolex:LexicalSense ;
+    ontolex:isLexicalizedSenseOf lwn:05145473-n ;
+    skos:definition "the quality that renders something desirable or valuable or useful"@en ;
+    skos:editorialNote "Pretium latissime dictum: valor de cualquier cosa, material o espiritual; = aestimatio"@es ;
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_2_t1 ] .
 
 lex:pretium_NOUN_05171334-n
     a ontolex:LexicalSense ;
@@ -10793,7 +10845,15 @@ lex:res_NOUN
         [ a ontolex:Form ; ontolex:writtenRep "rem"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "rerum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "res"@la ] ;
+    ontolex:sense lex:res_NOUN_00002452-n ;
     ontolex:sense lex:res_NOUN_00032912-n .
+
+lex:res_NOUN_00002452-n
+    a ontolex:LexicalSense ;
+    ontolex:isLexicalizedSenseOf lwn:00002452-n ;
+    skos:definition "a separate and self-contained entity"@en ;
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_2_t30 ] ,
+        [ a frac:Attestation ; frac:locus tok:s_p34der_2_t45 ] .
 
 lex:res_NOUN_00032912-n
     a ontolex:LexicalSense ;
@@ -11529,7 +11589,14 @@ lex:spiritualis_ADJ
     rdfs:label "spiritualis"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
     ontolex:canonicalForm lilalem:125404 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "spiritualibus"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "spiritualibus"@la ] ;
+    ontolex:sense lex:spiritualis_ADJ_00634034-s .
+
+lex:spiritualis_ADJ_00634034-s
+    a ontolex:LexicalSense ;
+    ontolex:isLexicalizedSenseOf lwn:00634034-s ;
+    skos:definition "lacking material body or form or substance"@en ;
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_2_t35 ] .
 
 lex:splendidus_ADJ
     a ontolex:Word ;
@@ -12243,7 +12310,14 @@ lex:transcendo_VERB
     rdfs:label "transcendo"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
     ontolex:canonicalForm lilalem:128578 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "transcendit"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "transcendit"@la ] ;
+    ontolex:sense lex:transcendo_VERB_02675266-v .
+
+lex:transcendo_VERB_02675266-v
+    a ontolex:LexicalSense ;
+    ontolex:isLexicalizedSenseOf lwn:02675266-v ;
+    skos:definition "be greater in scope or size than some standard"@en ;
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_2_t11 ] .
 
 lex:transeo_VERB
     a ontolex:Word ;
@@ -12560,7 +12634,14 @@ lex:uenditio_NOUN
         [ a ontolex:Form ; ontolex:writtenRep "venditiones"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "venditioni"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "venditionis"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "venditionum"@la ] .
+        [ a ontolex:Form ; ontolex:writtenRep "venditionum"@la ] ;
+    ontolex:sense lex:uenditio_NOUN_06539842-n .
+
+lex:uenditio_NOUN_06539842-n
+    a ontolex:LexicalSense ;
+    ontolex:isLexicalizedSenseOf lwn:06539842-n ;
+    skos:definition "an agreement (or contract) in which property is transferred from the seller (vendor) to the buyer (vendee) for a fixed price in money (paid or agreed to be paid by the buyer)"@en ;
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_2_t20 ] .
 
 lex:uendito_VERB
     a ontolex:Word ;

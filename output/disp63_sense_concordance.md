@@ -1,6 +1,6 @@
 # Concordancia de sentidos — Disp. LXIII
 
-30 ocurrencias ancladas, 22 lema(s) distinto(s).
+43 ocurrencias ancladas, 31 lema(s) distinto(s).
 
 
 ## aequalis  (1 ocurrencia(s), 1 sentido(s) distinto(s))
@@ -39,7 +39,7 @@
 
 | Página/col | §  | Forma | Traducción |
 |---|---|---|---|
-| pg_63_34_der | 2 | æſtimatio | El precio se dice tanto en sentido amplísimo como en sentido estricto: dicho en sentido am… |
+| pg_63_34_der | 2 | æſtimatio | Price is said both in the broadest sense and in the strict sense: taken in the broadest se… |
 
 ### [05744094-n](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05744094-n)
 ↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05744094-n
@@ -51,6 +51,18 @@
 | Página/col | §  | Forma | Traducción |
 |---|---|---|---|
 | pg_63_34_der | 6 | ęſtimatione | Observada esta diferencia: que el juicio de Dios en la estimación de las cosas es siempre … |
+
+## ago  (1 ocurrencia(s), 1 sentido(s) distinto(s))
+
+
+### [01036184-v](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/01036184-v)
+↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/01036184-v
+
+> to consider or examine in speech or writing
+
+| Página/col | §  | Forma | Traducción |
+|---|---|---|---|
+| pg_63_34_der | 2 | agimus | Price is said both in the broadest sense and in the strict sense: taken in the broadest se… |
 
 ## consisto  (1 ocurrencia(s), 1 sentido(s) distinto(s))
 
@@ -90,6 +102,19 @@
 |---|---|---|---|
 | pg_63_34_der | 1 | definitionem | Before we come to the division of price, we must define price in general, although I have … |
 
+## dico  (2 ocurrencia(s), 1 sentido(s) distinto(s))
+
+
+### [00973047-v](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00973047-v)
+↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00973047-v
+
+> ascribe a quality to or give a name of a common noun that reflects a quality
+
+| Página/col | §  | Forma | Traducción |
+|---|---|---|---|
+| pg_63_34_der | 2 | dicitur | Price is said both in the broadest sense and in the strict sense: taken in the broadest se… |
+| pg_63_34_der | 2 | dictum | Price is said both in the broadest sense and in the strict sense: taken in the broadest se… |
+
 ## differentia  (1 ocurrencia(s), 1 sentido(s) distinto(s))
 
 
@@ -128,6 +153,20 @@
 |---|---|---|---|
 | pg_63_34_der | 7 | detur | Ahora bien, así como la justicia especial conmutativa consiste en la recta ponderación de … |
 
+## emptio  (1 ocurrencia(s), 1 sentido(s) distinto(s))
+
+
+### [06535833-n](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/06535833-n)
+↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/06535833-n
+
+> a contract stating the terms of a purchase
+
+*Materia del tratado: el contrato de compraventa (emptio-venditio)*
+
+| Página/col | §  | Forma | Traducción |
+|---|---|---|---|
+| pg_63_34_der | 2 | emptionum | Price is said both in the broadest sense and in the strict sense: taken in the broadest se… |
+
 ## fallax  (1 ocurrencia(s), 1 sentido(s) distinto(s))
 
 
@@ -154,6 +193,20 @@
 |---|---|---|---|
 | pg_63_34_der | 1 | genere | Before we come to the division of price, we must define price in general, although I have … |
 
+## inuenio  (1 ocurrencia(s), 1 sentido(s) distinto(s))
+
+
+### [02158938-v](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02158938-v)
+↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02158938-v
+
+> discover or determine the existence, presence, or fact of
+
+*'Se da, existe en'; ningún synset exacto*
+
+| Página/col | §  | Forma | Traducción |
+|---|---|---|---|
+| pg_63_34_der | 2 | inuenitur | Price is said both in the broadest sense and in the strict sense: taken in the broadest se… |
+
 ## iudicium  (3 ocurrencia(s), 1 sentido(s) distinto(s))
 
 
@@ -167,6 +220,30 @@
 | pg_63_34_der | 6 | iudicium | Observada esta diferencia: que el juicio de Dios en la estimación de las cosas es siempre … |
 | pg_63_34_der | 6 | iudiciorum | Observada esta diferencia: que el juicio de Dios en la estimación de las cosas es siempre … |
 | pg_63_34_der | 6 | iudicium | Observada esta diferencia: que el juicio de Dios en la estimación de las cosas es siempre … |
+
+## materia  (1 ocurrencia(s), 1 sentido(s) distinto(s))
+
+
+### [06612141-n](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/06612141-n)
+↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/06612141-n
+
+> the subject matter of a conversation or discussion
+
+| Página/col | §  | Forma | Traducción |
+|---|---|---|---|
+| pg_63_34_der | 2 | materiam | Price is said both in the broadest sense and in the strict sense: taken in the broadest se… |
+
+## materialis  (1 ocurrencia(s), 1 sentido(s) distinto(s))
+
+
+### [00629641-a](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00629641-a)
+↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00629641-a
+
+> derived from or composed of matter
+
+| Página/col | §  | Forma | Traducción |
+|---|---|---|---|
+| pg_63_34_der | 2 | materialibus | Price is said both in the broadest sense and in the strict sense: taken in the broadest se… |
 
 ## mendax  (2 ocurrencia(s), 2 sentido(s) distinto(s))
 
@@ -243,8 +320,19 @@
 |---|---|---|---|
 | pg_63_34_der | 7 | pondere | Ahora bien, así como la justicia especial conmutativa consiste en la recta ponderación de … |
 
-## pretium  (5 ocurrencia(s), 2 sentido(s) distinto(s))
+## pretium  (6 ocurrencia(s), 3 sentido(s) distinto(s))
 
+
+### [05145473-n](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05145473-n)
+↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05145473-n
+
+> the quality that renders something desirable or valuable or useful
+
+*Pretium latissime dictum: valor de cualquier cosa, material o espiritual; = aestimatio*
+
+| Página/col | §  | Forma | Traducción |
+|---|---|---|---|
+| pg_63_34_der | 2 | Pretium | Price is said both in the broadest sense and in the strict sense: taken in the broadest se… |
 
 ### [price](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05171334-n)
 ↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05171334-n
@@ -295,8 +383,18 @@
 |---|---|---|---|
 | pg_63_34_der | 1 | repererim | Before we come to the division of price, we must define price in general, although I have … |
 
-## res  (1 ocurrencia(s), 1 sentido(s) distinto(s))
+## res  (3 ocurrencia(s), 2 sentido(s) distinto(s))
 
+
+### [00002452-n](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00002452-n)
+↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00002452-n
+
+> a separate and self-contained entity
+
+| Página/col | §  | Forma | Traducción |
+|---|---|---|---|
+| pg_63_34_der | 2 | rebus | Price is said both in the broadest sense and in the strict sense: taken in the broadest se… |
+| pg_63_34_der | 2 | rei | Price is said both in the broadest sense and in the strict sense: taken in the broadest se… |
 
 ### [00032912-n](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00032912-n)
 ↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00032912-n
@@ -308,6 +406,42 @@
 | Página/col | §  | Forma | Traducción |
 |---|---|---|---|
 | pg_63_34_der | 7 | rerum | Ahora bien, así como la justicia especial conmutativa consiste en la recta ponderación de … |
+
+## spiritualis  (1 ocurrencia(s), 1 sentido(s) distinto(s))
+
+
+### [00634034-s](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00634034-s)
+↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00634034-s
+
+> lacking material body or form or substance
+
+| Página/col | §  | Forma | Traducción |
+|---|---|---|---|
+| pg_63_34_der | 2 | ſpiritualibus | Price is said both in the broadest sense and in the strict sense: taken in the broadest se… |
+
+## transcendo  (1 ocurrencia(s), 1 sentido(s) distinto(s))
+
+
+### [02675266-v](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02675266-v)
+↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02675266-v
+
+> be greater in scope or size than some standard
+
+| Página/col | §  | Forma | Traducción |
+|---|---|---|---|
+| pg_63_34_der | 2 | tranſcendit | Price is said both in the broadest sense and in the strict sense: taken in the broadest se… |
+
+## uenditio  (1 ocurrencia(s), 1 sentido(s) distinto(s))
+
+
+### [06539842-n](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/06539842-n)
+↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/06539842-n
+
+> an agreement (or contract) in which property is transferred from the seller (vendor) to the buyer (vendee) for a fixed price in money (paid or agreed to be paid by the buyer)
+
+| Página/col | §  | Forma | Traducción |
+|---|---|---|---|
+| pg_63_34_der | 2 | venditionum | Price is said both in the broadest sense and in the strict sense: taken in the broadest se… |
 
 ## uenio  (1 ocurrencia(s), 1 sentido(s) distinto(s))
 

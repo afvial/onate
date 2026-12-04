@@ -590,8 +590,15 @@
               </expan>
             </choice>
             <w lemma="in" lemmaRef="lila:106748" pos="ADP" n="31" head="32" deprel="case">in</w>
-            <w lemma="l" pos="NUM" n="32" head="22" deprel="orphan">l</w>
-            <w lemma="§" pos="PUNCT" n="33" head="32" deprel="nmod">§.</w>
+            <choice>
+              <abbr>
+                <w>l</w>
+              </abbr>
+              <expan>
+                <w lemma="lex" lemmaRef="lila:110351" pos="NOUN" msd="Case=Abl|Gender=Fem|Number=Sing" n="32" head="22" deprel="orphan">lege</w>
+              </expan>
+            </choice>
+            <w lemma="§" pos="PUNCT" msd="Case=Gen|Gender=Fem|Number=Sing" n="33" head="32" deprel="nmod">§.</w>
             <choice>
               <abbr>
                 <w>fin.</w>
@@ -635,7 +642,7 @@
                 <w>D.</w>
               </abbr>
               <expan>
-                <w lemma="diuus" lemmaRef="lila:97990" pos="ADJ" msd="Case=Nom|Gender=Masc|Number=Sing" n="39" head="22" deprel="conj">Divus</w>
+                <w lemma="diuus" lemmaRef="lila:97990" pos="ADJ" msd="Case=Nom|Gender=Masc|Number=Sing" n="39" head="32" deprel="amod">Divus</w>
               </expan>
             </choice>
             <author ref="#pers_ThomasAquinas">
@@ -644,7 +651,7 @@
                   <w>Tho.</w>
                 </abbr>
                 <expan>
-                  <w lemma="Thomas" lemmaRef="lila:23524" pos="PROPN" msd="Case=Nom|Gender=Masc|Number=Sing" n="40" head="22" deprel="conj">Thomas</w>
+                  <w lemma="Thomas" lemmaRef="lila:23524" pos="PROPN" msd="Case=Nom|Gender=Masc|Number=Sing" n="40" head="39" deprel="nsubj">Thomas</w>
                 </expan>
               </choice>
             </author>
@@ -661,7 +668,7 @@
                 <w>q.</w>
               </abbr>
               <expan>
-                <w lemma="quaestio" lemmaRef="lila:121052" pos="NOUN" msd="Case=Nom|Gender=Fem|Number=Sing" n="43" head="2" deprel="conj">quaestio</w>
+                <w lemma="quaestio" lemmaRef="lila:121052" pos="NOUN" msd="Case=Nom|Gender=Fem|Number=Sing" n="43" head="22" deprel="conj">quaestio</w>
               </expan>
             </choice>
             <biblScope unit="quaestio">
@@ -673,14 +680,14 @@
                 <w>artic.</w>
               </abbr>
               <expan>
-                <w lemma="articulus" lemmaRef="lila:90117" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="45" head="43" deprel="orphan">articulo</w>
+                <w lemma="articulus" lemmaRef="lila:90117" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="45" head="22" deprel="orphan">articulo</w>
               </expan>
             </choice>
             <biblScope unit="articulus">
               <w lemma="1" pos="NUM" n="46" head="45" deprel="nummod">1</w>
             </biblScope>
             <pc type="other">.</pc>
-            <w lemma="ad" lemmaRef="lila:87344" pos="ADV" n="47" head="43" deprel="orphan">ad</w>
+            <w lemma="ad" lemmaRef="lila:87344" pos="ADV" n="47" head="45" deprel="punct">ad</w>
             <biblScope unit="ad">
               <w lemma="1" pos="NUM" n="48" head="47" deprel="fixed">1</w>
             </biblScope>
@@ -688,7 +695,7 @@
             <lb n="24"/>
           </bibl>
         </cit>
-        <w lemma="ubi" lemmaRef="lila:129639" pos="ADV" n="49" head="47" deprel="fixed">Vbi</w>
+        <w lemma="ubi" lemmaRef="lila:129639" pos="ADV" n="49" head="79" deprel="advcl">Vbi</w>
         <cit xml:id="cit_p36_izq_Aragon_ST_7">
           <bibl corresp="#bib_Aragon_ST" cert="high">
             <author ref="#pers_Aragon">
@@ -894,7 +901,7 @@
                   <w>Mai.</w>
                 </abbr>
                 <expan>
-                  <w lemma="Maior" pos="PROPN" msd="Case=Nom|Gender=Masc|Number=Sing" manual="1" n="79" head="2" deprel="amod">Maior</w>
+                  <w lemma="Maior" pos="PROPN" msd="Case=Nom|Gender=Masc|Number=Sing" manual="1" n="79" head="22" deprel="conj">Maior</w>
                 </expan>
               </choice>
             </author>
@@ -1116,7 +1123,7 @@
                 <w>lib.</w>
               </abbr>
               <expan>
-                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" n="110" head="81" deprel="orphan">libro</w>
+                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Abl|Gender=Masc|Number=Sing" manual="1" n="110" head="81" deprel="orphan">libro</w>
               </expan>
             </choice>
             <w lemma="de" lemmaRef="lila:97932" pos="ADP" n="111" head="113" deprel="case">de</w>
@@ -1276,7 +1283,7 @@
                 <w>lib.</w>
               </abbr>
               <expan>
-                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Dat|Gender=Masc|Number=Sing" n="132" head="131" deprel="obl">libro</w>
+                <w lemma="liber" lemmaRef="lila:110382" pos="NOUN" msd="Case=Dat|Gender=Masc|Number=Sing" manual="1" n="132" head="131" deprel="obl">libro</w>
               </expan>
             </choice>
             <biblScope unit="book">

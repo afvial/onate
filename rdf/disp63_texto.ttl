@@ -4642,7 +4642,7 @@ tok:s_p34der_2
     nif:anchorOf "Pretium et latissimè dicitur, et strictè: latissime dictum transcendit nostrum propositum, et materiam emptionum, et venditionum, de qua agimus, et inuenitur in omnibus rebus tam materialibus, quam spiritualibus, et nihil est aliud, quàm aestimatio cuiusque rei."@la ;
     dct:isPartOf tok:p34der ;
     onate:n 2 ;
-    onate:translation "El precio se dice tanto en sentido amplísimo como en sentido estricto: dicho en sentido amplísimo, trasciende nuestro propósito y la materia de las compraventas de las que tratamos, y se halla en todas las cosas, tanto materiales como espirituales, y no es otra cosa que la estimación de cada cosa."@es ;
+    onate:translation "Price is said both in the broadest sense and in the strict sense: taken in the broadest sense, it goes beyond our purpose and the subject matter of purchases and sales which we are treating, and it is found in all things, material as well as spiritual, and it is nothing other than the estimation of each thing."@es ;
     nif:firstWord tok:s_p34der_2_t1 .
 
 tok:s_p34der_2_t1
@@ -4756,9 +4756,16 @@ tok:s_p34der_2_t10
     nif:anchorOf "dictum"@la ;
     nif:sentence tok:s_p34der_2 ;
     nif:nextWord tok:s_p34der_2_t11 ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    lila:hasLemma lilalem:100416 ;
-    onate:lexicalEntry lex:dictum_NOUN ;
+    lexinfo:partOfSpeech lexinfo:verb ;
+    lexinfo:aspect lexinfo:perfective ;
+    lexinfo:case lexinfo:nominativeCase ;
+    lexinfo:gender lexinfo:neuter ;
+    lexinfo:number lexinfo:singular ;
+    lexinfo:verbFormMood lexinfo:participle ;
+    lexinfo:voice lexinfo:passiveVoice ;
+    onate:ud "Aspect=Perf|Case=Nom|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass" ;
+    lila:hasLemma lilalem:99302 ;
+    onate:lexicalEntry lex:dico_VERB ;
     conll:HEAD tok:s_p34der_2_t4 ;
     conll:EDGE "conj" ;
     onate:line 6 ;
