@@ -13,7 +13,8 @@ Subcomandos:
            [--match-occ N] [--occ N] [--gloss EN] [--nota TXT] [--force]
 
       <forma>  la palabra tal como sale en `siguiente` (también vale sin
-               ſ/æ/acentos: 'aestimatio' encuentra 'æſtimatio')
+               ſ/æ/acentos ni abreviaturas: 'aestimatio' encuentra 'æſtimatio',
+               'definiendum' encuentra 'definiendū')
       <synset> id del synset, p. ej. 05171334-n (el que lista `siguiente`)
       --match  palabra o frase de la TRADUCCIÓN que se resalta
       --occ    si la forma latina aparece varias veces en la oración (def. 1)
@@ -64,6 +65,28 @@ def fold(s: str) -> str:
     s = unicodedata.normalize("NFD", s)
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
     return s.lower().replace("v", "u").replace("j", "i")
+
+
+_NASAL_MARKS = {"\u0304", "\u0303"}   # macrón y tilde: abreviatura de m/n
+
+
+def fold_variants(s: str) -> set:
+    """Formas desarrolladas posibles de una palabra abreviada, ya plegadas con fold():
+    ū/ũ → um/un (definiendū → definiendum), q; → que, ę → ae."""
+    s = (s.replace("ſ", "s").replace("æ", "ae").replace("Æ", "Ae").replace("œ", "oe")
+          .replace("Œ", "Oe").replace("ę", "ae").replace("Ę", "Ae").replace("q;", "que"))
+    out = [""]
+    for c in unicodedata.normalize("NFD", s):
+        if c in _NASAL_MARKS:
+            out = [o + x for o in out for x in ("m", "n")][:64]
+        elif unicodedata.category(c) != "Mn":
+            out = [o + c for o in out]
+    return {o.lower().replace("v", "u").replace("j", "i") for o in out}
+
+
+def same_word(a: str, b: str) -> bool:
+    """True si a y b son la misma palabra con o sin abreviaturas, ſ, æ, u/v…"""
+    return a == b or fold(a) == fold(b) or bool(fold_variants(a) & fold_variants(b))
 
 
 def synset_of(uri_or_id: str):
@@ -135,7 +158,7 @@ def cmd_anclar(a):
 
     tokens, refs = sentence_tokens(a.src_xml, a.n)
     hits = [t for t in tokens if t["text"] == a.forma] or \
-           [t for t in tokens if fold(t["text"]) == fold(a.forma)]
+           [t for t in tokens if same_word(t["text"], a.forma)]
     if len(hits) < a.occ:
         forms = ", ".join(sorted({t["text"] for t in tokens}))
         sys.exit(f"'{a.forma}' (aparición {a.occ}) no está en la oración {a.n}.\nFormas: {forms}")

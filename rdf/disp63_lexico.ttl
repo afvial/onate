@@ -695,12 +695,6 @@ lex:97_NUM
     lexinfo:partOfSpeech lexinfo:numeral ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "97"@la ] .
 
-lex:Alioqui_PROPN
-    a ontolex:Word ;
-    rdfs:label "Alioqui"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "alioqui"@la ] .
-
 lex:Aluarez_PROPN
     a ontolex:Word ;
     rdfs:label "Aluarez"@la ;
@@ -724,8 +718,7 @@ lex:Angelus_PROPN
     a ontolex:Word ;
     rdfs:label "Angelus"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "angelorum"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "angelus"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "angelus"@la ] .
 
 lex:Antoninus_PROPN
     a ontolex:Word ;
@@ -778,7 +771,7 @@ lex:Baldus_PROPN
     a ontolex:Word ;
     rdfs:label "Baldus"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "bald"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "baldus"@la ] .
 
 lex:Bannes_PROPN
     a ontolex:Word ;
@@ -798,12 +791,6 @@ lex:Bar_PROPN
     lexinfo:partOfSpeech lexinfo:properNoun ;
     ontolex:canonicalForm lilalem:601 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "bar"@la ] .
-
-lex:Baratae_PROPN
-    a ontolex:Word ;
-    rdfs:label "Baratae"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "baratae"@la ] .
 
 lex:Barth_PROPN
     a ontolex:Word ;
@@ -855,29 +842,17 @@ lex:Conradus_PROPN
     lexinfo:partOfSpeech lexinfo:properNoun ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "conradus"@la ] .
 
-lex:Cordub_PROPN
+lex:Corduba_PROPN
     a ontolex:Word ;
-    rdfs:label "Cordub"@la ;
+    rdfs:label "Corduba"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "cordub"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "corduba"@la ] .
 
 lex:Covarrubias_PROPN
     a ontolex:Word ;
     rdfs:label "Covarrubias"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "covarrubias"@la ] .
-
-lex:Demum_PROPN
-    a ontolex:Word ;
-    rdfs:label "Demum"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "demum"@la ] .
-
-lex:Desudo_PROPN
-    a ontolex:Word ;
-    rdfs:label "Desudo"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "desudabit"@la ] .
 
 lex:Deus_PROPN
     a ontolex:Word ;
@@ -890,20 +865,16 @@ lex:Digesta_PROPN
     a ontolex:Word ;
     rdfs:label "Digesta"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "digesta"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "digesta"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "digestis"@la ] .
 
 lex:Doctor_PROPN
     a ontolex:Word ;
     rdfs:label "Doctor"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:canonicalForm lilalem:99985 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "doctore"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "doctoris"@la ] .
-
-lex:Dux_PROPN
-    a ontolex:Word ;
-    rdfs:label "Dux"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "duces"@la ] .
 
 lex:Emmanuel_PROPN
     a ontolex:Word ;
@@ -922,6 +893,7 @@ lex:Ethica_PROPN
     a ontolex:Word ;
     rdfs:label "Ethica"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:canonicalForm lilalem:101546 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "ethica"@la ] .
 
 lex:Euagrius_PROPN
@@ -957,12 +929,6 @@ lex:Filliucius_PROPN
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "filliuccius"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "filliucius"@la ] .
 
-lex:Filliuec_PROPN
-    a ontolex:Word ;
-    rdfs:label "Filliuec"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "filliuec"@la ] .
-
 lex:Gabriel_PROPN
     a ontolex:Word ;
     rdfs:label "Gabriel"@la ;
@@ -976,11 +942,11 @@ lex:Gallia_PROPN
     ontolex:canonicalForm lilalem:7760 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "gallia"@la ] .
 
-lex:Gandau_PROPN
+lex:Gandauensis_PROPN
     a ontolex:Word ;
-    rdfs:label "Gandau"@la ;
+    rdfs:label "Gandauensis"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "gandau"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "gandauensis"@la ] .
 
 lex:Garcia_PROPN
     a ontolex:Word ;
@@ -1007,17 +973,11 @@ lex:Gregorius_PROPN
     ontolex:canonicalForm lilalem:8375 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "gregorius"@la ] .
 
-lex:Gutier_PROPN
+lex:Gutierrez_PROPN
     a ontolex:Word ;
-    rdfs:label "Gutier"@la ;
+    rdfs:label "Gutierrez"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "gutier"@la ] .
-
-lex:Guttier_PROPN
-    a ontolex:Word ;
-    rdfs:label "Guttier"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "guttier"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "gutierrez"@la ] .
 
 lex:Hieronymus_PROPN
     a ontolex:Word ;
@@ -1058,6 +1018,13 @@ lex:Iacob_PROPN
     ontolex:canonicalForm lilalem:10795 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "iacob"@la ] .
 
+lex:India_PROPN
+    a ontolex:Word ;
+    rdfs:label "India"@la ;
+    lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:canonicalForm lilalem:10278 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "indijs"@la ] .
+
 lex:Innocentius_PROPN
     a ontolex:Word ;
     rdfs:label "Innocentius"@la ;
@@ -1088,6 +1055,7 @@ lex:Italus_PROPN
     a ontolex:Word ;
     rdfs:label "Italus"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:canonicalForm lilalem:109128 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "itali"@la ] .
 
 lex:Iudex_PROPN
@@ -1103,12 +1071,6 @@ lex:Labeo_PROPN
     lexinfo:partOfSpeech lexinfo:properNoun ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "labeo"@la ] .
 
-lex:Ledesm_PROPN
-    a ontolex:Word ;
-    rdfs:label "Ledesm"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "ledesm."@la ] .
-
 lex:Ledesma_PROPN
     a ontolex:Word ;
     rdfs:label "Ledesma"@la ;
@@ -1120,12 +1082,6 @@ lex:Lessius_PROPN
     rdfs:label "Lessius"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "lessius"@la ] .
-
-lex:Liceret_PROPN
-    a ontolex:Word ;
-    rdfs:label "Liceret"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "liceret"@la ] .
 
 lex:Lima_PROPN
     a ontolex:Word ;
@@ -1145,12 +1101,6 @@ lex:Ludovicus_PROPN
     lexinfo:partOfSpeech lexinfo:properNoun ;
     ontolex:canonicalForm lilalem:170097 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "ludovicus"@la ] .
-
-lex:Magnus_PROPN
-    a ontolex:Word ;
-    rdfs:label "Magnus"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "magnus"@la ] .
 
 lex:Maior_PROPN
     a ontolex:Word ;
@@ -1178,12 +1128,6 @@ lex:Marcellus_PROPN
     lexinfo:partOfSpeech lexinfo:properNoun ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "marcellus"@la ] .
 
-lex:Marchiones_PROPN
-    a ontolex:Word ;
-    rdfs:label "Marchiones"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "marchiones"@la ] .
-
 lex:Medina_PROPN
     a ontolex:Word ;
     rdfs:label "Medina"@la ;
@@ -1196,17 +1140,17 @@ lex:Mercatus_PROPN
     lexinfo:partOfSpeech lexinfo:properNoun ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "mercatus"@la ] .
 
+lex:Mexia_PROPN
+    a ontolex:Word ;
+    rdfs:label "Mexia"@la ;
+    lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "mexia"@la ] .
+
 lex:Molina_PROPN
     a ontolex:Word ;
     rdfs:label "Molina"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "molina"@la ] .
-
-lex:Nau_PROPN
-    a ontolex:Word ;
-    rdfs:label "Nau"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "nau"@la ] .
 
 lex:Nauarra_PROPN
     a ontolex:Word ;
@@ -1214,6 +1158,12 @@ lex:Nauarra_PROPN
     lexinfo:partOfSpeech lexinfo:properNoun ;
     ontolex:canonicalForm lilalem:135970 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "nauarrae"@la ] .
+
+lex:Nauarrus_PROPN
+    a ontolex:Word ;
+    rdfs:label "Nauarrus"@la ;
+    lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "nauarrus"@la ] .
 
 lex:Navarrus_PROPN
     a ontolex:Word ;
@@ -1285,23 +1235,12 @@ lex:Potosi_PROPN
     lexinfo:partOfSpeech lexinfo:properNoun ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "potossi"@la ] .
 
-lex:Pretia_PROPN
-    a ontolex:Word ;
-    rdfs:label "Pretia"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "pretia"@la ] .
-
 lex:Pretium_PROPN
     a ontolex:Word ;
     rdfs:label "Pretium"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:canonicalForm lilalem:119455 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "pretium"@la ] .
-
-lex:Quintus_PROPN
-    a ontolex:Word ;
-    rdfs:label "Quintus"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quinto"@la ] .
 
 lex:Raymundus_PROPN
     a ontolex:Word ;
@@ -1332,14 +1271,16 @@ lex:Rex_PROPN
     a ontolex:Word ;
     rdfs:label "Rex"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:canonicalForm lilalem:122013 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "rege"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "reges"@la ] .
 
-lex:Richard_PROPN
+lex:Richardus_PROPN
     a ontolex:Word ;
-    rdfs:label "Richard"@la ;
+    rdfs:label "Richardus"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "richard"@la ] .
+    ontolex:canonicalForm lilalem:136103 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "richardus"@la ] .
 
 lex:Roma_PROPN
     a ontolex:Word ;
@@ -1379,12 +1320,6 @@ lex:Salicetus_PROPN
     lexinfo:partOfSpeech lexinfo:properNoun ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "salicetus"@la ] .
 
-lex:Salis_PROPN
-    a ontolex:Word ;
-    rdfs:label "Salis"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "salis"@la ] .
-
 lex:Salon_PROPN
     a ontolex:Word ;
     rdfs:label "Salon"@la ;
@@ -1416,12 +1351,6 @@ lex:Sotus_PROPN
     rdfs:label "Sotus"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "sotus"@la ] .
-
-lex:Summistae_PROPN
-    a ontolex:Word ;
-    rdfs:label "Summistae"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "summistae"@la ] .
 
 lex:Sylvester_PROPN
     a ontolex:Word ;
@@ -1456,29 +1385,12 @@ lex:Trebellianus_ADJ
     ontolex:canonicalForm lilalem:23976 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "trebellianum"@la ] .
 
-lex:Trebells_PROPN
+lex:Trinitas_PROPN
     a ontolex:Word ;
-    rdfs:label "Trebells"@la ;
+    rdfs:label "Trinitas"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "trebell"@la ] .
-
-lex:Trebellus_PROPN
-    a ontolex:Word ;
-    rdfs:label "Trebellus"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "trebell"@la ] .
-
-lex:Trinitates_PROPN
-    a ontolex:Word ;
-    rdfs:label "Trinitates"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:canonicalForm lilalem:128940 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "trinitate"@la ] .
-
-lex:Uasquez_PROPN
-    a ontolex:Word ;
-    rdfs:label "Uasquez"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vasquez"@la ] .
 
 lex:Uazquez_PROPN
     a ontolex:Word ;
@@ -1504,6 +1416,7 @@ lex:Utrum_PROPN
     a ontolex:Word ;
     rdfs:label "Utrum"@la ;
     lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:canonicalForm lilalem:131462 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vtrum"@la ] .
 
 lex:Valentinus_PROPN
@@ -1512,6 +1425,12 @@ lex:Valentinus_PROPN
     lexinfo:partOfSpeech lexinfo:properNoun ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "valent"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "valentinus"@la ] .
+
+lex:Vazquez_PROPN
+    a ontolex:Word ;
+    rdfs:label "Vazquez"@la ;
+    lexinfo:partOfSpeech lexinfo:properNoun ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vasquez"@la ] .
 
 lex:ab_ADP
     a ontolex:Word ;
@@ -1657,12 +1576,14 @@ lex:acus_NOUN
     a ontolex:Word ;
     rdfs:label "acus"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:87333 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "acum"@la ] .
 
-lex:acutissime_ADV
+lex:acute_ADV
     a ontolex:Word ;
-    rdfs:label "acutissime"@la ;
+    rdfs:label "acute"@la ;
     lexinfo:partOfSpeech lexinfo:adverb ;
+    ontolex:canonicalForm lilahyp:113099 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "acutissimè"@la ] .
 
 lex:ad_ADP
@@ -1676,6 +1597,7 @@ lex:ad_ADV
     a ontolex:Word ;
     rdfs:label "ad"@la ;
     lexinfo:partOfSpeech lexinfo:adverb ;
+    ontolex:canonicalForm lilalem:87344 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "ad"@la ] .
 
 lex:adaequalitas_NOUN
@@ -1900,13 +1822,8 @@ lex:aestimator_NOUN
     rdfs:label "aestimator"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
     ontolex:canonicalForm lilalem:87935 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "aestimator"@la ] .
-
-lex:aestimo_NOUN
-    a ontolex:Word ;
-    rdfs:label "aestimo"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "æstimator"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "aestimator"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "æstimator"@la ] .
 
 lex:aestimo_VERB
     a ontolex:Word ;
@@ -1949,6 +1866,7 @@ lex:affectus_NOUN
     a ontolex:Word ;
     rdfs:label "affectus"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:87975 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "affectu"@la ] .
 
 lex:affero_VERB
@@ -2012,7 +1930,8 @@ lex:alias_ADV
     rdfs:label "alias"@la ;
     lexinfo:partOfSpeech lexinfo:adverb ;
     ontolex:canonicalForm lilahyp:1834 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "alias"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "alias"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "aliàs"@la ] .
 
 lex:alibi_ADV
     a ontolex:Word ;
@@ -2042,6 +1961,13 @@ lex:alio_ADV
     lexinfo:partOfSpeech lexinfo:adverb ;
     ontolex:canonicalForm lilahyp:1834 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "aliò"@la ] .
+
+lex:alioqui_ADV
+    a ontolex:Word ;
+    rdfs:label "alioqui"@la ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    ontolex:canonicalForm lilalem:88341 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "alioqui"@la ] .
 
 lex:aliquando_ADV
     a ontolex:Word ;
@@ -2104,8 +2030,8 @@ lex:alius_ADV
     a ontolex:Word ;
     rdfs:label "alius"@la ;
     lexinfo:partOfSpeech lexinfo:adverb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "alias"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "aliàs"@la ] .
+    ontolex:canonicalForm lilahyp:1834 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "alias"@la ] .
 
 lex:alius_DET
     a ontolex:Word ;
@@ -2139,12 +2065,14 @@ lex:allego_VERB
     a ontolex:Word ;
     rdfs:label "allego"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:88373 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "allegata"@la ] .
 
 lex:alo_VERB
     a ontolex:Word ;
     rdfs:label "alo"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:88429 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "alendos"@la ] .
 
 lex:alter_ADJ
@@ -2235,10 +2163,11 @@ lex:ancilla_NOUN
         [ a ontolex:Form ; ontolex:writtenRep "ancillam"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "ancillis"@la ] .
 
-lex:angelus_ADJ
+lex:angelus_NOUN
     a ontolex:Word ;
     rdfs:label "angelus"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:89018 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "angelorum"@la ] .
 
 lex:annoto_VERB
@@ -2345,18 +2274,19 @@ lex:appello_VERB
         [ a ontolex:Form ; ontolex:writtenRep "appellant"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "appellatur"@la ] .
 
-lex:appono_ADJ
-    a ontolex:Word ;
-    rdfs:label "appono"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "appositissimum"@la ] .
-
 lex:appono_VERB
     a ontolex:Word ;
     rdfs:label "appono"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
     ontolex:canonicalForm lilalem:89613 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "apposuit"@la ] .
+
+lex:appositus_ADJ
+    a ontolex:Word ;
+    rdfs:label "appositus"@la ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilahyp:2870 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "appositissimum"@la ] .
 
 lex:appretiatio_NOUN
     a ontolex:Word ;
@@ -2381,12 +2311,6 @@ lex:apud_ADP
     lexinfo:partOfSpeech lexinfo:preposition ;
     ontolex:canonicalForm lilalem:89686 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "apud"@la ] .
-
-lex:ar_ADV
-    a ontolex:Word ;
-    rdfs:label "ar"@la ;
-    lexinfo:partOfSpeech lexinfo:adverb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "ar"@la ] .
 
 lex:arbiter_NOUN
     a ontolex:Word ;
@@ -2419,12 +2343,6 @@ lex:argumentum_NOUN
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "argumenta"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "argumentis"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "argumento"@la ] .
-
-lex:arithmetica_ADJ
-    a ontolex:Word ;
-    rdfs:label "arithmetica"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "arithmetica"@la ] .
 
 lex:arithmeticus_ADJ
     a ontolex:Word ;
@@ -2468,10 +2386,11 @@ lex:artificium_NOUN
     ontolex:canonicalForm lilalem:90124 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "artificio"@la ] .
 
-lex:artus_VERB
+lex:artus_ADJ
     a ontolex:Word ;
     rdfs:label "artus"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:88910 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "arctis"@la ] .
 
 lex:ascendo_VERB
@@ -2551,12 +2470,6 @@ lex:atque_CCONJ
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "ac"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "atque"@la ] .
 
-lex:attendo_ADV
-    a ontolex:Word ;
-    rdfs:label "attendo"@la ;
-    lexinfo:partOfSpeech lexinfo:adverb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "attentissimè"@la ] .
-
 lex:attendo_VERB
     a ontolex:Word ;
     rdfs:label "attendo"@la ;
@@ -2571,10 +2484,18 @@ lex:attendo_VERB
         [ a ontolex:Form ; ontolex:writtenRep "attenditur"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "attentis"@la ] .
 
+lex:attente_ADV
+    a ontolex:Word ;
+    rdfs:label "attente"@la ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    ontolex:canonicalForm lilahyp:112894 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "attentissimè"@la ] .
+
 lex:attingo_VERB
     a ontolex:Word ;
     rdfs:label "attingo"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:90555 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "attingimus"@la ] .
 
 lex:auaritia_NOUN
@@ -2713,12 +2634,12 @@ lex:authoritatiue_ADV
     lexinfo:partOfSpeech lexinfo:adverb ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "authoritatiuè"@la ] .
 
-lex:baratum_NOUN
+lex:barata_NOUN
     a ontolex:Word ;
-    rdfs:label "baratum"@la ;
+    rdfs:label "barata"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:canonicalForm lilalem:34280 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "baratis"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "baratae"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "baratis"@la ] .
 
 lex:beatus_ADJ
     a ontolex:Word ;
@@ -2798,6 +2719,7 @@ lex:caelum_NOUN
     a ontolex:Word ;
     rdfs:label "caelum"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:92231 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "coelo"@la ] .
 
 lex:calamus_NOUN
@@ -2891,16 +2813,11 @@ lex:caritas_NOUN
     ontolex:canonicalForm lilalem:92867 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "charitatem"@la ] .
 
-lex:caro_ADJ
+lex:caro_ADV
     a ontolex:Word ;
     rdfs:label "caro"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "caro"@la ] .
-
-lex:caro_NOUN
-    a ontolex:Word ;
-    rdfs:label "caro"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    ontolex:canonicalForm lilahyp:113549 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "caro"@la ] .
 
 lex:casus_NOUN
@@ -3005,12 +2922,6 @@ lex:cio_VERB
     ontolex:canonicalForm lilalem:93958 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "cit"@la ] .
 
-lex:cipo_VERB
-    a ontolex:Word ;
-    rdfs:label "cipo"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "cipes"@la ] .
-
 lex:circa_ADP
     a ontolex:Word ;
     rdfs:label "circa"@la ;
@@ -3033,7 +2944,9 @@ lex:circumstantia_NOUN
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "circumstantia"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "circumstantiae"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "circumstantias"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "circumstantijs"@la ] .
+        [ a ontolex:Form ; ontolex:writtenRep "circumstantijs"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "circunstantiarum"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "circunstantias"@la ] .
 
 lex:circunstantia_NOUN
     a ontolex:Word ;
@@ -3041,15 +2954,7 @@ lex:circunstantia_NOUN
     lexinfo:partOfSpeech lexinfo:noun ;
     ontolex:canonicalForm lilalem:41689 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "circunstantiae"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "circunstantiarum"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "circunstantias"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "circunstantijs"@la ] .
-
-lex:circunstantiarum_NOUN
-    a ontolex:Word ;
-    rdfs:label "circunstantiarum"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "circunstantiarum"@la ] .
 
 lex:cito_ADV
     a ontolex:Word ;
@@ -3101,12 +3006,6 @@ lex:claudus_ADJ
     lexinfo:partOfSpeech lexinfo:adjective ;
     ontolex:canonicalForm lilalem:94464 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "claudis"@la ] .
-
-lex:co_VERB
-    a ontolex:Word ;
-    rdfs:label "co"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "cuerit"@la ] .
 
 lex:coaequatio_NOUN
     a ontolex:Word ;
@@ -3182,10 +3081,11 @@ lex:collatio_NOUN
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "collatione"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "collationem"@la ] .
 
-lex:collectiuus_ADV
+lex:collectiue_ADV
     a ontolex:Word ;
-    rdfs:label "collectiuus"@la ;
+    rdfs:label "collectiue"@la ;
     lexinfo:partOfSpeech lexinfo:adverb ;
+    ontolex:canonicalForm lilahyp:7421 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "collectiuè"@la ] .
 
 lex:colligo_VERB
@@ -3211,13 +3111,15 @@ lex:colo_VERB
     a ontolex:Word ;
     rdfs:label "colo"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:94916 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "colas"@la ] .
 
-lex:colophonc_NOUN
+lex:colophon_NOUN
     a ontolex:Word ;
-    rdfs:label "colophonc"@la ;
+    rdfs:label "colophon"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "colophonc"@la ] .
+    ontolex:canonicalForm lilalem:94937 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "colophone"@la ] .
 
 lex:comburo_VERB
     a ontolex:Word ;
@@ -3342,12 +3244,14 @@ lex:comparatio_NOUN
     a ontolex:Word ;
     rdfs:label "comparatio"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:95259 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "comparatione"@la ] .
 
 lex:comparo_VERB
     a ontolex:Word ;
     rdfs:label "comparo"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:97455 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "comparandas"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "comparatas"@la ] .
 
@@ -3404,18 +3308,13 @@ lex:compono_VERB
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "componamus"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "componitur"@la ] .
 
-lex:comprehendents_ADJ
-    a ontolex:Word ;
-    rdfs:label "comprehendents"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "comprehendents"@la ] .
-
 lex:comprehendo_VERB
     a ontolex:Word ;
     rdfs:label "comprehendo"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
     ontolex:canonicalForm lilalem:95381 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "comprehendit"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "comprehendentes"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "comprehendit"@la ] .
 
 lex:comprobo_VERB
     a ontolex:Word ;
@@ -3439,12 +3338,6 @@ lex:concedo_VERB
     ontolex:canonicalForm lilalem:95456 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "concedimus"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "concedunt"@la ] .
-
-lex:concio_VERB
-    a ontolex:Word ;
-    rdfs:label "concio"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "conci"@la ] .
 
 lex:concludo_VERB
     a ontolex:Word ;
@@ -3758,12 +3651,6 @@ lex:contra_ADV
     ontolex:canonicalForm lilalem:96323 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "contra"@la ] .
 
-lex:contra_NOUN
-    a ontolex:Word ;
-    rdfs:label "contra"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "contra"@la ] .
-
 lex:contractus_NOUN
     a ontolex:Word ;
     rdfs:label "contractus"@la ;
@@ -3772,6 +3659,7 @@ lex:contractus_NOUN
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "contract"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "contractibus"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "contractu"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "contractum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "contractus"@la ] .
 
 lex:contradictorius_ADJ
@@ -3780,13 +3668,6 @@ lex:contradictorius_ADJ
     lexinfo:partOfSpeech lexinfo:adjective ;
     ontolex:canonicalForm lilalem:96333 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "contradictorio"@la ] .
-
-lex:contraho_NOUN
-    a ontolex:Word ;
-    rdfs:label "contraho"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "contractum"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "contractus"@la ] .
 
 lex:contraho_VERB
     a ontolex:Word ;
@@ -3813,31 +3694,20 @@ lex:contrarius_ADJ
         [ a ontolex:Form ; ontolex:writtenRep "contrario"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "contrarium"@la ] .
 
-lex:contro_VERB
-    a ontolex:Word ;
-    rdfs:label "contro"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:canonicalForm lilalem:43940 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "contro"@la ] .
-
-lex:controuer_NOUN
-    a ontolex:Word ;
-    rdfs:label "controuer"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "controuer"@la ] .
-
 lex:controuersia_NOUN
     a ontolex:Word ;
     rdfs:label "controuersia"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
     ontolex:canonicalForm lilalem:96372 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "controuersias"@la ] ,
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "controuersia"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "controuersias"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "controversia"@la ] .
 
 lex:controuerto_VERB
     a ontolex:Word ;
     rdfs:label "controuerto"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:43963 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "controuertitur"@la ] .
 
 lex:conuenio_VERB
@@ -3869,12 +3739,6 @@ lex:conuentionalis_ADJ
         [ a ontolex:Form ; ontolex:writtenRep "conuentionali"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "conuentionalis"@la ] .
 
-lex:conuentionalius_NOUN
-    a ontolex:Word ;
-    rdfs:label "conuentionalius"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "conuentionalij"@la ] .
-
 lex:conuerto_VERB
     a ontolex:Word ;
     rdfs:label "conuerto"@la ;
@@ -3905,11 +3769,12 @@ lex:corollarie_ADV
     ontolex:canonicalForm lilalem:160560 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "corollariè"@la ] .
 
-lex:corpus_ADV
+lex:corpus_NOUN
     a ontolex:Word ;
     rdfs:label "corpus"@la ;
-    lexinfo:partOfSpeech lexinfo:adverb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "corp"@la ] .
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:96667 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "corpore"@la ] .
 
 lex:corrumpo_VERB
     a ontolex:Word ;
@@ -3924,12 +3789,6 @@ lex:cotidie_ADV
     lexinfo:partOfSpeech lexinfo:adverb ;
     ontolex:canonicalForm lilalem:96794 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quotidie"@la ] .
-
-lex:couduco_VERB
-    a ontolex:Word ;
-    rdfs:label "couduco"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "couducti"@la ] .
 
 lex:creditum_NOUN
     a ontolex:Word ;
@@ -4016,12 +3875,6 @@ lex:curro_VERB
         [ a ontolex:Form ; ontolex:writtenRep "currenti"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "currit"@la ] .
 
-lex:dUae_INTJ
-    a ontolex:Word ;
-    rdfs:label "dUae"@la ;
-    lexinfo:partOfSpeech lexinfo:interjection ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "dvae"@la ] .
-
 lex:damnum_NOUN
     a ontolex:Word ;
     rdfs:label "damnum"@la ;
@@ -4069,7 +3922,15 @@ lex:decerno_VERB
     a ontolex:Word ;
     rdfs:label "decerno"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:98047 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "decernendum"@la ] .
+
+lex:decisio_NOUN
+    a ontolex:Word ;
+    rdfs:label "decisio"@la ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:98078 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "decisionum"@la ] .
 
 lex:declaro_VERB
     a ontolex:Word ;
@@ -4093,12 +3954,6 @@ lex:decurto_VERB
     lexinfo:partOfSpeech lexinfo:verb ;
     ontolex:canonicalForm lilalem:98165 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "decurtet"@la ] .
-
-lex:decus_NOUN
-    a ontolex:Word ;
-    rdfs:label "decus"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "decis"@la ] .
 
 lex:deduco_VERB
     a ontolex:Word ;
@@ -4128,12 +3983,6 @@ lex:deficio_VERB
         [ a ontolex:Form ; ontolex:writtenRep "deficit"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "deficiunt"@la ] .
 
-lex:definio_ADJ
-    a ontolex:Word ;
-    rdfs:label "definio"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "definitum"@la ] .
-
 lex:definio_VERB
     a ontolex:Word ;
     rdfs:label "definio"@la ;
@@ -4143,14 +3992,30 @@ lex:definio_VERB
         [ a ontolex:Form ; ontolex:writtenRep "definiendum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "definimus"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "definire"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "definitam"@la ] .
+        [ a ontolex:Form ; ontolex:writtenRep "definitam"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "definitum"@la ] ;
+    ontolex:sense lex:definio_VERB_02704161-v .
+
+lex:definio_VERB_02704161-v
+    a ontolex:LexicalSense ;
+    ontolex:isLexicalizedSenseOf lwn:02704161-v ;
+    skos:definition "determine the nature of"@en ;
+    skos:editorialNote "Definición escolástica: expresar la esencia"@es ;
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_1_t7 ] .
 
 lex:definitio_NOUN
     a ontolex:Word ;
     rdfs:label "definitio"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
     ontolex:canonicalForm lilalem:98263 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "definitionem"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "definitionem"@la ] ;
+    ontolex:sense lex:definitio_NOUN_06757091-n .
+
+lex:definitio_NOUN_06757091-n
+    a ontolex:LexicalSense ;
+    ontolex:isLexicalizedSenseOf lwn:06757091-n ;
+    skos:definition "a concise explanation of the meaning of a word or phrase or symbol"@en ;
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_1_t20 ] .
 
 lex:deinde_ADV
     a ontolex:Word ;
@@ -4165,12 +4030,6 @@ lex:delecto_VERB
     lexinfo:partOfSpeech lexinfo:verb ;
     ontolex:canonicalForm lilalem:98418 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "delectatur"@la ] .
-
-lex:demando_NOUN
-    a ontolex:Word ;
-    rdfs:label "demando"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "demandato"@la ] .
 
 lex:demum_ADV
     a ontolex:Word ;
@@ -4225,6 +4084,13 @@ lex:destruo_VERB
     ontolex:canonicalForm lilalem:98976 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "destruit"@la ] .
 
+lex:desudo_VERB
+    a ontolex:Word ;
+    rdfs:label "desudo"@la ;
+    lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:98983 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "desudabit"@la ] .
+
 lex:desum_VERB
     a ontolex:Word ;
     rdfs:label "desum"@la ;
@@ -4266,18 +4132,6 @@ lex:deus_NOUN
         [ a ontolex:Form ; ontolex:writtenRep "deum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "deus"@la ] .
 
-lex:dicho_VERB
-    a ontolex:Word ;
-    rdfs:label "dicho"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "dicho"@la ] .
-
-lex:dico_NOUN
-    a ontolex:Word ;
-    rdfs:label "dico"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "dictum"@la ] .
-
 lex:dico_VERB
     a ontolex:Word ;
     rdfs:label "dico"@la ;
@@ -4315,18 +4169,14 @@ lex:dictum_NOUN
     rdfs:label "dictum"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
     ontolex:canonicalForm lilalem:100416 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "dictis"@la ] .
-
-lex:dictum_VERB
-    a ontolex:Word ;
-    rdfs:label "dictum"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "dicta"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "dictis"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "dictum"@la ] .
 
 lex:dictus_ADJ
     a ontolex:Word ;
     rdfs:label "dictus"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:99302 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "dicto"@la ] .
 
 lex:dies_NOUN
@@ -4409,7 +4259,8 @@ lex:diligens_ADJ
     rdfs:label "diligens"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
     ontolex:canonicalForm lilahyp:12447 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "diligenti"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "diligentes"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "diligenti"@la ] .
 
 lex:diligenter_ADV
     a ontolex:Word ;
@@ -4418,16 +4269,11 @@ lex:diligenter_ADV
     ontolex:canonicalForm lilalem:47414 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "diligenter"@la ] .
 
-lex:diligo_ADJ
-    a ontolex:Word ;
-    rdfs:label "diligo"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "diligentes"@la ] .
-
 lex:diligo_VERB
     a ontolex:Word ;
     rdfs:label "diligo"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:99463 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "diligat"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "diligendum"@la ] .
 
@@ -4501,12 +4347,6 @@ lex:discidium_NOUN
     lexinfo:partOfSpeech lexinfo:noun ;
     ontolex:canonicalForm lilalem:99605 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "dissidia"@la ] .
-
-lex:diseut_ADJ
-    a ontolex:Word ;
-    rdfs:label "diseut"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "diseut"@la ] .
 
 lex:disputatio_NOUN
     a ontolex:Word ;
@@ -4585,6 +4425,7 @@ lex:diuersus_ADJ
     lexinfo:partOfSpeech lexinfo:adjective ;
     ontolex:canonicalForm lilahyp:13031 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "diuersa"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "diuersas"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "diuersis"@la ] .
 
 lex:diues_ADJ
@@ -4594,6 +4435,13 @@ lex:diues_ADJ
     ontolex:canonicalForm lilalem:99925 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "diuiti"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "diuitibus"@la ] .
+
+lex:diuinus_ADJ
+    a ontolex:Word ;
+    rdfs:label "diuinus"@la ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:99944 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "diuina"@la ] .
 
 lex:diuisibilis_ADJ
     a ontolex:Word ;
@@ -4609,7 +4457,15 @@ lex:diuisio_NOUN
     lexinfo:partOfSpeech lexinfo:noun ;
     ontolex:canonicalForm lilalem:99948 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "diuisio"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "diuisionem"@la ] .
+        [ a ontolex:Form ; ontolex:writtenRep "diuisionem"@la ] ;
+    ontolex:sense lex:diuisio_NOUN_00386599-n .
+
+lex:diuisio_NOUN_00386599-n
+    a ontolex:LexicalSense ;
+    ontolex:isLexicalizedSenseOf lwn:00386599-n ;
+    skos:definition "the act or process of dividing"@en ;
+    skos:editorialNote "División lógica del precio en clases; el synset de clasificación (01014654-n) no está enlazado con diuisio"@es ;
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_1_t3 ] .
 
 lex:diuus_ADJ
     a ontolex:Word ;
@@ -4676,10 +4532,11 @@ lex:dolus_NOUN
         [ a ontolex:Form ; ontolex:writtenRep "dolo"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "dolus"@la ] .
 
-lex:dominica_ADJ
+lex:dominicus_ADJ
     a ontolex:Word ;
-    rdfs:label "dominica"@la ;
+    rdfs:label "dominicus"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:98100 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "dominica"@la ] .
 
 lex:dominium_NOUN
@@ -4744,13 +4601,6 @@ lex:dubium_NOUN
         [ a ontolex:Form ; ontolex:writtenRep "dubio"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "dubium"@la ] .
 
-lex:ductiuus_ADJ
-    a ontolex:Word ;
-    rdfs:label "ductiuus"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:canonicalForm lilalem:48409 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "ductiuo"@la ] .
-
 lex:dum_SCONJ
     a ontolex:Word ;
     rdfs:label "dum"@la ;
@@ -4786,7 +4636,8 @@ lex:duo_NUM
     ontolex:canonicalForm lilalem:100246 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "duae"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "duarum"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "duo"@la ] .
+        [ a ontolex:Form ; ontolex:writtenRep "duo"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "dvae"@la ] .
 
 lex:duplex_ADJ
     a ontolex:Word ;
@@ -4801,6 +4652,13 @@ lex:dupliciter_ADV
     lexinfo:partOfSpeech lexinfo:adverb ;
     ontolex:canonicalForm lilahyp:13383 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "dupliciter"@la ] .
+
+lex:dux_NOUN
+    a ontolex:Word ;
+    rdfs:label "dux"@la ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:100327 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "duces"@la ] .
 
 lex:ecce_ADV
     a ontolex:Word ;
@@ -4821,7 +4679,8 @@ lex:efficaciter_ADV
     rdfs:label "efficaciter"@la ;
     lexinfo:partOfSpeech lexinfo:adverb ;
     ontolex:canonicalForm lilahyp:13664 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "efficaciter"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "efficaciter"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "efficacius"@la ] .
 
 lex:efficio_VERB
     a ontolex:Word ;
@@ -4871,6 +4730,7 @@ lex:eiusmodi_DET
     a ontolex:Word ;
     rdfs:label "eiusmodi"@la ;
     lexinfo:partOfSpeech lexinfo:determiner ;
+    ontolex:canonicalForm lilalem:102551 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "eiusmodi"@la ] .
 
 lex:elaboro_VERB
@@ -4956,6 +4816,7 @@ lex:empyreus_ADJ
     a ontolex:Word ;
     rdfs:label "empyreus"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:101047 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "empyreo"@la ] .
 
 lex:enim_PART
@@ -4998,6 +4859,7 @@ lex:eo_PRON
     a ontolex:Word ;
     rdfs:label "eo"@la ;
     lexinfo:partOfSpeech lexinfo:pronoun ;
+    ontolex:canonicalForm lilalem:109083 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "eo"@la ] .
 
 lex:eo_VERB
@@ -5324,6 +5186,7 @@ lex:experior_VERB
     a ontolex:Word ;
     rdfs:label "experior"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:102164 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "experimur"@la ] .
 
 lex:expeto_VERB
@@ -5455,17 +5318,11 @@ lex:extraordinarius_ADJ
     ontolex:canonicalForm lilalem:102456 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "extraordinarias"@la ] .
 
-lex:extremus_ADJ
+lex:extreme_ADV
     a ontolex:Word ;
-    rdfs:label "extremus"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:canonicalForm lilalem:102414 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "extremè"@la ] .
-
-lex:extremus_NOUN
-    a ontolex:Word ;
-    rdfs:label "extremus"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
+    rdfs:label "extreme"@la ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    ontolex:canonicalForm lilalem:50994 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "extremè"@la ] .
 
 lex:fabrico_VERB
@@ -5536,10 +5393,11 @@ lex:fallo_VERB
     ontolex:canonicalForm lilalem:102847 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "falli"@la ] .
 
-lex:falso_ADJ
+lex:falso_ADV
     a ontolex:Word ;
     rdfs:label "falso"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    ontolex:canonicalForm lilahyp:16177 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "falsò"@la ] .
 
 lex:falsus_ADJ
@@ -5587,18 +5445,6 @@ lex:fero_VERB
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "fert"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "latum"@la ] .
 
-lex:ff_CCONJ
-    a ontolex:Word ;
-    rdfs:label "ff"@la ;
-    lexinfo:partOfSpeech lexinfo:coordinatingConjunction ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "ff"@la ] .
-
-lex:ffficacius_ADJ
-    a ontolex:Word ;
-    rdfs:label "ffficacius"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "ffficacius"@la ] .
-
 lex:fideiussor_NOUN
     a ontolex:Word ;
     rdfs:label "fideiussor"@la ;
@@ -5621,10 +5467,11 @@ lex:fides_NOUN
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "fide"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "fidem"@la ] .
 
-lex:figo_ADJ
+lex:figo_VERB
     a ontolex:Word ;
     rdfs:label "figo"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
+    lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:103280 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "fixum"@la ] .
 
 lex:filius_NOUN
@@ -5727,6 +5574,7 @@ lex:fugio_VERB
     a ontolex:Word ;
     rdfs:label "fugio"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:103923 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "fugiendum"@la ] .
 
 lex:fugitiuus_NOUN
@@ -5743,10 +5591,18 @@ lex:fulmen_NOUN
     ontolex:canonicalForm lilalem:103964 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "fulmina"@la ] .
 
+lex:funambulus_NOUN
+    a ontolex:Word ;
+    rdfs:label "funambulus"@la ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:103995 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "funibuli"@la ] .
+
 lex:fundo_VERB
     a ontolex:Word ;
     rdfs:label "fundo"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:104013 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "fundatur"@la ] .
 
 lex:fungor_VERB
@@ -5755,12 +5611,6 @@ lex:fungor_VERB
     lexinfo:partOfSpeech lexinfo:verb ;
     ontolex:canonicalForm lilalem:104022 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "funguntur"@la ] .
-
-lex:funibulum_NOUN
-    a ontolex:Word ;
-    rdfs:label "funibulum"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "funibuli"@la ] .
 
 lex:furfuraceus_ADJ
     a ontolex:Word ;
@@ -5816,12 +5666,21 @@ lex:genus_NOUN
     lexinfo:partOfSpeech lexinfo:noun ;
     ontolex:canonicalForm lilalem:104504 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "genere"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "generis"@la ] .
+        [ a ontolex:Form ; ontolex:writtenRep "generis"@la ] ;
+    ontolex:sense lex:genus_NOUN_05847533-n .
 
-lex:geometrica_ADJ
+lex:genus_NOUN_05847533-n
+    a ontolex:LexicalSense ;
+    ontolex:isLexicalizedSenseOf lwn:05847533-n ;
+    skos:definition "a category of things distinguished by some common characteristic or quality"@en ;
+    skos:editorialNote "in genere, idiomático: 'en general'"@es ;
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_1_t12 ] .
+
+lex:geometricus_ADJ
     a ontolex:Word ;
-    rdfs:label "geometrica"@la ;
+    rdfs:label "geometricus"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:104516 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "geometrica"@la ] .
 
 lex:germanus_ADJ
@@ -5845,23 +5704,19 @@ lex:gnauiter_ADV
     ontolex:canonicalForm lilahyp:113087 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "gnauiter"@la ] .
 
-lex:grandio_ADJ
+lex:grandis_ADJ
     a ontolex:Word ;
-    rdfs:label "grandio"@la ;
+    rdfs:label "grandis"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:104842 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "grandioris"@la ] .
 
-lex:grannus_NOUN
+lex:granum_NOUN
     a ontolex:Word ;
-    rdfs:label "grannus"@la ;
+    rdfs:label "granum"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:105017 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "grannorum"@la ] .
-
-lex:grassis_ADJ
-    a ontolex:Word ;
-    rdfs:label "grassis"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "grassis"@la ] .
 
 lex:grassor_VERB
     a ontolex:Word ;
@@ -5917,19 +5772,8 @@ lex:habeo_VERB
         [ a ontolex:Form ; ontolex:writtenRep "haberent"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "habet"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "habetur"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "habiturum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "habuit"@la ] .
-
-lex:habiturem_VERB
-    a ontolex:Word ;
-    rdfs:label "habiturem"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "habiturem"@la ] .
-
-lex:haereo_NOUN
-    a ontolex:Word ;
-    rdfs:label "haereo"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "haeredem"@la ] .
 
 lex:haereo_VERB
     a ontolex:Word ;
@@ -5953,6 +5797,14 @@ lex:hasta_NOUN
     ontolex:canonicalForm lilalem:105195 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "hasta"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "hastae"@la ] .
+
+lex:heres_NOUN
+    a ontolex:Word ;
+    rdfs:label "heres"@la ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:105377 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "haeredem"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "haeres"@la ] .
 
 lex:hic_ADV
     a ontolex:Word ;
@@ -6105,6 +5957,7 @@ lex:idest_CCONJ
     a ontolex:Word ;
     rdfs:label "idest"@la ;
     lexinfo:partOfSpeech lexinfo:coordinatingConjunction ;
+    ontolex:canonicalForm lilalem:131339 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "idest"@la ] .
 
 lex:igitur_PART
@@ -6199,10 +6052,11 @@ lex:immo_ADV
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "immo"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "immò"@la ] .
 
-lex:immodicus_ADV
+lex:immodice_ADV
     a ontolex:Word ;
-    rdfs:label "immodicus"@la ;
+    rdfs:label "immodice"@la ;
     lexinfo:partOfSpeech lexinfo:adverb ;
+    ontolex:canonicalForm lilahyp:19734 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "immodicè"@la ] .
 
 lex:immuto_VERB
@@ -6312,10 +6166,11 @@ lex:inaequalitas_NOUN
     ontolex:canonicalForm lilalem:106776 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "inaequalitate"@la ] .
 
-lex:inaudio_ADJ
+lex:inauditus_ADJ
     a ontolex:Word ;
-    rdfs:label "inaudio"@la ;
+    rdfs:label "inauditus"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:109325 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "inauditam"@la ] .
 
 lex:incendium_NOUN
@@ -6339,10 +6194,11 @@ lex:incolumis_ADJ
     ontolex:canonicalForm lilalem:107028 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "incolumes"@la ] .
 
-lex:incommodus_NOUN
+lex:incommodum_NOUN
     a ontolex:Word ;
-    rdfs:label "incommodus"@la ;
+    rdfs:label "incommodum"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:107046 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "incommodis"@la ] .
 
 lex:inconstans_ADJ
@@ -6388,10 +6244,11 @@ lex:indicium_NOUN
     ontolex:canonicalForm lilalem:107326 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "indicium"@la ] .
 
-lex:indiffero_VERB
+lex:indifferens_ADJ
     a ontolex:Word ;
-    rdfs:label "indiffero"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
+    rdfs:label "indifferens"@la ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:107335 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "indifferente"@la ] .
 
 lex:indigentia_NOUN
@@ -6409,16 +6266,11 @@ lex:indigeo_VERB
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "indigenti"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "indiget"@la ] .
 
-lex:indiuersus_ADJ
+lex:indiuiduum_NOUN
     a ontolex:Word ;
-    rdfs:label "indiuersus"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "indiuersas"@la ] .
-
-lex:indiuiduus_NOUN
-    a ontolex:Word ;
-    rdfs:label "indiuiduus"@la ;
+    rdfs:label "indiuiduum"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:107401 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "indiuiduum"@la ] .
 
 lex:indiuisibilis_ADJ
@@ -6437,12 +6289,6 @@ lex:indiuisibilitas_NOUN
     lexinfo:partOfSpeech lexinfo:noun ;
     ontolex:canonicalForm lilalem:131354 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "indiuisibilitas"@la ] .
-
-lex:indius_ADJ
-    a ontolex:Word ;
-    rdfs:label "indius"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "indijs"@la ] .
 
 lex:indubie_ADV
     a ontolex:Word ;
@@ -6634,12 +6480,6 @@ lex:inquantum_SCONJ
     lexinfo:partOfSpeech lexinfo:subordinatingConjunction ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "inquantum"@la ] .
 
-lex:inremandatum_NOUN
-    a ontolex:Word ;
-    rdfs:label "inremandatum"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "inremandata"@la ] .
-
 lex:insolitus_ADJ
     a ontolex:Word ;
     rdfs:label "insolitus"@la ;
@@ -6756,7 +6596,8 @@ lex:inter_ADP
     rdfs:label "inter"@la ;
     lexinfo:partOfSpeech lexinfo:preposition ;
     ontolex:canonicalForm lilalem:108392 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "inter"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "inter"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "interse"@la ] .
 
 lex:intercedo_VERB
     a ontolex:Word ;
@@ -6783,12 +6624,6 @@ lex:interpretor_VERB
     ontolex:canonicalForm lilalem:108602 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "interpretandas"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "interpretantur"@la ] .
-
-lex:interse_ADV
-    a ontolex:Word ;
-    rdfs:label "interse"@la ;
-    lexinfo:partOfSpeech lexinfo:adverb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "interse"@la ] .
 
 lex:intersum_VERB
     a ontolex:Word ;
@@ -6890,6 +6725,7 @@ lex:inuicem_PRON
     a ontolex:Word ;
     rdfs:label "inuicem"@la ;
     lexinfo:partOfSpeech lexinfo:pronoun ;
+    ontolex:canonicalForm lilalem:109437 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "inuicem"@la ] .
 
 lex:inuincibilis_ADJ
@@ -6933,12 +6769,6 @@ lex:inutiliter_ADV
     lexinfo:partOfSpeech lexinfo:adverb ;
     ontolex:canonicalForm lilahyp:24031 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "inutiliter"@la ] .
-
-lex:inxta_VERB
-    a ontolex:Word ;
-    rdfs:label "inxta"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "inxta"@la ] .
 
 lex:ipse_ADJ
     a ontolex:Word ;
@@ -7112,6 +6942,7 @@ lex:ius_NOUN
     a ontolex:Word ;
     rdfs:label "ius"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:109252 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "iura"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "iure"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "iuribus"@la ] ,
@@ -7180,18 +7011,6 @@ lex:iuxta_ADP
     ontolex:canonicalForm lilalem:109295 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "iuxta"@la ] .
 
-lex:l_ADV
-    a ontolex:Word ;
-    rdfs:label "l"@la ;
-    lexinfo:partOfSpeech lexinfo:adverb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "l"@la ] .
-
-lex:l_NUM
-    a ontolex:Word ;
-    rdfs:label "l"@la ;
-    lexinfo:partOfSpeech lexinfo:numeral ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "l"@la ] .
-
 lex:labo_NOUN
     a ontolex:Word ;
     rdfs:label "labo"@la ;
@@ -7249,12 +7068,6 @@ lex:late_ADV
         [ a ontolex:Form ; ontolex:writtenRep "latissimè"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "latius"@la ] .
 
-lex:latitndo_NOUN
-    a ontolex:Word ;
-    rdfs:label "latitndo"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "latitndinem"@la ] .
-
 lex:latitudo_NOUN
     a ontolex:Word ;
     rdfs:label "latitudo"@la ;
@@ -7297,24 +7110,28 @@ lex:lego_VERB
     a ontolex:Word ;
     rdfs:label "lego"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:110177 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "legimus"@la ] .
 
-lex:lente_ADJ
+lex:lens_NOUN
     a ontolex:Word ;
-    rdfs:label "lente"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
+    rdfs:label "lens"@la ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:110212 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "lente"@la ] .
 
-lex:leucus_NOUN
+lex:leuca_NOUN
     a ontolex:Word ;
-    rdfs:label "leucus"@la ;
+    rdfs:label "leuca"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:110331 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "leucis"@la ] .
 
 lex:leuis_ADJ
     a ontolex:Word ;
     rdfs:label "leuis"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:110327 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "leuis"@la ] .
 
 lex:lex_NOUN
@@ -7340,12 +7157,6 @@ lex:liber_NOUN
     rdfs:label "liber"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
     ontolex:canonicalForm lilalem:110382 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "libro"@la ] .
-
-lex:liber_VERB
-    a ontolex:Word ;
-    rdfs:label "liber"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "libro"@la ] .
 
 lex:liberalis_ADJ
@@ -7377,25 +7188,6 @@ lex:libitum_NOUN
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "libito"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "libitum"@la ] .
 
-lex:libitus_NOUN
-    a ontolex:Word ;
-    rdfs:label "libitus"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:canonicalForm lilalem:111137 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "libito"@la ] .
-
-lex:libitus_VERB
-    a ontolex:Word ;
-    rdfs:label "libitus"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "libito"@la ] .
-
-lex:libro_NOUN
-    a ontolex:Word ;
-    rdfs:label "libro"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "libro"@la ] .
-
 lex:libro_VERB
     a ontolex:Word ;
     rdfs:label "libro"@la ;
@@ -7426,6 +7218,7 @@ lex:licet_VERB
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "liceat"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "licent"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "licere"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "liceret"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "licet"@la ] .
 
 lex:licitatio_NOUN
@@ -7483,12 +7276,6 @@ lex:limito_VERB
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "limitata"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "limitatum"@la ] .
 
-lex:lio_VERB
-    a ontolex:Word ;
-    rdfs:label "lio"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "lit"@la ] .
-
 lex:liqueo_VERB
     a ontolex:Word ;
     rdfs:label "liqueo"@la ;
@@ -7507,6 +7294,7 @@ lex:liquidus_ADV
     a ontolex:Word ;
     rdfs:label "liquidus"@la ;
     lexinfo:partOfSpeech lexinfo:adverb ;
+    ontolex:canonicalForm lilahyp:25816 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "liquido"@la ] .
 
 lex:litigiosus_ADJ
@@ -7528,27 +7316,8 @@ lex:littera_NOUN
     rdfs:label "littera"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
     ontolex:canonicalForm lilalem:110668 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "litt"@la ] ,
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "littera"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "litteram"@la ] .
-
-lex:ll_ADP
-    a ontolex:Word ;
-    rdfs:label "ll"@la ;
-    lexinfo:partOfSpeech lexinfo:preposition ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "ll"@la ] .
-
-lex:ll_PRON
-    a ontolex:Word ;
-    rdfs:label "ll"@la ;
-    lexinfo:partOfSpeech lexinfo:pronoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "ll"@la ] .
-
-lex:lo_NOUN
-    a ontolex:Word ;
-    rdfs:label "lo"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:canonicalForm lilalem:62547 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "lo"@la ] .
 
 lex:locatio_NOUN
     a ontolex:Word ;
@@ -7591,12 +7360,6 @@ lex:loquor_VERB
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "loquatur"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "loquendo"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "loquimur"@la ] .
-
-lex:lreip_VERB
-    a ontolex:Word ;
-    rdfs:label "lreip"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "lreip"@la ] .
 
 lex:lucror_VERB
     a ontolex:Word ;
@@ -7665,12 +7428,6 @@ lex:magistratus_NOUN
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "magistratus"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "magistratuum"@la ] .
 
-lex:magn_ADJ
-    a ontolex:Word ;
-    rdfs:label "magn"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "magn"@la ] .
-
 lex:magne_ADV
     a ontolex:Word ;
     rdfs:label "magne"@la ;
@@ -7696,7 +7453,9 @@ lex:magnus_ADJ
         [ a ontolex:Form ; ontolex:writtenRep "magni"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "magnis"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "magno"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "magnorum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "magnum"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "magnus"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "maior"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "maiorem"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "maiori"@la ] ,
@@ -7746,14 +7505,10 @@ lex:mandatum_NOUN
     rdfs:label "mandatum"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
     ontolex:canonicalForm lilalem:113330 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "mandata"@la ] ,
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "demandato"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "inremandata"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "mandata"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "mandati"@la ] .
-
-lex:mando_VERB
-    a ontolex:Word ;
-    rdfs:label "mando"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "mandati"@la ] .
 
 lex:maneo_VERB
     a ontolex:Word ;
@@ -7781,19 +7536,16 @@ lex:manuductiuus_ADJ
     rdfs:label "manuductiuus"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
     ontolex:canonicalForm lilalem:159791 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "manuductiuo"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "ductiuo"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "manu"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "manuductiuo"@la ] .
 
 lex:manuductiuus_NOUN
     a ontolex:Word ;
     rdfs:label "manuductiuus"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:159791 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "manuductiuo"@la ] .
-
-lex:manus_NOUN
-    a ontolex:Word ;
-    rdfs:label "manus"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "manu"@la ] .
 
 lex:manuscriptus_NOUN
     a ontolex:Word ;
@@ -7801,6 +7553,13 @@ lex:manuscriptus_NOUN
     lexinfo:partOfSpeech lexinfo:noun ;
     ontolex:canonicalForm lilalem:163606 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "manuscriptis"@la ] .
+
+lex:marchio_NOUN
+    a ontolex:Word ;
+    rdfs:label "marchio"@la ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:64070 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "marchiones"@la ] .
 
 lex:mare_NOUN
     a ontolex:Word ;
@@ -7820,24 +7579,12 @@ lex:materia_NOUN
         [ a ontolex:Form ; ontolex:writtenRep "materiae"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "materiam"@la ] .
 
-lex:materia_NUM
-    a ontolex:Word ;
-    rdfs:label "materia"@la ;
-    lexinfo:partOfSpeech lexinfo:numeral ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "materiam"@la ] .
-
 lex:materialis_ADJ
     a ontolex:Word ;
     rdfs:label "materialis"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
     ontolex:canonicalForm lilalem:111693 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "materialibus"@la ] .
-
-lex:me_PRON
-    a ontolex:Word ;
-    rdfs:label "me"@la ;
-    lexinfo:partOfSpeech lexinfo:pronoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "med"@la ] .
 
 lex:mediocris_ADJ
     a ontolex:Word ;
@@ -7847,12 +7594,6 @@ lex:mediocris_ADJ
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "mediocre"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "mediocri"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "mediocris"@la ] .
-
-lex:medium_ADJ
-    a ontolex:Word ;
-    rdfs:label "medium"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "medium"@la ] .
 
 lex:medius_ADJ
     a ontolex:Word ;
@@ -7997,12 +7738,6 @@ lex:metus_NOUN
     ontolex:canonicalForm lilalem:112261 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "metum"@la ] .
 
-lex:mexius_PROPN
-    a ontolex:Word ;
-    rdfs:label "mexius"@la ;
-    lexinfo:partOfSpeech lexinfo:properNoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "mexia"@la ] .
-
 lex:miles_NOUN
     a ontolex:Word ;
     rdfs:label "miles"@la ;
@@ -8016,12 +7751,6 @@ lex:mille_NUM
     lexinfo:partOfSpeech lexinfo:numeral ;
     ontolex:canonicalForm lilalem:112335 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "mille"@la ] .
-
-lex:minuo_ADJ
-    a ontolex:Word ;
-    rdfs:label "minuo"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "minutissimus"@la ] .
 
 lex:minuo_VERB
     a ontolex:Word ;
@@ -8051,7 +7780,8 @@ lex:minutus_ADJ
     rdfs:label "minutus"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
     ontolex:canonicalForm lilahyp:27385 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "minutorum"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "minutissimus"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "minutorum"@la ] .
 
 lex:mirus_ADJ
     a ontolex:Word ;
@@ -8072,6 +7802,7 @@ lex:mitto_VERB
     a ontolex:Word ;
     rdfs:label "mitto"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:112499 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "missam"@la ] .
 
 lex:moderate_ADV
@@ -8081,6 +7812,14 @@ lex:moderate_ADV
     ontolex:canonicalForm lilahyp:112948 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "moderatè"@la ] .
 
+lex:moderator_NOUN
+    a ontolex:Word ;
+    rdfs:label "moderator"@la ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:112521 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "moderator"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "moderatorem"@la ] .
+
 lex:moderatus_ADJ
     a ontolex:Word ;
     rdfs:label "moderatus"@la ;
@@ -8088,13 +7827,6 @@ lex:moderatus_ADJ
     ontolex:canonicalForm lilahyp:27538 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "moderati"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "moderatum"@la ] .
-
-lex:modero_NOUN
-    a ontolex:Word ;
-    rdfs:label "modero"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "moderator"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "moderatorem"@la ] .
 
 lex:modicus_ADJ
     a ontolex:Word ;
@@ -8230,6 +7962,7 @@ lex:multus_NOUN
     a ontolex:Word ;
     rdfs:label "multus"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:112998 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "multorum"@la ] .
 
 lex:munimentum_NOUN
@@ -8392,6 +8125,7 @@ lex:necesse_ADJ
     a ontolex:Word ;
     rdfs:label "necesse"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:113513 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "necesse"@la ] .
 
 lex:necessitas_NOUN
@@ -8506,23 +8240,12 @@ lex:nisi_SCONJ
     ontolex:canonicalForm lilalem:113704 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "nisi"@la ] .
 
-lex:no_X
-    a ontolex:Word ;
-    rdfs:label "no"@la ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "na"@la ] .
-
 lex:nobilis_ADJ
     a ontolex:Word ;
     rdfs:label "nobilis"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
     ontolex:canonicalForm lilalem:113751 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "nobiles"@la ] .
-
-lex:nobisdiuinus_ADJ
-    a ontolex:Word ;
-    rdfs:label "nobisdiuinus"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "nobisdiuina"@la ] .
 
 lex:nomen_NOUN
     a ontolex:Word ;
@@ -8632,19 +8355,6 @@ lex:num_PART
     lexinfo:partOfSpeech lexinfo:particle ;
     ontolex:canonicalForm lilalem:113791 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "num"@la ] .
-
-lex:numero_ADV
-    a ontolex:Word ;
-    rdfs:label "numero"@la ;
-    lexinfo:partOfSpeech lexinfo:adverb ;
-    ontolex:canonicalForm lilalem:113978 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "numero"@la ] .
-
-lex:numero_NOUN
-    a ontolex:Word ;
-    rdfs:label "numero"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "numero"@la ] .
 
 lex:numero_VERB
     a ontolex:Word ;
@@ -8761,12 +8471,6 @@ lex:obligo_VERB
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "obligat"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "obliget"@la ] .
 
-lex:obseruo_ADJ
-    a ontolex:Word ;
-    rdfs:label "obseruo"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "obserua"@la ] .
-
 lex:obseruo_VERB
     a ontolex:Word ;
     rdfs:label "obseruo"@la ;
@@ -8819,12 +8523,6 @@ lex:obtineo_VERB
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "obtineat"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "obtinet"@la ] .
 
-lex:obtraduo_VERB
-    a ontolex:Word ;
-    rdfs:label "obtraduo"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "obtraduntur"@la ] .
-
 lex:obtrudo_VERB
     a ontolex:Word ;
     rdfs:label "obtrudo"@la ;
@@ -8862,23 +8560,19 @@ lex:occasio_NOUN
     ontolex:canonicalForm lilalem:114567 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "occasio"@la ] .
 
-lex:occidentalibus_ADJ
-    a ontolex:Word ;
-    rdfs:label "occidentalibus"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "occidentalibus"@la ] .
-
 lex:occidentalis_ADJ
     a ontolex:Word ;
     rdfs:label "occidentalis"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
     ontolex:canonicalForm lilalem:114581 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "occidentalis"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "occidentalibus"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "occidentalis"@la ] .
 
-lex:occulo_ADJ
+lex:occultus_ADJ
     a ontolex:Word ;
-    rdfs:label "occulo"@la ;
+    rdfs:label "occultus"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilahyp:29814 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "occultissimis"@la ] .
 
 lex:occurro_VERB
@@ -9180,12 +8874,6 @@ lex:particularis_ADJ
     ontolex:canonicalForm lilalem:116106 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "particulari"@la ] .
 
-lex:parue_ADJ
-    a ontolex:Word ;
-    rdfs:label "parue"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "minus"@la ] .
-
 lex:parue_ADV
     a ontolex:Word ;
     rdfs:label "parue"@la ;
@@ -9204,6 +8892,7 @@ lex:parum_ADJ
     a ontolex:Word ;
     rdfs:label "parum"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:116130 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "minus"@la ] .
 
 lex:parum_ADV
@@ -9230,12 +8919,14 @@ lex:paruus_ADJ
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "minores"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "minori"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "minoris"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "minus"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "parua"@la ] .
 
 lex:paruus_ADV
     a ontolex:Word ;
     rdfs:label "paruus"@la ;
     lexinfo:partOfSpeech lexinfo:adverb ;
+    ontolex:canonicalForm lilalem:116130 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "minus"@la ] .
 
 lex:passer_NOUN
@@ -9256,6 +8947,7 @@ lex:pateo_ADJ
     a ontolex:Word ;
     rdfs:label "pateo"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:116202 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "patens"@la ] .
 
 lex:pateo_VERB
@@ -9338,12 +9030,6 @@ lex:peccatum_NOUN
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "peccati"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "peccatis"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "peccatum"@la ] .
-
-lex:pecco_NOUN
-    a ontolex:Word ;
-    rdfs:label "pecco"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "pecca"@la ] .
 
 lex:pecco_VERB
     a ontolex:Word ;
@@ -9562,11 +9248,12 @@ lex:pius_ADJ
         [ a ontolex:Form ; ontolex:writtenRep "pio"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "pium"@la ] .
 
-lex:pla_NOUN
+lex:placeo_VERB
     a ontolex:Word ;
-    rdfs:label "pla"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "pla"@la ] .
+    rdfs:label "placeo"@la ;
+    lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:118010 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "placuerit"@la ] .
 
 lex:plane_ADV
     a ontolex:Word ;
@@ -9749,6 +9436,7 @@ lex:potestas_NOUN
     a ontolex:Word ;
     rdfs:label "potestas"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:118652 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "potestatem"@la ] .
 
 lex:potius_ADV
@@ -9758,11 +9446,12 @@ lex:potius_ADV
     ontolex:canonicalForm lilahyp:47567 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "potius"@la ] .
 
-lex:prac_VERB
+lex:practicus_ADJ
     a ontolex:Word ;
-    rdfs:label "prac"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "prac"@la ] .
+    rdfs:label "practicus"@la ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:118677 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "practicarum"@la ] .
 
 lex:prae_ADP
     a ontolex:Word ;
@@ -9944,23 +9633,11 @@ lex:praetor_NOUN
     ontolex:canonicalForm lilalem:119325 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "praetoris"@la ] .
 
-lex:praxi_NOUN
-    a ontolex:Word ;
-    rdfs:label "praxi"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "praxi"@la ] .
-
 lex:praxis_NOUN
     a ontolex:Word ;
     rdfs:label "praxis"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
     ontolex:canonicalForm lilalem:119419 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "praxi"@la ] .
-
-lex:praxus_NOUN
-    a ontolex:Word ;
-    rdfs:label "praxus"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "praxi"@la ] .
 
 lex:pregno_VERB
@@ -9969,19 +9646,6 @@ lex:pregno_VERB
     lexinfo:partOfSpeech lexinfo:verb ;
     ontolex:canonicalForm lilalem:118939 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "pregnante"@la ] .
-
-lex:prerium_NOUN
-    a ontolex:Word ;
-    rdfs:label "prerium"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "prerium"@la ] .
-
-lex:pretia_NOUN
-    a ontolex:Word ;
-    rdfs:label "pretia"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:canonicalForm lilalem:119427 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "pretia"@la ] .
 
 lex:pretiosus_ADJ
     a ontolex:Word ;
@@ -10013,11 +9677,11 @@ lex:pretium_NOUN
 lex:pretium_NOUN_05171334-n
     a ontolex:LexicalSense ;
     ontolex:isLexicalizedSenseOf lwn:05171334-n ;
-    rdfs:label "price"@en ;
     skos:definition "value measured by what must be given or done or undergone to obtain something"@en ;
     skos:editorialNote "Sentido amplio (no monetario), el que Oñate está definiendo aquí — no el precio de compra concreto en dinero."@es ;
     skos:editorialNote "Mismo sentido amplio que §1."@es ;
-    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_1_t10 ] ,
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_1_t4 ] ,
+        [ a frac:Attestation ; frac:locus tok:s_p34der_1_t10 ] ,
         [ a frac:Attestation ; frac:locus tok:s_p34der_6_t33 ] .
 
 lex:pretium_NOUN_13434666-n
@@ -10062,6 +9726,13 @@ lex:primus_ADJ
         [ a ontolex:Form ; ontolex:writtenRep "primum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "primus"@la ] .
 
+lex:princeps_ADJ
+    a ontolex:Word ;
+    rdfs:label "princeps"@la ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:119499 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "principes"@la ] .
+
 lex:princeps_NOUN
     a ontolex:Word ;
     rdfs:label "princeps"@la ;
@@ -10093,12 +9764,6 @@ lex:prior_ADJ
     lexinfo:partOfSpeech lexinfo:adjective ;
     ontolex:canonicalForm lilalem:119509 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "priori"@la ] .
-
-lex:pris_ADV
-    a ontolex:Word ;
-    rdfs:label "pris"@la ;
-    lexinfo:partOfSpeech lexinfo:adverb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "prin"@la ] .
 
 lex:priscus_ADJ
     a ontolex:Word ;
@@ -10157,10 +9822,11 @@ lex:probabilitas_NOUN
     ontolex:canonicalForm lilalem:119548 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "probabilitate"@la ] .
 
-lex:probo_ADJ
+lex:probatus_ADJ
     a ontolex:Word ;
-    rdfs:label "probo"@la ;
+    rdfs:label "probatus"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilahyp:35439 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "probatissimam"@la ] .
 
 lex:probo_VERB
@@ -10190,10 +9856,11 @@ lex:proclamo_VERB
     ontolex:canonicalForm lilalem:119602 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "proclamant"@la ] .
 
-lex:profestus_VERB
+lex:profestus_ADJ
     a ontolex:Word ;
     rdfs:label "profestus"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
+    lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:119711 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "profestum"@la ] .
 
 lex:proficuus_ADJ
@@ -10253,10 +9920,11 @@ lex:propero_VERB
     ontolex:canonicalForm lilalem:119934 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "properantes"@la ] .
 
-lex:propono_NOUN
+lex:propono_VERB
     a ontolex:Word ;
     rdfs:label "propono"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
+    lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:119973 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "proposita"@la ] .
 
 lex:proportionalis_ADJ
@@ -10308,12 +9976,6 @@ lex:propterea_ADV
     lexinfo:partOfSpeech lexinfo:adverb ;
     ontolex:canonicalForm lilalem:120712 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "propterea"@la ] .
-
-lex:proptrer_CCONJ
-    a ontolex:Word ;
-    rdfs:label "proptrer"@la ;
-    lexinfo:partOfSpeech lexinfo:coordinatingConjunction ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "proptrer"@la ] .
 
 lex:prouenio_VERB
     a ontolex:Word ;
@@ -10368,12 +10030,6 @@ lex:prudens_ADJ
         [ a ontolex:Form ; ontolex:writtenRep "prudentium"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "prudentum"@la ] .
 
-lex:prudentum_VERB
-    a ontolex:Word ;
-    rdfs:label "prudentum"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "prudentum"@la ] .
-
 lex:publice_ADV
     a ontolex:Word ;
     rdfs:label "publice"@la ;
@@ -10392,10 +10048,11 @@ lex:publicus_ADJ
         [ a ontolex:Form ; ontolex:writtenRep "publico"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "publicum"@la ] .
 
-lex:pullex_NOUN
+lex:pulex_NOUN
     a ontolex:Word ;
-    rdfs:label "pullex"@la ;
+    rdfs:label "pulex"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:120428 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "pullices"@la ] .
 
 lex:punctum_NOUN
@@ -10416,6 +10073,7 @@ lex:puta_SCONJ
     a ontolex:Word ;
     rdfs:label "puta"@la ;
     lexinfo:partOfSpeech lexinfo:subordinatingConjunction ;
+    ontolex:canonicalForm lilalem:120610 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "puta"@la ] .
 
 lex:puto_VERB
@@ -10425,12 +10083,6 @@ lex:puto_VERB
     ontolex:canonicalForm lilalem:120610 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "puta"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "putatam"@la ] .
-
-lex:qq_PRON
-    a ontolex:Word ;
-    rdfs:label "qq"@la ;
-    lexinfo:partOfSpeech lexinfo:pronoun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "qq"@la ] .
 
 lex:quaero_VERB
     a ontolex:Word ;
@@ -10448,6 +10100,7 @@ lex:quaestio_NOUN
     ontolex:canonicalForm lilalem:121052 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quaestio"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "quaestioni"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "quaestionibus"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "quaestionis"@la ] .
 
 lex:quaestus_NOUN
@@ -10563,6 +10216,7 @@ lex:quantus_NOUN
     a ontolex:Word ;
     rdfs:label "quantus"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:121092 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quanti"@la ] .
 
 lex:quantus_PRON
@@ -10576,12 +10230,14 @@ lex:quantusuis_ADV
     a ontolex:Word ;
     rdfs:label "quantusuis"@la ;
     lexinfo:partOfSpeech lexinfo:adverb ;
+    ontolex:canonicalForm lilalem:121327 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quantumuis"@la ] .
 
 lex:quantusuis_SCONJ
     a ontolex:Word ;
     rdfs:label "quantusuis"@la ;
     lexinfo:partOfSpeech lexinfo:subordinatingConjunction ;
+    ontolex:canonicalForm lilalem:121327 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quantumuis"@la ] .
 
 lex:quare_ADV
@@ -10596,7 +10252,8 @@ lex:quarto_ADV
     rdfs:label "quarto"@la ;
     lexinfo:partOfSpeech lexinfo:adverb ;
     ontolex:canonicalForm lilahyp:111480 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quartò"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quarto"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "quartò"@la ] .
 
 lex:quartus_ADJ
     a ontolex:Word ;
@@ -10606,12 +10263,6 @@ lex:quartus_ADJ
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quarta"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "quartam"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "quartus"@la ] .
-
-lex:quartus_ADV
-    a ontolex:Word ;
-    rdfs:label "quartus"@la ;
-    lexinfo:partOfSpeech lexinfo:adverb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quarto"@la ] .
 
 lex:quasi_SCONJ
     a ontolex:Word ;
@@ -10645,6 +10296,7 @@ lex:qui_ADV
     a ontolex:Word ;
     rdfs:label "qui"@la ;
     lexinfo:partOfSpeech lexinfo:adverb ;
+    ontolex:canonicalForm lilahyp:110471 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quam"@la ] .
 
 lex:qui_PRON
@@ -10670,6 +10322,7 @@ lex:qui_SCONJ
     a ontolex:Word ;
     rdfs:label "qui"@la ;
     lexinfo:partOfSpeech lexinfo:subordinatingConjunction ;
+    ontolex:canonicalForm lilahyp:110471 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quod"@la ] .
 
 lex:quia_SCONJ
@@ -10734,7 +10387,8 @@ lex:quinto_ADV
     rdfs:label "quinto"@la ;
     lexinfo:partOfSpeech lexinfo:adverb ;
     ontolex:canonicalForm lilahyp:111701 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quintò"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quinto"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "quintò"@la ] .
 
 lex:quintus_ADJ
     a ontolex:Word ;
@@ -10787,6 +10441,7 @@ lex:quocumque_DET
     a ontolex:Word ;
     rdfs:label "quocumque"@la ;
     lexinfo:partOfSpeech lexinfo:determiner ;
+    ontolex:canonicalForm lilahyp:37094 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quocumque"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "quocunque"@la ] .
 
@@ -10794,6 +10449,7 @@ lex:quod_PRON
     a ontolex:Word ;
     rdfs:label "quod"@la ;
     lexinfo:partOfSpeech lexinfo:pronoun ;
+    ontolex:canonicalForm lilalem:121354 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quod"@la ] .
 
 lex:quod_SCONJ
@@ -10803,11 +10459,12 @@ lex:quod_SCONJ
     ontolex:canonicalForm lilalem:74854 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quod"@la ] .
 
-lex:quodlib_DET
+lex:quodlibetum_NOUN
     a ontolex:Word ;
-    rdfs:label "quodlib"@la ;
-    lexinfo:partOfSpeech lexinfo:determiner ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quodlib"@la ] .
+    rdfs:label "quodlibetum"@la ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:74857 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quodlibeto"@la ] .
 
 lex:quomodo_ADV
     a ontolex:Word ;
@@ -10829,6 +10486,12 @@ lex:quot_DET
     lexinfo:partOfSpeech lexinfo:determiner ;
     ontolex:canonicalForm lilalem:121302 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "quot"@la ] .
+
+lex:r_NOUN
+    a ontolex:Word ;
+    rdfs:label "r"@la ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "r"@la ] .
 
 lex:raritas_NOUN
     a ontolex:Word ;
@@ -11019,13 +10682,8 @@ lex:regula_NOUN
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "regula"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "regulae"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "regulam"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "regularum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "regulas"@la ] .
-
-lex:regulo_NOUN
-    a ontolex:Word ;
-    rdfs:label "regulo"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "regularum"@la ] .
 
 lex:regulo_VERB
     a ontolex:Word ;
@@ -11048,12 +10706,6 @@ lex:reiicio_VERB
     ontolex:canonicalForm lilalem:122550 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "reijcit"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "reijcitur"@la ] .
-
-lex:reipubl_NOUN
-    a ontolex:Word ;
-    rdfs:label "reipubl"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "reipubl"@la ] .
 
 lex:relatio_NOUN
     a ontolex:Word ;
@@ -11078,18 +10730,19 @@ lex:remaneo_VERB
     ontolex:canonicalForm lilalem:122588 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "remanere"@la ] .
 
-lex:rempub_NOUN
-    a ontolex:Word ;
-    rdfs:label "rempub"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "rempub"@la ] .
-
 lex:reperio_VERB
     a ontolex:Word ;
     rdfs:label "reperio"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
     ontolex:canonicalForm lilalem:122659 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "repererim"@la ] .
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "repererim"@la ] ;
+    ontolex:sense lex:reperio_VERB_02290474-v .
+
+lex:reperio_VERB_02290474-v
+    a ontolex:LexicalSense ;
+    ontolex:isLexicalizedSenseOf lwn:02290474-v ;
+    skos:definition "come upon after searching; find the location of something that was missed or lost"@en ;
+    frac:attestation [ a frac:Attestation ; frac:locus tok:s_p34der_1_t19 ] .
 
 lex:reporto_VERB
     a ontolex:Word ;
@@ -11176,6 +10829,7 @@ lex:respicio_VERB
     a ontolex:Word ;
     rdfs:label "respicio"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:122736 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "respicientium"@la ] .
 
 lex:respondeo_VERB
@@ -11283,12 +10937,6 @@ lex:rogo_VERB
         [ a ontolex:Form ; ontolex:writtenRep "rogant"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "rogent"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "roget"@la ] .
-
-lex:romanus_ADV
-    a ontolex:Word ;
-    rdfs:label "romanus"@la ;
-    lexinfo:partOfSpeech lexinfo:adverb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "r"@la ] .
 
 lex:rursus_ADV
     a ontolex:Word ;
@@ -11426,6 +11074,7 @@ lex:scopulus_NOUN
     a ontolex:Word ;
     rdfs:label "scopulus"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:123791 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "scopulos"@la ] .
 
 lex:scribo_VERB
@@ -11449,12 +11098,6 @@ lex:scrupulus_NOUN
     ontolex:canonicalForm lilalem:123875 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "scrupulo"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "scrupulos"@la ] .
-
-lex:scutus_VERB
-    a ontolex:Word ;
-    rdfs:label "scutus"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "scutus"@la ] .
 
 lex:secludo_VERB
     a ontolex:Word ;
@@ -11499,6 +11142,7 @@ lex:secundus_ADP
     a ontolex:Word ;
     rdfs:label "secundus"@la ;
     lexinfo:partOfSpeech lexinfo:preposition ;
+    ontolex:canonicalForm lilalem:127508 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "secundum"@la ] .
 
 lex:secus_ADV
@@ -11573,7 +11217,8 @@ lex:sequor_VERB
     rdfs:label "sequor"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
     ontolex:canonicalForm lilalem:124461 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "sequendum"@la ] ,
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "scutus"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "sequendum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "sequendàm"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "sequenti"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "sequentibus"@la ] ,
@@ -11725,12 +11370,6 @@ lex:singulus_ADJ
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "singulis"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "singulorum"@la ] .
 
-lex:siseruus_ADJ
-    a ontolex:Word ;
-    rdfs:label "siseruus"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "siseruus"@la ] .
-
 lex:siue_CCONJ
     a ontolex:Word ;
     rdfs:label "siue"@la ;
@@ -11749,6 +11388,7 @@ lex:sol_NOUN
     a ontolex:Word ;
     rdfs:label "sol"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:125027 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "sol"@la ] .
 
 lex:soleo_VERB
@@ -11788,12 +11428,6 @@ lex:solum_ADV
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "solum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "solùm"@la ] .
 
-lex:solum_DET
-    a ontolex:Word ;
-    rdfs:label "solum"@la ;
-    lexinfo:partOfSpeech lexinfo:determiner ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "solum"@la ] .
-
 lex:solum_NOUN
     a ontolex:Word ;
     rdfs:label "solum"@la ;
@@ -11813,6 +11447,13 @@ lex:soluo_VERB
         [ a ontolex:Form ; ontolex:writtenRep "soluit"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "soluitur"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "solutis"@la ] .
+
+lex:solus_ADV
+    a ontolex:Word ;
+    rdfs:label "solus"@la ;
+    lexinfo:partOfSpeech lexinfo:adverb ;
+    ontolex:canonicalForm lilahyp:111490 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "solum"@la ] .
 
 lex:solus_DET
     a ontolex:Word ;
@@ -11929,6 +11570,7 @@ lex:statuo_VERB
     a ontolex:Word ;
     rdfs:label "statuo"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:125614 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "statuendum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "statuere"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "statuit"@la ] ,
@@ -11939,6 +11581,7 @@ lex:status_NOUN
     a ontolex:Word ;
     rdfs:label "status"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:127471 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "statum"@la ] .
 
 lex:statutum_NOUN
@@ -11967,6 +11610,7 @@ lex:strenuus_ADV
     a ontolex:Word ;
     rdfs:label "strenuus"@la ;
     lexinfo:partOfSpeech lexinfo:adverb ;
+    ontolex:canonicalForm lilahyp:41831 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "strenuè"@la ] .
 
 lex:stricte_ADV
@@ -12087,10 +11731,11 @@ lex:sufficiens_ADJ
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "sufficiens"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "sufficientem"@la ] .
 
-lex:suffulcio_ADJ
+lex:suffulcio_VERB
     a ontolex:Word ;
     rdfs:label "suffulcio"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
+    lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:126640 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "suffulta"@la ] .
 
 lex:sui_DET
@@ -12137,12 +11782,12 @@ lex:summa_NOUN
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "sum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "summa"@la ] .
 
-lex:summus_ADJ
+lex:summista_NOUN
     a ontolex:Word ;
-    rdfs:label "summus"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:canonicalForm lilalem:126705 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "summa"@la ] .
+    rdfs:label "summista"@la ;
+    lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:83297 ;
+    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "summistae"@la ] .
 
 lex:sumo_VERB
     a ontolex:Word ;
@@ -12153,13 +11798,8 @@ lex:sumo_VERB
         [ a ontolex:Form ; ontolex:writtenRep "sumendum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "sumit"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "sumitur"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "sumptum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "sumuntur"@la ] .
-
-lex:sumptus_NOUN
-    a ontolex:Word ;
-    rdfs:label "sumptus"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "sumptum"@la ] .
 
 lex:supellex_NOUN
     a ontolex:Word ;
@@ -12179,6 +11819,7 @@ lex:superfluus_PRON
     a ontolex:Word ;
     rdfs:label "superfluus"@la ;
     lexinfo:partOfSpeech lexinfo:pronoun ;
+    ontolex:canonicalForm lilalem:126816 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "superfluae"@la ] .
 
 lex:supero_VERB
@@ -12234,6 +11875,7 @@ lex:supremus_ADJ
     a ontolex:Word ;
     rdfs:label "supremus"@la ;
     lexinfo:partOfSpeech lexinfo:adjective ;
+    ontolex:canonicalForm lilalem:127078 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "supremi"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "supremum"@la ] .
 
@@ -12251,12 +11893,6 @@ lex:sustento_VERB
     ontolex:canonicalForm lilalem:127146 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "sustentari"@la ] .
 
-lex:susus_VERB
-    a ontolex:Word ;
-    rdfs:label "susus"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "suso"@la ] .
-
 lex:suus_DET
     a ontolex:Word ;
     rdfs:label "suus"@la ;
@@ -12272,12 +11908,6 @@ lex:suus_DET
         [ a ontolex:Form ; ontolex:writtenRep "suo"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "suos"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "suum"@la ] .
-
-lex:syluest_VERB
-    a ontolex:Word ;
-    rdfs:label "syluest"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "syluest"@la ] .
 
 lex:syngrapha_NOUN
     a ontolex:Word ;
@@ -12313,12 +11943,6 @@ lex:tam_ADV
     lexinfo:partOfSpeech lexinfo:adverb ;
     ontolex:canonicalForm lilalem:127600 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "tam"@la ] .
-
-lex:tambien_NOUN
-    a ontolex:Word ;
-    rdfs:label "tambien"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "tambien"@la ] .
 
 lex:tamen_ADV
     a ontolex:Word ;
@@ -12479,12 +12103,6 @@ lex:terra_NOUN
         [ a ontolex:Form ; ontolex:writtenRep "terrasque"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "terris"@la ] .
 
-lex:tertio_ADJ
-    a ontolex:Word ;
-    rdfs:label "tertio"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "tertio"@la ] .
-
 lex:tertio_ADV
     a ontolex:Word ;
     rdfs:label "tertio"@la ;
@@ -12508,6 +12126,7 @@ lex:tertius_ADV
     a ontolex:Word ;
     rdfs:label "tertius"@la ;
     lexinfo:partOfSpeech lexinfo:adverb ;
+    ontolex:canonicalForm lilahyp:111483 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "tertium"@la ] .
 
 lex:testator_NOUN
@@ -12547,12 +12166,6 @@ lex:titulus_NOUN
     ontolex:canonicalForm lilalem:128926 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "titulis"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "titulo"@la ] .
-
-lex:titus_NUM
-    a ontolex:Word ;
-    rdfs:label "titus"@la ;
-    lexinfo:partOfSpeech lexinfo:numeral ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "t"@la ] .
 
 lex:toletanus_ADJ
     a ontolex:Word ;
@@ -12791,13 +12404,6 @@ lex:tunc_ADV
     ontolex:canonicalForm lilalem:129223 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "tunc"@la ] .
 
-lex:turalis_ADJ
-    a ontolex:Word ;
-    rdfs:label "turalis"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:canonicalForm lilalem:129234 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "turale"@la ] .
-
 lex:uagor_VERB
     a ontolex:Word ;
     rdfs:label "uagor"@la ;
@@ -12826,12 +12432,6 @@ lex:ualeo_VERB
         [ a ontolex:Form ; ontolex:writtenRep "valet"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "valiturae"@la ] .
 
-lex:ualor_ADJ
-    a ontolex:Word ;
-    rdfs:label "ualor"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "valori"@la ] .
-
 lex:ualor_NOUN
     a ontolex:Word ;
     rdfs:label "ualor"@la ;
@@ -12840,13 +12440,8 @@ lex:ualor_NOUN
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "valor"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "valore"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "valorem"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "valori"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "valoris"@la ] .
-
-lex:uario_ADJ
-    a ontolex:Word ;
-    rdfs:label "uario"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "varias"@la ] .
 
 lex:uario_VERB
     a ontolex:Word ;
@@ -12864,6 +12459,7 @@ lex:uarius_ADJ
     lexinfo:partOfSpeech lexinfo:adjective ;
     ontolex:canonicalForm lilalem:129584 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "variarum"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "varias"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "varium"@la ] .
 
 lex:uas_NOUN
@@ -12888,16 +12484,11 @@ lex:ubi_SCONJ
     ontolex:canonicalForm lilalem:129639 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vbi"@la ] .
 
-lex:ueaditor_NOUN
-    a ontolex:Word ;
-    rdfs:label "ueaditor"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "veaditoris"@la ] .
-
 lex:ueho_VERB
     a ontolex:Word ;
     rdfs:label "ueho"@la ;
     lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:129693 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vehebant"@la ] .
 
 lex:uel_ADV
@@ -12930,18 +12521,14 @@ lex:uenalis_ADJ
         [ a ontolex:Form ; ontolex:writtenRep "venali"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "venalibus"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "venalis"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "venalium"@la ] .
-
-lex:uenalum_NOUN
-    a ontolex:Word ;
-    rdfs:label "uenalum"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "venalum"@la ] .
+        [ a ontolex:Form ; ontolex:writtenRep "venalium"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "venalum"@la ] .
 
 lex:uenaticus_NOUN
     a ontolex:Word ;
     rdfs:label "uenaticus"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:129743 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "venatici"@la ] .
 
 lex:uendibilis_ADJ
@@ -13009,6 +12596,7 @@ lex:uendo_VERB
         [ a ontolex:Form ; ontolex:writtenRep "vendentis"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "vendentium"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "vendere"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "vendique"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "vendit"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "venditae"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "venditam"@la ] ,
@@ -13096,12 +12684,6 @@ lex:uero_PART
     ontolex:canonicalForm lilahyp:111474 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "verò"@la ] .
 
-lex:uers_ADJ
-    a ontolex:Word ;
-    rdfs:label "uers"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "uers"@la ] .
-
 lex:uersor_VERB
     a ontolex:Word ;
     rdfs:label "uersor"@la ;
@@ -13127,6 +12709,7 @@ lex:uerum_NOUN
     a ontolex:Word ;
     rdfs:label "uerum"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilahyp:111485 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "verum"@la ] .
 
 lex:uerus_ADJ
@@ -13139,12 +12722,6 @@ lex:uerus_ADJ
         [ a ontolex:Form ; ontolex:writtenRep "veram"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "vero"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "verum"@la ] .
-
-lex:uerus_CCONJ
-    a ontolex:Word ;
-    rdfs:label "uerus"@la ;
-    lexinfo:partOfSpeech lexinfo:coordinatingConjunction ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "verum"@la ] .
 
 lex:uestis_NOUN
     a ontolex:Word ;
@@ -13373,12 +12950,6 @@ lex:ultroneus_ADJ
     ontolex:canonicalForm lilalem:130518 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vltroneae"@la ] .
 
-lex:ultroneus_NOUN
-    a ontolex:Word ;
-    rdfs:label "ultroneus"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vltroneae"@la ] .
-
 lex:unde_ADV
     a ontolex:Word ;
     rdfs:label "unde"@la ;
@@ -13400,10 +12971,11 @@ lex:undecim_NUM
     ontolex:canonicalForm lilalem:130608 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vndecim"@la ] .
 
-lex:unguo_NOUN
+lex:unguis_NOUN
     a ontolex:Word ;
-    rdfs:label "unguo"@la ;
+    rdfs:label "unguis"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:130657 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vnguem"@la ] .
 
 lex:unicus_ADJ
@@ -13444,12 +13016,6 @@ lex:unusquisque_DET
         [ a ontolex:Form ; ontolex:writtenRep "vnoquoque"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "vnusquisque"@la ] .
 
-lex:uo_VERB
-    a ontolex:Word ;
-    rdfs:label "uo"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vendique"@la ] .
-
 lex:uoco_VERB
     a ontolex:Word ;
     rdfs:label "uoco"@la ;
@@ -13465,13 +13031,6 @@ lex:uolatio_NOUN
     ontolex:canonicalForm lilalem:130739 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "volatio"@la ] .
 
-lex:uolo_ADJ
-    a ontolex:Word ;
-    rdfs:label "uolo"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "volentes"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "volenti"@la ] .
-
 lex:uolo_VERB
     a ontolex:Word ;
     rdfs:label "uolo"@la ;
@@ -13481,6 +13040,8 @@ lex:uolo_VERB
         [ a ontolex:Form ; ontolex:writtenRep "velit"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "velle"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "vis"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "volentes"@la ] ,
+        [ a ontolex:Form ; ontolex:writtenRep "volenti"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "volet"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "voluisset"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "volunt"@la ] ,
@@ -13588,12 +13149,6 @@ lex:usus_NOUN
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vsum"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "vsus"@la ] .
 
-lex:usuuenditio_NOUN
-    a ontolex:Word ;
-    rdfs:label "usuuenditio"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vsuvenditio"@la ] .
-
 lex:ut_ADV
     a ontolex:Word ;
     rdfs:label "ut"@la ;
@@ -13646,16 +13201,11 @@ lex:utique_ADV
     ontolex:canonicalForm lilalem:130922 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vtique"@la ] .
 
-lex:utor_NOUN
+lex:utor_VERB
     a ontolex:Word ;
     rdfs:label "utor"@la ;
-    lexinfo:partOfSpeech lexinfo:noun ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vsus"@la ] .
-
-lex:utor_SCONJ
-    a ontolex:Word ;
-    rdfs:label "utor"@la ;
-    lexinfo:partOfSpeech lexinfo:subordinatingConjunction ;
+    lexinfo:partOfSpeech lexinfo:verb ;
+    ontolex:canonicalForm lilalem:130923 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vti"@la ] .
 
 lex:utrum_ADV
@@ -13664,12 +13214,6 @@ lex:utrum_ADV
     lexinfo:partOfSpeech lexinfo:adverb ;
     ontolex:canonicalForm lilalem:131462 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vtrum"@la ] .
-
-lex:uulgare_ADJ
-    a ontolex:Word ;
-    rdfs:label "uulgare"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vulgare"@la ] .
 
 lex:uulgaris_ADJ
     a ontolex:Word ;
@@ -13680,30 +13224,11 @@ lex:uulgaris_ADJ
         [ a ontolex:Form ; ontolex:writtenRep "vulgari"@la ] ,
         [ a ontolex:Form ; ontolex:writtenRep "vulgaris"@la ] .
 
-lex:uulgaris_VERB
-    a ontolex:Word ;
-    rdfs:label "uulgaris"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vulgari"@la ] .
-
-lex:uulgo_ADJ
-    a ontolex:Word ;
-    rdfs:label "uulgo"@la ;
-    lexinfo:partOfSpeech lexinfo:adjective ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vulgare"@la ] .
-
-lex:uulgo_VERB
-    a ontolex:Word ;
-    rdfs:label "uulgo"@la ;
-    lexinfo:partOfSpeech lexinfo:verb ;
-    ontolex:canonicalForm lilalem:130954 ;
-    ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vulgare"@la ] ,
-        [ a ontolex:Form ; ontolex:writtenRep "vulgari"@la ] .
-
 lex:uulgus_NOUN
     a ontolex:Word ;
     rdfs:label "uulgus"@la ;
     lexinfo:partOfSpeech lexinfo:noun ;
+    ontolex:canonicalForm lilalem:130957 ;
     ontolex:otherForm [ a ontolex:Form ; ontolex:writtenRep "vulgi"@la ] .
 
 lex:uxor_NOUN

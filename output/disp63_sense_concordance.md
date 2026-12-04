@@ -1,6 +1,6 @@
 # Concordancia de sentidos — Disp. LXIII
 
-24 ocurrencias ancladas, 17 lema(s) distinto(s).
+30 ocurrencias ancladas, 22 lema(s) distinto(s).
 
 
 ## aequalis  (1 ocurrencia(s), 1 sentido(s) distinto(s))
@@ -64,6 +64,32 @@
 |---|---|---|---|
 | pg_63_34_der | 7 | conſiſtit | Ahora bien, así como la justicia especial conmutativa consiste en la recta ponderación de … |
 
+## definio  (1 ocurrencia(s), 1 sentido(s) distinto(s))
+
+
+### [02704161-v](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02704161-v)
+↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02704161-v
+
+> determine the nature of
+
+*Definición escolástica: expresar la esencia*
+
+| Página/col | §  | Forma | Traducción |
+|---|---|---|---|
+| pg_63_34_der | 1 | definiendū | Before we come to the division of price, we must define price in general, although I have … |
+
+## definitio  (1 ocurrencia(s), 1 sentido(s) distinto(s))
+
+
+### [06757091-n](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/06757091-n)
+↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/06757091-n
+
+> a concise explanation of the meaning of a word or phrase or symbol
+
+| Página/col | §  | Forma | Traducción |
+|---|---|---|---|
+| pg_63_34_der | 1 | definitionem | Before we come to the division of price, we must define price in general, although I have … |
+
 ## differentia  (1 ocurrencia(s), 1 sentido(s) distinto(s))
 
 
@@ -75,6 +101,20 @@
 | Página/col | §  | Forma | Traducción |
 |---|---|---|---|
 | pg_63_34_der | 6 | differentia | Observada esta diferencia: que el juicio de Dios en la estimación de las cosas es siempre … |
+
+## diuisio  (1 ocurrencia(s), 1 sentido(s) distinto(s))
+
+
+### [00386599-n](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00386599-n)
+↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00386599-n
+
+> the act or process of dividing
+
+*División lógica del precio en clases; el synset de clasificación (01014654-n) no está enlazado con diuisio*
+
+| Página/col | §  | Forma | Traducción |
+|---|---|---|---|
+| pg_63_34_der | 1 | diuiſionem | Before we come to the division of price, we must define price in general, although I have … |
 
 ## do  (1 ocurrencia(s), 1 sentido(s) distinto(s))
 
@@ -99,6 +139,20 @@
 | Página/col | §  | Forma | Traducción |
 |---|---|---|---|
 | pg_63_34_der | 6 | fallax | Observada esta diferencia: que el juicio de Dios en la estimación de las cosas es siempre … |
+
+## genus  (1 ocurrencia(s), 1 sentido(s) distinto(s))
+
+
+### [05847533-n](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05847533-n)
+↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05847533-n
+
+> a category of things distinguished by some common characteristic or quality
+
+*in genere, idiomático: 'en general'*
+
+| Página/col | §  | Forma | Traducción |
+|---|---|---|---|
+| pg_63_34_der | 1 | genere | Before we come to the division of price, we must define price in general, although I have … |
 
 ## iudicium  (3 ocurrencia(s), 1 sentido(s) distinto(s))
 
@@ -189,7 +243,7 @@
 |---|---|---|---|
 | pg_63_34_der | 7 | pondere | Ahora bien, así como la justicia especial conmutativa consiste en la recta ponderación de … |
 
-## pretium  (4 ocurrencia(s), 2 sentido(s) distinto(s))
+## pretium  (5 ocurrencia(s), 2 sentido(s) distinto(s))
 
 
 ### [price](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05171334-n)
@@ -201,7 +255,8 @@
 
 | Página/col | §  | Forma | Traducción |
 |---|---|---|---|
-| pg_63_34_der | 1 | pretium | Antes de que abordemos la división del precio, debemos definir qué es el precio en general… |
+| pg_63_34_der | 1 | pretium | Before we come to the division of price, we must define price in general, although I have … |
+| pg_63_34_der | 1 | pretij | Before we come to the division of price, we must define price in general, although I have … |
 | pg_63_34_der | 6 | pretium | Observada esta diferencia: que el juicio de Dios en la estimación de las cosas es siempre … |
 
 ### [13434666-n](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/13434666-n)
@@ -228,6 +283,18 @@
 |---|---|---|---|
 | pg_63_34_der | 7 | recta | Ahora bien, así como la justicia especial conmutativa consiste en la recta ponderación de … |
 
+## reperio  (1 ocurrencia(s), 1 sentido(s) distinto(s))
+
+
+### [02290474-v](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02290474-v)
+↗ http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02290474-v
+
+> come upon after searching; find the location of something that was missed or lost
+
+| Página/col | §  | Forma | Traducción |
+|---|---|---|---|
+| pg_63_34_der | 1 | repererim | Before we come to the division of price, we must define price in general, although I have … |
+
 ## res  (1 ocurrencia(s), 1 sentido(s) distinto(s))
 
 
@@ -242,7 +309,7 @@
 |---|---|---|---|
 | pg_63_34_der | 7 | rerum | Ahora bien, así como la justicia especial conmutativa consiste en la recta ponderación de … |
 
-## venio  (1 ocurrencia(s), 1 sentido(s) distinto(s))
+## uenio  (1 ocurrencia(s), 1 sentido(s) distinto(s))
 
 
 ### [approach](http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/01853188-v)
@@ -254,4 +321,4 @@
 
 | Página/col | §  | Forma | Traducción |
 |---|---|---|---|
-| pg_63_34_der | 1 | veniamus | Antes de que abordemos la división del precio, debemos definir qué es el precio en general… |
+| pg_63_34_der | 1 | veniamus | Before we come to the division of price, we must define price in general, although I have … |

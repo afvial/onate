@@ -89,13 +89,13 @@
           }
 
           span.tei-s { display: inline; }
-          span.tei-s:hover { background-color: #e8f0fb; border-radius: 2px; }
+          span.tei-s:hover { background-color: #d2e2f7; border-radius: 2px; }
           span.tei-s.s-part { border-radius: 2px; transition: background 0.15s; }
-          span.tei-s.s-part.s-part-active { background-color: #e8f0fb; }
+          span.tei-s.s-part.s-part-active { background-color: #d2e2f7; }
           /* Palabra partida entre columnas/páginas: además del fondo celeste
              heredado de la oración, un subrayado la distingue como palabra
              concreta (no toda la oración) mientras está activo el par. */
-          span.tei-w.wpair-active { background-color: #fdeee0; border-radius: 2px; border-bottom: 1px dotted #7a9abf; }
+          span.tei-w.wpair-active { background-color: #fbd9b5; border-radius: 2px; border-bottom: 1px dotted #7a9abf; }
 
           span.tei-w {
             display: inline;
@@ -104,7 +104,10 @@
             transition: border-color 0.15s;
             position: relative;
           }
-          span.tei-w:hover { background-color: #fdeee0; border-radius: 2px; border-bottom: 1px dotted #7a9abf; }
+          span.tei-w:hover { background-color: #fbd9b5; border-radius: 2px; border-bottom: 1px dotted #7a9abf; }
+          span.tei-place { border-bottom: 1px dotted #2e7d32; }
+          a.place-link { font-size: 0.7em; vertical-align: super; color: #2e7d32; text-decoration: none; margin-left: 1px; }
+          span.tei-space { display: inline-block; border-bottom: 1px dotted #999; height: 0.9em; vertical-align: baseline; cursor: default; }
 
           span.tei-w[data-pos="VERB"]  { color: #1a4a8a; }
           span.tei-w[data-pos="NOUN"]  { color: #222; }
@@ -186,10 +189,13 @@
             transition: border-color 0.15s;
             position: relative;
           }
-          span.tei-sic:hover { background-color: #fdeee0; border-radius: 2px; border-bottom: 1px dotted #7a9abf; }
+          span.tei-sic:hover { background-color: #fbd9b5; border-radius: 2px; border-bottom: 1px dotted #7a9abf; }
           span.tei-hi-italic { font-style: italic; padding-right: 0.15em; }
+          /* En el summarium (todo en cursiva), el énfasis del impreso va en redonda */
+          div.tei-summarium span.tei-hi-italic { font-style: normal; }
           span.tei-q    { font-style: italic; padding-right: 0.15em; }
           span.tei-bibl { margin-right: -0.05em; position: relative; cursor: default; }
+          span.tei-bibl.bibl-part-active { background: rgba(255, 200, 0, 0.30); border-radius: 2px; }
           /* Tooltip de cita bibliografica: solo con Ctrl presionado */
           body.ctrl-down span.tei-bibl:hover > .tooltip.cit-tooltip { display: block; }
           .tooltip.cit-tooltip:empty { display: none !important; }
@@ -345,6 +351,21 @@
             letter-spacing: 0.08em;
           }
 
+          .nav-links { display: flex; justify-content: center; gap: 0.5rem; margin: 0 0 0.8rem 0; }
+          a.nav-btn {
+            font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+            font-size: 0.78rem;
+            letter-spacing: 0.02em;
+            color: #5a4a20;
+            background: #f3eddc;
+            border: 1px solid #cdbf99;
+            border-radius: 4px;
+            padding: 0.25rem 0.75rem;
+            text-decoration: none;
+          }
+          a.nav-btn:hover { background: #e9dfc2; border-color: #b09060; color: #3a2e10; }
+          a.nav-btn:focus-visible { outline: 2px solid #b09060; outline-offset: 2px; }
+
           .stats {
             font-size: 0.78rem;
             color: #999;
@@ -353,6 +374,7 @@
           }
         
           /* Texto: comportamiento base (hover oración y palabra desde CSS base) */
+          .tei-w.box-active, .tei-pc.box-active, .tei-space.box-active { background-color: #fbd9b5; border-radius: 2px; }
 
           /* Layout */
           .columns { display: block; }
@@ -363,14 +385,21 @@
             margin-bottom: 2rem;
           }
 
+          /* Columna de texto: ancho fijo e igual en todas las páginas, mayor
+             que los 19em de la base para que las líneas largas (white-space:
+             nowrap) no toquen el borde. Ajustar solo --col-w. */
+          :root { --col-w: 21em; }
+          .columns:not(.single-col) .col-wrap > .col {
+            width: var(--col-w);
+          }
+
           /* Panel facsímil */
           .facs-panel {
             display: block;
             width: 400px;
             min-width: 400px;
-            border-left: 1px solid #d0c8b8;
             margin-left: 0.75rem;
-            background: #f5f0e8;
+            background: transparent;   /* mismo color que la página */
           }
           /* Página de una sola columna: facsímil arriba, texto abajo.
              column-reverse invierte visualmente sin tocar el DOM (el
@@ -407,6 +436,45 @@
 
           /* lb-num de break=no: en DOM pero invisible */
           .lb-num.lb-break { visibility: hidden; }
+
+          /* Destino de un enlace de la concordancia (#pg_63_N_col:línea:forma:n):
+             mismo destacado que al pasar el ratón por una palabra */
+          span.tei-w.search-target,
+          span.tei-w.search-target-line {
+            background-color: #fdeee0;
+            border-radius: 2px;
+            border-bottom: 1px dotted #7a9abf;
+          }
+
+          /* Botones Concordancia / Traducción: fijos arriba a la derecha,
+             siempre a mano aunque la página sea larga */
+          .nav-links {
+            position: fixed;
+            top: 0.6rem;
+            right: 0.8rem;
+            z-index: 50;
+            margin: 0;
+          }
+          a.nav-btn { box-shadow: 0 1px 3px rgba(0,0,0,0.12); }
+
+          /* Índice de páginas: botón fijo arriba a la izquierda que abre la
+             lista de página-columna para saltar sin hacer scroll */
+          .pg-index { position: fixed; top: 0.6rem; left: 0.8rem; z-index: 60;
+            font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+          .pg-toggle { font: 600 13px system-ui, sans-serif; padding: 5px 11px; border-radius: 6px;
+            border: 1px solid #c9bfa9; background: #fffdf8; color: #3b3326; cursor: pointer;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.12); }
+          .pg-toggle:hover { border-color: #7a9abf; }
+          .pg-panel { margin-top: 6px; background: #fffdf8; border: 1px solid #c9bfa9; border-radius: 8px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.15); padding: 8px; max-width: min(560px, 92vw);
+            max-height: 70vh; overflow-y: auto; display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(4.6em, 1fr)); gap: 4px; }
+          .pg-panel[hidden] { display: none; }
+          .pg-panel a { font: 12.5px ui-monospace, Menlo, monospace; text-decoration: none; color: #3b3326;
+            border: 1px solid #e3dccb; border-radius: 5px; padding: 3px 5px; text-align: center; white-space: nowrap; }
+          .pg-panel a:hover { border-color: #7a9abf; background: #f3f6fa; }
+          .pg-panel a.on { background: #fdeee0; border-color: #d9a47a; font-weight: 600; }
+          .col-wrap { scroll-margin-top: 3rem; }
         
   body { max-width: 76rem; margin: 2rem auto; padding: 0 1.5rem; }
   h1 { font-size: 1.3rem; text-align: center; margin-bottom: 0.1rem; }
@@ -446,7 +514,7 @@
   p.translation.p-first { text-indent: 0; }
   .pending-note { font-size: 0.78rem; color: #999; font-style: italic; margin: 0 0 0.9rem 0; }
 
-  .tei-s.s-hover-active { background-color: #e8f0fb; border-radius: 2px; }
+  .tei-s.s-hover-active { background-color: #d2e2f7; border-radius: 2px; }
   [data-sense].w-hover-active { background-color: #ffe9a8; border-radius: 2px; }
 
   span.sense-w { position: relative; cursor: default; color: #1a6e63;
@@ -468,13 +536,13 @@
 </head>
 <body>
 <h1>Pedro de Oñate · <em>De contractibus</em></h1>
-<h2>Disputatio LXIII · Sectio I · Traducción</h2>
+<h2>Disputatio LXIII · Traducción</h2>
 <div class="stats">1 columna(s) · 7 de 9 oraciones traducidas</div>
 <div class="page-sep"><span class="page-sep-label">Página 34 (col. derecha)</span></div>
 <div class="columns"><div class="col-wrap">
 <div class="col">
 <div class="col-label">Transcripción</div>
-<span class="tei-p tei-p-first"><span class="tei-s" data-sid="pg_63_34_der-1"> <span class="tei-w" data-lemma="priusquam" data-pos="SCONJ" data-msd=""><span class="tooltip"><table>
+<span class="tei-p tei-p-first"><span class="tei-s" data-sid="pg_63_34_der-1"> <span class="tei-w tei-choice-reg" data-lemma="priusquam" data-pos="SCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/120723">priusquam</a></td>
@@ -483,7 +551,13 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">SCONJ</td>
 </tr>
-</table></span>Priusquam</span> <span class="tei-w" data-lemma="ad" data-pos="ADP" data-msd=""><span class="tooltip"><table>
+<tr>
+<td class="tip-key">reg</td>
+<td class="tip-expan">
+          Priusquam
+        </td>
+</tr>
+</table></span>Priuſquam</span> <span class="tei-w" data-lemma="ad" data-pos="ADP" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/87344">ad</a></td>
@@ -492,7 +566,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADP</td>
 </tr>
-</table></span>ad</span> <span class="tei-w tei-choice-reg" data-lemma="diuisio" data-pos="NOUN" data-msd="Case=Acc|Gender=Fem|Number=Sing"><span class="tooltip"><table>
+</table></span>ad</span> <span class="tei-w tei-choice-reg" data-lemma="diuisio" data-pos="NOUN" data-msd="Case=Acc|Gender=Fem|Number=Sing" data-sense="pg_63_34_der-sense-2"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/99948">diuisio</a></td>
@@ -519,7 +593,7 @@
           diuisionem
         </td>
 </tr>
-</table></span>diuiſionem</span> <span class="tei-w" data-lemma="pretium" data-pos="NOUN" data-msd="Case=Gen|Gender=Neut|Number=Sing"><span class="tooltip"><table>
+</table></span>diuiſionem</span> <span class="tei-w" data-lemma="pretium" data-pos="NOUN" data-msd="Case=Gen|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-3"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/119455">pretium</a></td>
@@ -577,7 +651,7 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Act</td>
 </tr>
-</table></span>veniamus</span>⁠<span class="tei-pc">,</span> <span class="tei-w tei-choice-expan" data-lemma="definio" data-pos="VERB" data-msd="Aspect=Prosp|Case=Acc|Gender=Masc|Number=Sing|VerbForm=Gdv|Voice=Pass"><span class="tooltip"><table>
+</table></span>veniamus</span>⁠<span class="tei-pc">,</span> <span class="tei-w tei-choice-expan" data-lemma="definio" data-pos="VERB" data-msd="Case=Nom|Gender=Neut|Number=Sing|VerbForm=Gdv" data-sense="pg_63_34_der-sense-7"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/98262">definio</a></td>
@@ -587,16 +661,12 @@
 <td class="tip-pos">VERB</td>
 </tr>
 <tr>
-<td class="tip-key">Aspect</td>
-<td class="tip-val">Prosp</td>
-</tr>
-<tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Acc</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Masc</td>
+<td class="tip-val">Neut</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
@@ -605,10 +675,6 @@
 <tr>
 <td class="tip-key">VerbForm</td>
 <td class="tip-val">Gdv</td>
-</tr>
-<tr>
-<td class="tip-key">Voice</td>
-<td class="tip-val">Pass</td>
 </tr>
 <tr>
 <td class="tip-key">expan</td>
@@ -710,10 +776,10 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADP</td>
 </tr>
-</table></span>in</span> <span class="tei-w" data-lemma="genus" data-pos="NOUN" data-msd="Case=Abl|Gender=Neut|Number=Sing"><span class="tooltip"><table>
+</table></span>in</span> <span class="tei-w" data-lemma="genus" data-pos="NOUN" data-msd="Case=Abl|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-4"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">genus</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/104504">genus</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -798,14 +864,14 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>nullo</span> <span class="tei-w" data-lemma="doctor" data-pos="NOUN" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>nullo</span> <span class="tei-w" data-lemma="Doctor" data-pos="PROPN" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/99985">doctor</a></td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/99985">Doctor</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">NOUN</td>
+<td class="tip-pos">PROPN</td>
 </tr>
 <tr>
 <td class="tip-key">Case</td>
@@ -819,7 +885,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>Doctore</span> <span class="tei-w" data-lemma="is" data-pos="PRON" data-msd="Case=Gen|Gender=Masc|Number=Sing|Person=3"><span class="tooltip"><table>
+</table></span>Doctore</span> <span class="tei-w" data-lemma="is" data-pos="PRON" data-msd="Case=Gen|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/109083">is</a></td>
@@ -834,17 +900,13 @@
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Masc</td>
+<td class="tip-val">Fem</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-<tr>
-<td class="tip-key">Person</td>
-<td class="tip-val">3</td>
-</tr>
-</table></span>eius</span> <span class="tei-w" data-lemma="reperio" data-pos="VERB" data-msd="Aspect=Perf|Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act"><span class="tooltip"><table>
+</table></span>eius</span> <span class="tei-w" data-lemma="reperio" data-pos="VERB" data-msd="Aspect=Perf|Mood=Sub|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act" data-sense="pg_63_34_der-sense-5"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/122659">reperio</a></td>
@@ -881,7 +943,7 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Act</td>
 </tr>
-</table></span>repererim</span> <span class="tei-w" data-lemma="definitio" data-pos="NOUN" data-msd="Case=Acc|Gender=Fem|Number=Sing"><span class="tooltip"><table>
+</table></span>repererim</span> <span class="tei-w" data-lemma="definitio" data-pos="NOUN" data-msd="Case=Acc|Gender=Fem|Number=Sing" data-sense="pg_63_34_der-sense-6"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/98263">definitio</a></td>
@@ -1039,38 +1101,18 @@
           latissime
         </td>
 </tr>
-</table></span>latiſſime</span> <span class="tei-w" data-lemma="dico" data-pos="VERB" data-msd="Aspect=Perf|Case=Nom|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass"><span class="tooltip"><table>
+</table></span>latiſſime</span> <span class="tei-w" data-lemma="dictum" data-pos="NOUN" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/99302">dico</a></td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/100416">dictum</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">VERB</td>
+<td class="tip-pos">NOUN</td>
 </tr>
 <tr>
-<td class="tip-key">Aspect</td>
-<td class="tip-val">Perf</td>
-</tr>
-<tr>
-<td class="tip-key">Case</td>
-<td class="tip-val">Nom</td>
-</tr>
-<tr>
-<td class="tip-key">Gender</td>
-<td class="tip-val">Neut</td>
-</tr>
-<tr>
-<td class="tip-key">Number</td>
-<td class="tip-val">Sing</td>
-</tr>
-<tr>
-<td class="tip-key">VerbForm</td>
-<td class="tip-val">Part</td>
-</tr>
-<tr>
-<td class="tip-key">Voice</td>
-<td class="tip-val">Pass</td>
+<td class="tip-key">nota</td>
+<td class="tip-val">lemma/pos editado manualmente</td>
 </tr>
 </table></span>dictum</span> <span class="tei-w tei-choice-reg" data-lemma="transcendo" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"><span class="tooltip"><table>
 <tr>
@@ -1115,26 +1157,26 @@
           transcendit
         </td>
 </tr>
-</table></span>tranſcendit</span> <span class="tei-w tei-choice-reg" data-lemma="noster" data-pos="PRON" data-msd="Case=Gen|Number=Plur|Person=1"><span class="tooltip"><table>
+</table></span>tranſcendit</span> <span class="tei-w tei-choice-reg" data-lemma="noster" data-pos="DET" data-msd="Case=Acc|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/113882">noster</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">PRON</td>
+<td class="tip-pos">DET</td>
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Gen</td>
+<td class="tip-val">Acc</td>
+</tr>
+<tr>
+<td class="tip-key">Gender</td>
+<td class="tip-val">Masc</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
-<td class="tip-val">Plur</td>
-</tr>
-<tr>
-<td class="tip-key">Person</td>
-<td class="tip-val">1</td>
+<td class="tip-val">Sing</td>
 </tr>
 <tr>
 <td class="tip-key">reg</td>
@@ -1296,7 +1338,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>qua</span> <span class="tei-w" data-lemma="ago" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"><span class="tooltip"><table>
+</table></span>qua</span> <span class="tei-w" data-lemma="ago" data-pos="VERB" data-msd="Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/88140">ago</a></td>
@@ -1304,10 +1346,6 @@
 <tr>
 <td class="tip-key">POS</td>
 <td class="tip-pos">VERB</td>
-</tr>
-<tr>
-<td class="tip-key">Aspect</td>
-<td class="tip-val">Imp</td>
 </tr>
 <tr>
 <td class="tip-key">Mood</td>
@@ -1394,7 +1432,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADP</td>
 </tr>
-</table></span>in</span> <span class="tei-w" data-lemma="omnis" data-pos="DET" data-msd="Case=Dat|Gender=Fem|Number=Plur"><span class="tooltip"><table>
+</table></span>in</span> <span class="tei-w" data-lemma="omnis" data-pos="DET" data-msd="Case=Abl|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/114954">omnis</a></td>
@@ -1405,7 +1443,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Dat</td>
+<td class="tip-val">Abl</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -1439,7 +1477,7 @@
 </table></span>rebus</span> <span class="tei-w" data-lemma="tam" data-pos="ADV" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">tam</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/127600">tam</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -1466,14 +1504,14 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
 </tr>
-</table></span>materialibus</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="quam" data-pos="ADV" data-msd=""><span class="tooltip"><table>
+</table></span>materialibus</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="quam" data-pos="SCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/hypolemma/110471">quam</a></td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/74492">quam</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">ADV</td>
+<td class="tip-pos">SCONJ</td>
 </tr>
 </table></span>quam</span> <span class="tei-w tei-choice-reg" data-lemma="spiritualis" data-pos="ADJ" data-msd="Case=Dat|Gender=Neut|Number=Plur"><span class="tooltip"><table>
 <tr>
@@ -1517,7 +1555,7 @@
           et
         </td>
 </tr>
-</table></span>&amp;</span> <span class="tei-w" data-lemma="nihil" data-pos="PRON" data-msd="Case=Acc|Gender=Neut|Number=Sing"><span class="tooltip"><table>
+</table></span>&amp;</span> <span class="tei-w" data-lemma="nihil" data-pos="PRON" data-msd="Gender=Neut|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/114071">nihil</a></td>
@@ -1525,10 +1563,6 @@
 <tr>
 <td class="tip-key">POS</td>
 <td class="tip-pos">PRON</td>
-</tr>
-<tr>
-<td class="tip-key">Case</td>
-<td class="tip-val">Acc</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -1577,7 +1611,7 @@
           est
         </td>
 </tr>
-</table></span>eſt</span> <span class="tei-w" data-lemma="alius" data-pos="DET" data-msd="Case=Acc|Gender=Neut|Number=Sing"><span class="tooltip"><table>
+</table></span>eſt</span> <span class="tei-w" data-lemma="alius" data-pos="DET" data-msd="Case=Nom|Gender=Neut|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/88481">alius</a></td>
@@ -1588,7 +1622,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Acc</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -1598,16 +1632,16 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>aliud</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="quam" data-pos="ADV" data-msd=""><span class="tooltip"><table>
+</table></span>aliud</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="quam" data-pos="SCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/hypolemma/110471">quam</a></td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/74492">quam</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">ADV</td>
+<td class="tip-pos">SCONJ</td>
 </tr>
-</table></span>quàm</span> <span class="tei-w tei-choice-reg" data-lemma="aestimatio" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing" data-sense="pg_63_34_der-sense-2"><span class="tooltip"><table>
+</table></span>quàm</span> <span class="tei-w tei-choice-reg" data-lemma="aestimatio" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing" data-sense="pg_63_34_der-sense-8"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/87934">aestimatio</a></td>
@@ -1682,7 +1716,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>rei</span>⁠<span class="tei-pc">.</span> </span> <span class="tei-s" data-sid="pg_63_34_der-3"><span class="tei-w tei-choice-reg" data-lemma="qui" data-pos="PRON" data-msd="Case=Acc|Gender=Neut|Number=Plur"><span class="tooltip"><table>
+</table></span>rei</span>⁠<span class="tei-pc">.</span> </span> <span class="tei-s" data-sid="pg_63_34_der-3"><span class="tei-w tei-choice-reg" data-lemma="qui" data-pos="PRON" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/121354">qui</a></td>
@@ -1693,15 +1727,15 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Acc</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Neut</td>
+<td class="tip-val">Fem</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
-<td class="tip-val">Plur</td>
+<td class="tip-val">Sing</td>
 </tr>
 <tr>
 <td class="tip-key">reg</td>
@@ -1736,7 +1770,7 @@
           aestimatio
         </td>
 </tr>
-</table></span>æſtimatio</span> <span class="tei-w tei-choice-reg" data-lemma="sum" data-pos="AUX" data-msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"><span class="tooltip"><table>
+</table></span>æſtimatio</span> <span class="tei-w tei-choice-reg" data-lemma="sum" data-pos="AUX" data-msd="Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/126689">sum</a></td>
@@ -1744,10 +1778,6 @@
 <tr>
 <td class="tip-key">POS</td>
 <td class="tip-pos">AUX</td>
-</tr>
-<tr>
-<td class="tip-key">Aspect</td>
-<td class="tip-val">Imp</td>
 </tr>
 <tr>
 <td class="tip-key">Mood</td>
@@ -1775,7 +1805,7 @@
           est
         </td>
 </tr>
-</table></span>eſt</span> <span class="tei-w" data-lemma="rectus" data-pos="ADJ" data-msd="Case=Acc|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>eſt</span> <span class="tei-w" data-lemma="rectus" data-pos="ADJ" data-msd="Case=Nom|Gender=Neut|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/hypolemma/38296">rectus</a></td>
@@ -1786,17 +1816,17 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Acc</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Masc</td>
+<td class="tip-val">Neut</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>rectum</span> <span class="tei-w" data-lemma="iudicium" data-pos="NOUN" data-msd="Case=Acc|Gender=Neut|Number=Sing"><span class="tooltip"><table>
+</table></span>rectum</span> <span class="tei-w" data-lemma="iudicium" data-pos="NOUN" data-msd="Case=Nom|Gender=Neut|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/109170">iudicium</a></td>
@@ -1807,7 +1837,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Acc</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -1838,23 +1868,35 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
 </tr>
-</table></span>rerum</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="quis" data-pos="ADV" data-msd=""><span class="tooltip"><table>
+</table></span>rerum</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="quo" data-pos="SCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">quis</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/hypolemma/110471">quo</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">ADV</td>
+<td class="tip-pos">SCONJ</td>
 </tr>
-</table></span>quo</span> <span class="tei-w" data-lemma="alius" data-pos="ADV" data-msd=""><span class="tooltip"><table>
+</table></span>quo</span> <span class="tei-w" data-lemma="alius" data-pos="DET" data-msd="Case=Acc|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">alius</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/88481">alius</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">ADV</td>
+<td class="tip-pos">DET</td>
+</tr>
+<tr>
+<td class="tip-key">Case</td>
+<td class="tip-val">Acc</td>
+</tr>
+<tr>
+<td class="tip-key">Gender</td>
+<td class="tip-val">Fem</td>
+</tr>
+<tr>
+<td class="tip-key">Number</td>
+<td class="tip-val">Plur</td>
 </tr>
 </table></span>alias</span> <span class="tei-w" data-lemma="alius" data-pos="DET" data-msd="Case=Dat|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
@@ -1877,7 +1919,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
 </tr>
-</table></span>alijs</span> <span class="tei-w" data-lemma="confero" data-pos="VERB" data-msd="Case=Nom|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act"><span class="tooltip"><table>
+</table></span>alijs</span> <span class="tei-w" data-lemma="confero" data-pos="VERB" data-msd="Aspect=Imp|Case=Nom|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/95728">confero</a></td>
@@ -1887,12 +1929,16 @@
 <td class="tip-pos">VERB</td>
 </tr>
 <tr>
+<td class="tip-key">Aspect</td>
+<td class="tip-val">Imp</td>
+</tr>
+<tr>
 <td class="tip-key">Case</td>
 <td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Masc</td>
+<td class="tip-val">Fem</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
@@ -1957,26 +2003,26 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>iudicij</span> <span class="tei-w tei-choice-reg" data-lemma="noster" data-pos="PRON" data-msd="Case=Nom|Gender=Masc|Number=Plur|Person=1"><span class="tooltip"><table>
+</table></span>iudicij</span> <span class="tei-w tei-choice-reg" data-lemma="noster" data-pos="DET" data-msd="Case=Gen|Gender=Neut|Number=Sing|Person=1"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/113882">noster</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">PRON</td>
+<td class="tip-pos">DET</td>
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Nom</td>
+<td class="tip-val">Gen</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Masc</td>
+<td class="tip-val">Neut</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
-<td class="tip-val">Plur</td>
+<td class="tip-val">Sing</td>
 </tr>
 <tr>
 <td class="tip-key">Person</td>
@@ -1988,7 +2034,7 @@
           nostri
         </td>
 </tr>
-</table></span>noſtri</span> <span class="tei-w" data-lemma="fidelis" data-pos="ADJ" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>noſtri</span> <span class="tei-w" data-lemma="fidelis" data-pos="ADJ" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/103256">fidelis</a></td>
@@ -2003,13 +2049,13 @@
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Masc</td>
+<td class="tip-val">Fem</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>fidelis</span> <span class="tei-w" data-lemma="trutina" data-pos="NOUN" data-msd="Case=Abl|Gender=Fem|Number=Sing"><span class="tooltip"><table>
+</table></span>fidelis</span> <span class="tei-w" data-lemma="trutina" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/129116">trutina</a></td>
@@ -2020,7 +2066,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Abl</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -2030,7 +2076,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>trutina</span> <span class="tei-w" data-lemma="pondero" data-pos="VERB" data-msd="Case=Nom|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act"><span class="tooltip"><table>
+</table></span>trutina</span> <span class="tei-w" data-lemma="pondero" data-pos="VERB" data-msd="Aspect=Imp|Case=Nom|Number=Plur|VerbForm=Part|Voice=Act"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/118406">pondero</a></td>
@@ -2040,12 +2086,12 @@
 <td class="tip-pos">VERB</td>
 </tr>
 <tr>
-<td class="tip-key">Case</td>
-<td class="tip-val">Nom</td>
+<td class="tip-key">Aspect</td>
+<td class="tip-val">Imp</td>
 </tr>
 <tr>
-<td class="tip-key">Gender</td>
-<td class="tip-val">Masc</td>
+<td class="tip-key">Case</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
@@ -2059,14 +2105,26 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Act</td>
 </tr>
-</table></span>ponderantes</span> <span class="tei-w" data-lemma="alius" data-pos="ADV" data-msd=""><span class="tooltip"><table>
+</table></span>ponderantes</span> <span class="tei-w" data-lemma="alius" data-pos="DET" data-msd="Case=Acc|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">alius</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/88481">alius</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">ADV</td>
+<td class="tip-pos">DET</td>
+</tr>
+<tr>
+<td class="tip-key">Case</td>
+<td class="tip-val">Acc</td>
+</tr>
+<tr>
+<td class="tip-key">Gender</td>
+<td class="tip-val">Fem</td>
+</tr>
+<tr>
+<td class="tip-key">Number</td>
+<td class="tip-val">Plur</td>
 </tr>
 </table></span>alias</span> <span class="tei-w" data-lemma="alius" data-pos="DET" data-msd="Case=Dat|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
@@ -2308,14 +2366,14 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>rei</span> <span class="tei-w" data-lemma="meritus" data-pos="ADJ" data-msd="Case=Acc|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>rei</span> <span class="tei-w" data-lemma="meritum" data-pos="NOUN" data-msd="Case=Acc|Gender=Neut|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/hypolemma/27149">meritus</a></td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/112092">meritum</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">ADJ</td>
+<td class="tip-pos">NOUN</td>
 </tr>
 <tr>
 <td class="tip-key">Case</td>
@@ -2323,7 +2381,7 @@
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Masc</td>
+<td class="tip-val">Neut</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
@@ -2383,7 +2441,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">PART</td>
 </tr>
-</table></span>enim</span> <span class="tei-w" data-lemma="is" data-pos="PRON" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>enim</span> <span class="tei-w" data-lemma="is" data-pos="PRON" data-msd="Case=Nom|Gender=Masc|Number=Sing|Person=3"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/109083">is</a></td>
@@ -2403,6 +2461,10 @@
 <tr>
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
+</tr>
+<tr>
+<td class="tip-key">Person</td>
+<td class="tip-val">3</td>
 </tr>
 </table></span>is</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="qui" data-pos="PRON" data-msd="Case=Nom|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
@@ -2607,7 +2669,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADP</td>
 </tr>
-</table></span>ad</span> <span class="tei-w tei-sic" data-lemma="dinosco" data-pos="VERB" data-msd="Aspect=Prosp|Case=Nom|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass"><span class="tooltip"><table>
+</table></span>ad</span> <span class="tei-w tei-sic" data-lemma="dinosco" data-pos="VERB" data-msd="Aspect=Prosp|Case=Acc|Gender=Masc|Number=Sing|VerbForm=Gdv|Voice=Pass"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/99512">dinosco</a></td>
@@ -2622,11 +2684,11 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Nom</td>
+<td class="tip-val">Acc</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Neut</td>
+<td class="tip-val">Masc</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
@@ -2634,7 +2696,7 @@
 </tr>
 <tr>
 <td class="tip-key">VerbForm</td>
-<td class="tip-val">Part</td>
+<td class="tip-val">Gdv</td>
 </tr>
 <tr>
 <td class="tip-key">Voice</td>
@@ -2642,6 +2704,10 @@
 </tr>
 <tr>
 <td class="tip-key">corr</td>
+<td class="tip-expan">dignoſcendum</td>
+</tr>
+<tr>
+<td class="tip-key">reg</td>
 <td class="tip-expan">dignoscendum</td>
 </tr>
 </table></span>dignoſendum</span> <span class="tei-w" data-lemma="pretium" data-pos="NOUN" data-msd="Case=Nom|Gender=Neut|Number=Sing"><span class="tooltip"><table>
@@ -2705,7 +2771,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>pondus</span> <span class="tei-w" data-lemma="is" data-pos="PRON" data-msd="Case=Gen|Gender=Masc|Number=Sing|Person=3"><span class="tooltip"><table>
+</table></span>pondus</span> <span class="tei-w" data-lemma="is" data-pos="PRON" data-msd="Case=Gen|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/109083">is</a></td>
@@ -2720,17 +2786,13 @@
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Masc</td>
+<td class="tip-val">Fem</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-<tr>
-<td class="tip-key">Person</td>
-<td class="tip-val">3</td>
-</tr>
-</table></span>eius</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="alius" data-pos="DET" data-msd="Case=Dat|Gender=Fem|Number=Plur"><span class="tooltip"><table>
+</table></span>eius</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="alius" data-pos="DET" data-msd="Case=Abl|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/88481">alius</a></td>
@@ -2741,7 +2803,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Dat</td>
+<td class="tip-val">Abl</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -2985,7 +3047,7 @@
           coaequat
         </td>
 </tr>
-</table></span>coęquat</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="is" data-pos="PRON" data-msd="Case=Abl|Gender=Masc|Number=Plur|Person=3"><span class="tooltip"><table>
+</table></span>coęquat</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="is" data-pos="PRON" data-msd="Case=Dat|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/109083">is</a></td>
@@ -2996,28 +3058,24 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Abl</td>
+<td class="tip-val">Dat</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Masc</td>
+<td class="tip-val">Fem</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
 </tr>
-<tr>
-<td class="tip-key">Person</td>
-<td class="tip-val">3</td>
-</tr>
-</table></span>ijs</span> <span class="tei-w tei-choice-reg" data-lemma="scilicet" data-pos="ADV" data-msd=""><span class="tooltip"><table>
+</table></span>ijs</span> <span class="tei-w tei-choice-reg" data-lemma="scilicet" data-pos="CCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/123717">scilicet</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">ADV</td>
+<td class="tip-pos">CCONJ</td>
 </tr>
 <tr>
 <td class="tip-key">reg</td>
@@ -3025,10 +3083,10 @@
           scilicet
         </td>
 </tr>
-</table></span>ſcilicet</span>⁠<span class="tei-pc">,</span> <span class="tei-w tei-choice-reg" data-lemma="quis" data-pos="PRON" data-msd="Case=Acc|Gender=Neut|Number=Plur"><span class="tooltip"><table>
+</table></span>ſcilicet</span>⁠<span class="tei-pc">,</span> <span class="tei-w tei-choice-reg" data-lemma="qui" data-pos="PRON" data-msd="Case=Nom|Gender=Neut|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/121165">quis</a></td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/121354">qui</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -3036,7 +3094,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Acc</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -3093,6 +3151,10 @@
 <tr>
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
+</tr>
+<tr>
+<td class="tip-key">nota</td>
+<td class="tip-val">lemma/pos editado manualmente</td>
 </tr>
 </table></span>valoris</span> <span class="tei-w" data-lemma="habeo" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act"><span class="tooltip"><table>
 <tr>
@@ -3182,7 +3244,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>iudicio</span> <span class="tei-w tei-choice-reg" data-lemma="noster" data-pos="DET" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>iudicio</span> <span class="tei-w tei-choice-reg" data-lemma="noster" data-pos="DET" data-msd="Case=Abl|Gender=Masc|Number=Sing|Person=1"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/113882">noster</a></td>
@@ -3202,6 +3264,10 @@
 <tr>
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
+</tr>
+<tr>
+<td class="tip-key">Person</td>
+<td class="tip-val">1</td>
 </tr>
 <tr>
 <td class="tip-key">reg</td>
@@ -3230,7 +3296,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
 </tr>
-</table></span>res</span> <span class="tei-w tei-choice-reg" data-lemma="aestimo" data-pos="VERB" data-msd="Case=Nom|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act"><span class="tooltip"><table>
+</table></span>res</span> <span class="tei-w tei-choice-reg" data-lemma="aestimo" data-pos="VERB" data-msd="Case=Acc|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/87940">aestimo</a></td>
@@ -3241,7 +3307,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Nom</td>
+<td class="tip-val">Acc</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -3265,7 +3331,7 @@
           aestimantes
         </td>
 </tr>
-</table></span>æſtimantes</span> <span class="tei-w" data-lemma="pondero" data-pos="VERB" data-msd="Case=Nom|Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act"><span class="tooltip"><table>
+</table></span>æſtimantes</span> <span class="tei-w" data-lemma="pondero" data-pos="VERB" data-msd="Aspect=Imp|Case=Nom|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/118406">pondero</a></td>
@@ -3275,12 +3341,16 @@
 <td class="tip-pos">VERB</td>
 </tr>
 <tr>
+<td class="tip-key">Aspect</td>
+<td class="tip-val">Imp</td>
+</tr>
+<tr>
 <td class="tip-key">Case</td>
 <td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Masc</td>
+<td class="tip-val">Fem</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
@@ -3303,7 +3373,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">CCONJ</td>
 </tr>
-</table></span>ac</span> <span class="tei-w" data-lemma="trutino" data-pos="VERB" data-msd="Aspect=Imp|Case=Nom|Number=Plur|VerbForm=Part|Voice=Act"><span class="tooltip"><table>
+</table></span>ac</span> <span class="tei-w" data-lemma="trutino" data-pos="VERB" data-msd="Aspect=Imp|Case=Acc|Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/129119">trutino</a></td>
@@ -3318,7 +3388,11 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Nom</td>
+<td class="tip-val">Acc</td>
+</tr>
+<tr>
+<td class="tip-key">Gender</td>
+<td class="tip-val">Fem</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
@@ -3332,14 +3406,26 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Act</td>
 </tr>
-</table></span>trutinantes</span> <span class="tei-w" data-lemma="alius" data-pos="ADV" data-msd=""><span class="tooltip"><table>
+</table></span>trutinantes</span> <span class="tei-w" data-lemma="alius" data-pos="DET" data-msd="Case=Acc|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">alius</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/88481">alius</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">ADV</td>
+<td class="tip-pos">DET</td>
+</tr>
+<tr>
+<td class="tip-key">Case</td>
+<td class="tip-val">Acc</td>
+</tr>
+<tr>
+<td class="tip-key">Gender</td>
+<td class="tip-val">Fem</td>
+</tr>
+<tr>
+<td class="tip-key">Number</td>
+<td class="tip-val">Plur</td>
 </tr>
 </table></span>alias</span> <span class="tei-w" data-lemma="alius" data-pos="DET" data-msd="Case=Dat|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
@@ -3405,14 +3491,26 @@
           postponimus
         </td>
 </tr>
-</table></span>poſtponimus</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="alius" data-pos="ADV" data-msd=""><span class="tooltip"><table>
+</table></span>poſtponimus</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="alius" data-pos="DET" data-msd="Case=Acc|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">alius</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/88481">alius</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">ADV</td>
+<td class="tip-pos">DET</td>
+</tr>
+<tr>
+<td class="tip-key">Case</td>
+<td class="tip-val">Acc</td>
+</tr>
+<tr>
+<td class="tip-key">Gender</td>
+<td class="tip-val">Fem</td>
+</tr>
+<tr>
+<td class="tip-key">Number</td>
+<td class="tip-val">Plur</td>
 </tr>
 </table></span>alias</span> <span class="tei-w" data-lemma="antefero" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"><span class="tooltip"><table>
 <tr>
@@ -3451,10 +3549,10 @@
 <td class="tip-key">Voice</td>
 <td class="tip-val">Act</td>
 </tr>
-</table></span>anteferimus</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="alius" data-pos="ADV" data-msd=""><span class="tooltip"><table>
+</table></span>anteferimus</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="alias" data-pos="ADV" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">alius</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/hypolemma/1834">alias</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
@@ -3560,14 +3658,26 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>iudicium</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="quis" data-pos="ADV" data-msd=""><span class="tooltip"><table>
+</table></span>iudicium</span>⁠<span class="tei-pc">,</span> <span class="tei-w" data-lemma="qui" data-pos="PRON" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">quis</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/121354">qui</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">ADV</td>
+<td class="tip-pos">PRON</td>
+</tr>
+<tr>
+<td class="tip-key">Case</td>
+<td class="tip-val">Abl</td>
+</tr>
+<tr>
+<td class="tip-key">Gender</td>
+<td class="tip-val">Masc</td>
+</tr>
+<tr>
+<td class="tip-key">Number</td>
+<td class="tip-val">Sing</td>
 </tr>
 </table></span>quo</span> <span class="tei-w" data-lemma="is" data-pos="PRON" data-msd="Case=Acc|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
@@ -3706,14 +3816,26 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADP</td>
 </tr>
-</table></span>in</span> <span class="tei-w" data-lemma="quis" data-pos="ADV" data-msd=""><span class="tooltip"><table>
+</table></span>in</span> <span class="tei-w" data-lemma="qui" data-pos="PRON" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">quis</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/121354">qui</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">ADV</td>
+<td class="tip-pos">PRON</td>
+</tr>
+<tr>
+<td class="tip-key">Case</td>
+<td class="tip-val">Abl</td>
+</tr>
+<tr>
+<td class="tip-key">Gender</td>
+<td class="tip-val">Masc</td>
+</tr>
+<tr>
+<td class="tip-key">Number</td>
+<td class="tip-val">Sing</td>
 </tr>
 </table></span>quo</span> <span class="tei-w tei-choice-reg" data-lemma="idem" data-pos="DET" data-msd="Case=Acc|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
@@ -3763,7 +3885,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
 </tr>
-</table></span>res</span> <span class="tei-w" data-lemma="habeo" data-pos="VERB" data-msd="Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"><span class="tooltip"><table>
+</table></span>res</span> <span class="tei-w" data-lemma="habeo" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/105044">habeo</a></td>
@@ -3771,6 +3893,10 @@
 <tr>
 <td class="tip-key">POS</td>
 <td class="tip-pos">VERB</td>
+</tr>
+<tr>
+<td class="tip-key">Aspect</td>
+<td class="tip-val">Imp</td>
 </tr>
 <tr>
 <td class="tip-key">Mood</td>
@@ -3811,7 +3937,7 @@
           et
         </td>
 </tr>
-</table></span>&amp;</span> <span class="tei-w" data-lemma="hic" data-pos="DET" data-msd="Case=Acc|Gender=Neut|Number=Sing"><span class="tooltip"><table>
+</table></span>&amp;</span> <span class="tei-w" data-lemma="hic" data-pos="DET" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/105455">hic</a></td>
@@ -3822,24 +3948,36 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Acc</td>
+<td class="tip-val">Abl</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Neut</td>
+<td class="tip-val">Masc</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>hoc</span> <span class="tei-w" data-lemma="modo" data-pos="ADV" data-msd=""><span class="tooltip"><table>
+</table></span>hoc</span> <span class="tei-w" data-lemma="modus" data-pos="NOUN" data-msd="Case=Abl|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/113289">modo</a></td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/112553">modus</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">ADV</td>
+<td class="tip-pos">NOUN</td>
+</tr>
+<tr>
+<td class="tip-key">Case</td>
+<td class="tip-val">Abl</td>
+</tr>
+<tr>
+<td class="tip-key">Gender</td>
+<td class="tip-val">Masc</td>
+</tr>
+<tr>
+<td class="tip-key">Number</td>
+<td class="tip-val">Sing</td>
 </tr>
 </table></span>modo</span> <span class="tei-w" data-lemma="tot" data-pos="DET" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -3889,7 +4027,7 @@
           sunt
         </td>
 </tr>
-</table></span>ſunt</span> <span class="tei-w" data-lemma="pretium" data-pos="NOUN" data-msd="Case=Acc|Gender=Neut|Number=Plur"><span class="tooltip"><table>
+</table></span>ſunt</span> <span class="tei-w" data-lemma="pretium" data-pos="NOUN" data-msd="Case=Nom|Gender=Neut|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/119455">pretium</a></td>
@@ -3900,7 +4038,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Acc</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -4024,14 +4162,14 @@
           et
         </td>
 </tr>
-</table></span>&amp;</span> <span class="tei-w" data-lemma="angelus" data-pos="ADJ" data-msd="Case=Gen|Gender=Masc|Number=Plur"><span class="tooltip"><table>
+</table></span>&amp;</span> <span class="tei-w" data-lemma="angelus" data-pos="NOUN" data-msd="Case=Gen|Gender=Masc|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">angelus</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/89018">angelus</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">ADJ</td>
+<td class="tip-pos">NOUN</td>
 </tr>
 <tr>
 <td class="tip-key">Case</td>
@@ -4044,6 +4182,10 @@
 <tr>
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
+</tr>
+<tr>
+<td class="tip-key">nota</td>
+<td class="tip-val">lemma/pos editado manualmente</td>
 </tr>
 </table></span>Angelorum</span> <span class="tei-w tei-choice-expan" data-lemma="et" data-pos="CCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -4087,14 +4229,14 @@
           ipsius
         </td>
 </tr>
-</table></span>ipſius</span> <span class="tei-w" data-lemma="deus" data-pos="NOUN" data-msd="Case=Gen|Gender=Masc|Number=Sing"><span class="tooltip"><table>
+</table></span>ipſius</span> <span class="tei-w" data-lemma="Deus" data-pos="PROPN" data-msd="Case=Gen|Gender=Masc|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/99132">deus</a></td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/4810">Deus</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">NOUN</td>
+<td class="tip-pos">PROPN</td>
 </tr>
 <tr>
 <td class="tip-key">Case</td>
@@ -4138,7 +4280,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADP</td>
 </tr>
-</table></span>de</span> <span class="tei-w" data-lemma="ille" data-pos="DET" data-msd="Case=Dat|Gender=Fem|Number=Plur"><span class="tooltip"><table>
+</table></span>de</span> <span class="tei-w" data-lemma="ille" data-pos="DET" data-msd="Case=Abl|Gender=Neut|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/106221">ille</a></td>
@@ -4149,11 +4291,11 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Dat</td>
+<td class="tip-val">Abl</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Fem</td>
+<td class="tip-val">Neut</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
@@ -4180,7 +4322,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>Hac</span> <span class="tei-w" data-lemma="differentia" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing" data-sense="pg_63_34_der-sense-3"><span class="tooltip"><table>
+</table></span>Hac</span> <span class="tei-w" data-lemma="differentia" data-pos="NOUN" data-msd="Case=Abl|Gender=Fem|Number=Sing" data-sense="pg_63_34_der-sense-9"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/100466">differentia</a></td>
@@ -4191,7 +4333,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Nom</td>
+<td class="tip-val">Abl</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -4201,7 +4343,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>differentia</span> <span class="tei-w tei-choice-reg" data-lemma="obseruo" data-pos="VERB" data-msd="Aspect=Perf|Case=Nom|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass" data-sense="pg_63_34_der-sense-4"><span class="tooltip"><table>
+</table></span>differentia</span> <span class="tei-w tei-choice-reg" data-lemma="obseruo" data-pos="VERB" data-msd="Aspect=Perf|Case=Abl|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass" data-sense="pg_63_34_der-sense-10"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/114414">obseruo</a></td>
@@ -4216,7 +4358,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Nom</td>
+<td class="tip-val">Abl</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -4249,7 +4391,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">SCONJ</td>
 </tr>
-</table></span>quod</span> <span class="tei-w" data-lemma="iudicium" data-pos="NOUN" data-msd="Case=Acc|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-5"><span class="tooltip"><table>
+</table></span>quod</span> <span class="tei-w" data-lemma="iudicium" data-pos="NOUN" data-msd="Case=Nom|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-11"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/109170">iudicium</a></td>
@@ -4260,7 +4402,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Acc</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -4321,7 +4463,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
 </tr>
-</table></span>rerum</span> <span class="tei-w tei-choice-reg" data-lemma="aestimatio" data-pos="NOUN" data-msd="Case=Abl|Gender=Fem|Number=Sing" data-sense="pg_63_34_der-sense-7"><span class="tooltip"><table>
+</table></span>rerum</span> <span class="tei-w tei-choice-reg" data-lemma="aestimatio" data-pos="NOUN" data-msd="Case=Abl|Gender=Fem|Number=Sing" data-sense="pg_63_34_der-sense-13"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/87934">aestimatio</a></td>
@@ -4426,7 +4568,7 @@
           semper
         </td>
 </tr>
-</table></span>ſemper</span> <span class="tei-w tei-choice-reg" data-lemma="aequus" data-pos="ADJ" data-msd="Case=Nom|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-8"><span class="tooltip"><table>
+</table></span>ſemper</span> <span class="tei-w tei-choice-reg" data-lemma="aequus" data-pos="ADJ" data-msd="Case=Nom|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-14"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/87765">aequus</a></td>
@@ -4468,7 +4610,7 @@
           semper
         </td>
 </tr>
-</table></span>ſemper</span> <span class="tei-w tei-choice-reg" data-lemma="noster" data-pos="DET" data-msd="Case=Gen|Gender=Masc|Number=Plur|Person=1"><span class="tooltip"><table>
+</table></span>ſemper</span> <span class="tei-w tei-choice-reg" data-lemma="noster" data-pos="DET" data-msd="Case=Gen|Gender=Masc|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/113882">noster</a></td>
@@ -4490,16 +4632,12 @@
 <td class="tip-val">Plur</td>
 </tr>
 <tr>
-<td class="tip-key">Person</td>
-<td class="tip-val">1</td>
-</tr>
-<tr>
 <td class="tip-key">reg</td>
 <td class="tip-expan">
           nostrorum
         </td>
 </tr>
-</table></span>noſtrorum</span> <span class="tei-w" data-lemma="iudicium" data-pos="NOUN" data-msd="Case=Gen|Gender=Neut|Number=Plur" data-sense="pg_63_34_der-sense-6"><span class="tooltip"><table>
+</table></span>noſtrorum</span> <span class="tei-w" data-lemma="iudicium" data-pos="NOUN" data-msd="Case=Gen|Gender=Neut|Number=Plur" data-sense="pg_63_34_der-sense-12"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/109170">iudicium</a></td>
@@ -4556,7 +4694,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
 </tr>
-</table></span>appretiationum</span> <span class="tei-w" data-lemma="metrum" data-pos="NOUN" data-msd="Case=Acc|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-9"><span class="tooltip"><table>
+</table></span>appretiationum</span> <span class="tei-w" data-lemma="metrum" data-pos="NOUN" data-msd="Case=Nom|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-15"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/112257">metrum</a></td>
@@ -4567,7 +4705,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Acc</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -4592,7 +4730,7 @@
           et
         </td>
 </tr>
-</table></span>&amp;</span> <span class="tei-w tei-choice-reg" data-lemma="mensura" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
+</table></span>&amp;</span> <span class="tei-w tei-choice-reg" data-lemma="mensura" data-pos="NOUN" data-msd="Case=Abl|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/113311">mensura</a></td>
@@ -4603,7 +4741,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Nom</td>
+<td class="tip-val">Abl</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -4619,7 +4757,7 @@
           mensura
         </td>
 </tr>
-</table></span>menſura</span>⁠<span class="tei-pc">:</span> <span class="tei-w" data-lemma="iudicium" data-pos="NOUN" data-msd="Case=Acc|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-14"><span class="tooltip"><table>
+</table></span>menſura</span>⁠<span class="tei-pc">:</span> <span class="tei-w" data-lemma="iudicium" data-pos="NOUN" data-msd="Case=Nom|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-20"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/109170">iudicium</a></td>
@@ -4630,7 +4768,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Acc</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -4640,14 +4778,14 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>iudicium</span> <span class="tei-w" data-lemma="uero" data-pos="PART" data-msd=""><span class="tooltip"><table>
+</table></span>iudicium</span> <span class="tei-w" data-lemma="uero" data-pos="CCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/hypolemma/111474">uero</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">PART</td>
+<td class="tip-pos">CCONJ</td>
 </tr>
 </table></span>verò</span>⁠<span class="tei-pc">,</span> <span class="tei-w tei-choice-expan" data-lemma="et" data-pos="CCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
@@ -4664,7 +4802,7 @@
           et
         </td>
 </tr>
-</table></span>&amp;</span> <span class="tei-w" data-lemma="pretium" data-pos="NOUN" data-msd="Case=Nom|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-10"><span class="tooltip"><table>
+</table></span>&amp;</span> <span class="tei-w" data-lemma="pretium" data-pos="NOUN" data-msd="Case=Nom|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-16"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/119455">pretium</a></td>
@@ -4710,7 +4848,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
 </tr>
-</table></span>hominum</span> <span class="tei-w" data-lemma="fallax" data-pos="ADJ" data-msd="Case=Nom|Gender=Fem|Number=Sing" data-sense="pg_63_34_der-sense-11"><span class="tooltip"><table>
+</table></span>hominum</span> <span class="tei-w" data-lemma="fallax" data-pos="ADJ" data-msd="Case=Nom|Gender=Fem|Number=Sing" data-sense="pg_63_34_der-sense-17"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/102846">fallax</a></td>
@@ -4731,7 +4869,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>fallax</span> <span class="tei-w tei-choice-reg" data-lemma="sum" data-pos="AUX" data-msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"><span class="tooltip"><table>
+</table></span>fallax</span> <span class="tei-w tei-choice-reg" data-lemma="sum" data-pos="AUX" data-msd="Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/126689">sum</a></td>
@@ -4739,10 +4877,6 @@
 <tr>
 <td class="tip-key">POS</td>
 <td class="tip-pos">AUX</td>
-</tr>
-<tr>
-<td class="tip-key">Aspect</td>
-<td class="tip-val">Imp</td>
 </tr>
 <tr>
 <td class="tip-key">Mood</td>
@@ -4785,7 +4919,7 @@
           et
         </td>
 </tr>
-</table></span>&amp;</span> <span class="tei-w" data-lemma="mendax" data-pos="ADJ" data-msd="Case=Voc|Gender=Fem|Number=Sing" data-sense="pg_63_34_der-sense-12"><span class="tooltip"><table>
+</table></span>&amp;</span> <span class="tei-w" data-lemma="mendax" data-pos="ADJ" data-msd="Case=Nom|Gender=Fem|Number=Sing" data-sense="pg_63_34_der-sense-18"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/112017">mendax</a></td>
@@ -4796,7 +4930,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Voc</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -4815,7 +4949,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">SCONJ</td>
 </tr>
-</table></span>quia</span> <span class="tei-w" data-lemma="mendax" data-pos="ADJ" data-msd="" data-sense="pg_63_34_der-sense-13"><span class="tooltip"><table>
+</table></span>quia</span> <span class="tei-w" data-lemma="mendax" data-pos="ADJ" data-msd="Case=Nom|Gender=Masc|Number=Plur" data-sense="pg_63_34_der-sense-19"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/112017">mendax</a></td>
@@ -4824,7 +4958,19 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADJ</td>
 </tr>
-</table></span>mendaces</span> <span class="tei-w" data-lemma="filius" data-pos="NOUN" data-msd="Case=Voc|Gender=Masc|Number=Plur"><span class="tooltip"><table>
+<tr>
+<td class="tip-key">Case</td>
+<td class="tip-val">Nom</td>
+</tr>
+<tr>
+<td class="tip-key">Gender</td>
+<td class="tip-val">Masc</td>
+</tr>
+<tr>
+<td class="tip-key">Number</td>
+<td class="tip-val">Plur</td>
+</tr>
+</table></span>mendaces</span> <span class="tei-w" data-lemma="filius" data-pos="NOUN" data-msd="Case=Nom|Gender=Masc|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/103307">filius</a></td>
@@ -4835,7 +4981,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Voc</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -4875,42 +5021,26 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADP</td>
 </tr>
-</table></span>in</span> <span class="tei-w tei-choice-reg" data-lemma="stater" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Pass"><span class="tooltip"><table>
+</table></span>in</span> <span class="tei-w tei-choice-reg" data-lemma="stater" data-pos="NOUN" data-msd="Case=Abl|Gender=Neut|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma">stater</td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/125590">stater</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">VERB</td>
+<td class="tip-pos">NOUN</td>
 </tr>
 <tr>
-<td class="tip-key">Aspect</td>
-<td class="tip-val">Imp</td>
+<td class="tip-key">Case</td>
+<td class="tip-val">Abl</td>
 </tr>
 <tr>
-<td class="tip-key">Mood</td>
-<td class="tip-val">Ind</td>
+<td class="tip-key">Gender</td>
+<td class="tip-val">Neut</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
-<td class="tip-val">Sing</td>
-</tr>
-<tr>
-<td class="tip-key">Person</td>
-<td class="tip-val">2</td>
-</tr>
-<tr>
-<td class="tip-key">Tense</td>
-<td class="tip-val">Pres</td>
-</tr>
-<tr>
-<td class="tip-key">VerbForm</td>
-<td class="tip-val">Fin</td>
-</tr>
-<tr>
-<td class="tip-key">Voice</td>
-<td class="tip-val">Pass</td>
+<td class="tip-val">Plur</td>
 </tr>
 <tr>
 <td class="tip-key">reg</td>
@@ -4918,7 +5048,7 @@
           stateris
         </td>
 </tr>
-</table></span>ſtateris</span> <span class="tei-w tei-choice-reg" data-lemma="suus" data-pos="DET" data-msd="Case=Abl|Gender=Fem|Number=Plur"><span class="tooltip"><table>
+</table></span>ſtateris</span> <span class="tei-w tei-choice-reg" data-lemma="suus" data-pos="DET" data-msd="Case=Abl|Gender=Neut|Number=Plur"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/127165">suus</a></td>
@@ -4933,7 +5063,7 @@
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
-<td class="tip-val">Fem</td>
+<td class="tip-val">Neut</td>
 </tr>
 <tr>
 <td class="tip-key">Number</td>
@@ -4963,7 +5093,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">PART</td>
 </tr>
-</table></span>autem</span> <span class="tei-w tei-choice-reg" data-lemma="iustitia" data-pos="NOUN" data-msd="Case=Abl|Gender=Fem|Number=Sing"><span class="tooltip"><table>
+</table></span>autem</span> <span class="tei-w tei-choice-reg" data-lemma="iustitia" data-pos="NOUN" data-msd="Case=Nom|Gender=Fem|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/109264">iustitia</a></td>
@@ -4974,7 +5104,7 @@
 </tr>
 <tr>
 <td class="tip-key">Case</td>
-<td class="tip-val">Abl</td>
+<td class="tip-val">Nom</td>
 </tr>
 <tr>
 <td class="tip-key">Gender</td>
@@ -5038,7 +5168,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>commutatiua</span> <span class="tei-w tei-choice-reg" data-lemma="consisto" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act" data-sense="pg_63_34_der-sense-15"><span class="tooltip"><table>
+</table></span>commutatiua</span> <span class="tei-w tei-choice-reg" data-lemma="consisto" data-pos="VERB" data-msd="Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act" data-sense="pg_63_34_der-sense-21"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/96065">consisto</a></td>
@@ -5090,7 +5220,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADP</td>
 </tr>
-</table></span>in</span> <span class="tei-w" data-lemma="rectus" data-pos="ADJ" data-msd="Case=Abl|Gender=Fem|Number=Sing" data-sense="pg_63_34_der-sense-16"><span class="tooltip"><table>
+</table></span>in</span> <span class="tei-w" data-lemma="rectus" data-pos="ADJ" data-msd="Case=Abl|Gender=Fem|Number=Sing" data-sense="pg_63_34_der-sense-22"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/hypolemma/38296">rectus</a></td>
@@ -5111,7 +5241,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>recta</span> <span class="tei-w" data-lemma="ponderatio" data-pos="NOUN" data-msd="Case=Abl|Gender=Fem|Number=Sing" data-sense="pg_63_34_der-sense-17"><span class="tooltip"><table>
+</table></span>recta</span> <span class="tei-w" data-lemma="ponderatio" data-pos="NOUN" data-msd="Case=Abl|Gender=Fem|Number=Sing" data-sense="pg_63_34_der-sense-23"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/118401">ponderatio</a></td>
@@ -5132,7 +5262,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Sing</td>
 </tr>
-</table></span>ponderatione</span> <span class="tei-w" data-lemma="res" data-pos="NOUN" data-msd="Case=Gen|Gender=Fem|Number=Plur" data-sense="pg_63_34_der-sense-18"><span class="tooltip"><table>
+</table></span>ponderatione</span> <span class="tei-w" data-lemma="res" data-pos="NOUN" data-msd="Case=Gen|Gender=Fem|Number=Plur" data-sense="pg_63_34_der-sense-24"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/121868">res</a></td>
@@ -5180,16 +5310,16 @@
           mensurabilium
         </td>
 </tr>
-</table></span>menſurabilium</span> <span class="tei-w" data-lemma="cum" data-pos="SCONJ" data-msd=""><span class="tooltip"><table>
+</table></span>menſurabilium</span> <span class="tei-w" data-lemma="cum" data-pos="ADP" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
-<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/97202">cum</a></td>
+<td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/97201">cum</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">SCONJ</td>
+<td class="tip-pos">ADP</td>
 </tr>
-</table></span>cum</span> <span class="tei-w" data-lemma="pretium" data-pos="NOUN" data-msd="Case=Abl|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-19"><span class="tooltip"><table>
+</table></span>cum</span> <span class="tei-w" data-lemma="pretium" data-pos="NOUN" data-msd="Case=Abl|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-25"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/119455">pretium</a></td>
@@ -5255,16 +5385,28 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">CCONJ</td>
 </tr>
-</table></span>nec</span> <span class="tei-w" data-lemma="parum" data-pos="ADV" data-msd=""><span class="tooltip"><table>
+</table></span>nec</span> <span class="tei-w" data-lemma="parum" data-pos="ADJ" data-msd="Case=Nom|Gender=Neut|Number=Sing"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/116130">parum</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">ADV</td>
+<td class="tip-pos">ADJ</td>
 </tr>
-</table></span>minus</span> <span class="tei-w" data-lemma="do" data-pos="VERB" data-msd="Aspect=Imp|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass" data-sense="pg_63_34_der-sense-20"><span class="tooltip"><table>
+<tr>
+<td class="tip-key">Case</td>
+<td class="tip-val">Nom</td>
+</tr>
+<tr>
+<td class="tip-key">Gender</td>
+<td class="tip-val">Neut</td>
+</tr>
+<tr>
+<td class="tip-key">Number</td>
+<td class="tip-val">Sing</td>
+</tr>
+</table></span>minus</span> <span class="tei-w" data-lemma="do" data-pos="VERB" data-msd="Aspect=Imp|Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Pass" data-sense="pg_63_34_der-sense-26"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/99970">do</a></td>
@@ -5310,7 +5452,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADP</td>
 </tr>
-</table></span>in</span> <span class="tei-w" data-lemma="pretium" data-pos="NOUN" data-msd="Case=Abl|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-23"><span class="tooltip"><table>
+</table></span>in</span> <span class="tei-w" data-lemma="pretium" data-pos="NOUN" data-msd="Case=Abl|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-29"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/119455">pretium</a></td>
@@ -5355,7 +5497,7 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">ADV</td>
 </tr>
-</table></span>omnino</span> <span class="tei-w tei-choice-reg" data-lemma="aequalis" data-pos="ADJ" data-msd="Case=Nom|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-21"><span class="tooltip"><table>
+</table></span>omnino</span> <span class="tei-w tei-choice-reg" data-lemma="aequalis" data-pos="ADJ" data-msd="Case=Nom|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-27"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/87821">aequalis</a></td>
@@ -5391,14 +5533,14 @@
 <td class="tip-key">POS</td>
 <td class="tip-pos">SCONJ</td>
 </tr>
-</table></span>cum</span> <span class="tei-w" data-lemma="uero" data-pos="PART" data-msd=""><span class="tooltip"><table>
+</table></span>cum</span> <span class="tei-w" data-lemma="uero" data-pos="CCONJ" data-msd=""><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/hypolemma/111474">uero</a></td>
 </tr>
 <tr>
 <td class="tip-key">POS</td>
-<td class="tip-pos">PART</td>
+<td class="tip-pos">CCONJ</td>
 </tr>
 </table></span>verò</span> <span class="tei-w" data-lemma="is" data-pos="PRON" data-msd="Case=Gen|Gender=Fem|Number=Plur"><span class="tooltip"><table>
 <tr>
@@ -5421,7 +5563,7 @@
 <td class="tip-key">Number</td>
 <td class="tip-val">Plur</td>
 </tr>
-</table></span>earum</span> <span class="tei-w" data-lemma="pondus" data-pos="NOUN" data-msd="Case=Abl|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-22"><span class="tooltip"><table>
+</table></span>earum</span> <span class="tei-w" data-lemma="pondus" data-pos="NOUN" data-msd="Case=Abl|Gender=Neut|Number=Sing" data-sense="pg_63_34_der-sense-28"><span class="tooltip"><table>
 <tr>
 <td class="tip-key">lemma</td>
 <td class="tip-lemma"><a class="tip-lila" target="_blank" rel="noopener" title="Ver en LiLa" href="http://lila-erc.eu/data/id/lemma/118410">pondus</a></td>
@@ -5446,8 +5588,8 @@
 </div>
 <div class="col col-translation">
 <div class="col-label">Traducción</div>
-<p class="translation p-first"><span class="tei-s" data-sid="pg_63_34_der-1">Antes de que <span class="sense-w" data-sense="pg_63_34_der-sense-1"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">venio</td></tr><tr><td class="tip-key">gloss</td><td class="tip-pos">approach</td></tr><tr><td class="tip-key">def</td><td class="tip-val">move toward, travel toward something or somebody or approach something or somebody</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">01853188-v</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/01853188-v" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>abordemos</span> la división del precio, debemos definir qué es el <span class="sense-w" data-sense="pg_63_34_der-sense-0"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">pretium</td></tr><tr><td class="tip-key">gloss</td><td class="tip-pos">price</td></tr><tr><td class="tip-key">def</td><td class="tip-val">value measured by what must be given or done or undergone to obtain something</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">05171334-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05171334-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>precio</span> en general, aunque no he hallado su definición en ningún Doctor.</span> <span class="tei-s" data-sid="pg_63_34_der-2">El precio se dice tanto en sentido amplísimo como en sentido estricto: dicho en sentido amplísimo, trasciende nuestro propósito y la materia de las compraventas de las que tratamos, y se halla en todas las cosas, tanto materiales como espirituales, y no es otra cosa que la <span class="sense-w" data-sense="pg_63_34_der-sense-2"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">aestimatio</td></tr><tr><td class="tip-key">gloss</td><td class="tip-pos">worth</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the quality that renders something desirable or valuable or useful</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">05145473-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05145473-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>estimación</span> de cada cosa.</span> <span class="tei-s" data-sid="pg_63_34_der-3">Esta estimación es el recto juicio de las cosas, por el cual, comparando unas con otras, y como pesándolas con la fiel balanza de nuestro juicio, unas respecto de otras, o bien las posponemos, o bien las anteponemos, o bien las igualamos, según el mérito y la dignidad de cada cosa.</span> <span class="tei-s" data-sid="pg_63_34_der-4">Pues así como aquel que, con una balanza equilibrada, pesa los pesos y momentos de las cosas para determinar su precio y su peso, antepone esa cosa a unos pesos, la pospone a otros, o la iguala a otros, es decir, a aquellos que tienen tanto valor como ella.</span> <span class="tei-s" data-sid="pg_63_34_der-5">Así nosotros, evaluando, ponderando y sopesando las cosas con nuestro juicio, posponemos unas a otras, preferimos unas a otras, e igualamos otras; y aquel juicio, con el cual las evaluamos, es el precio en el que tenemos esas mismas cosas, y de este modo hay tantos precios de las cosas cuantos juicios hay de los hombres, más aún, de los Ángeles y del mismo Dios acerca de ellas.</span> <span class="tei-s" data-sid="pg_63_34_der-6"><span class="sense-w" data-sense="pg_63_34_der-sense-4"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">obseruo</td></tr><tr><td class="tip-key">def</td><td class="tip-val">observe with care or pay close attention to</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">02123398-v</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02123398-v" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>Observada</span> esta <span class="sense-w" data-sense="pg_63_34_der-sense-3"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">differentia</td></tr><tr><td class="tip-key">def</td><td class="tip-val">a distinguishing difference between similar things or people</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">04756794-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/04756794-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>diferencia</span>: que el <span class="sense-w" data-sense="pg_63_34_der-sense-5"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">iudicium</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the act of judging or assessing a person or situation or event</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00875745-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00875745-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>juicio</span> de Dios en la <span class="sense-w" data-sense="pg_63_34_der-sense-7"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">aestimatio</td></tr><tr><td class="tip-key">def</td><td class="tip-val">an appraisal of the value of something</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">05744094-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05744094-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>estimación</span> de las cosas es siempre verdadero, siempre <span class="sense-w" data-sense="pg_63_34_der-sense-8"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">aequus</td></tr><tr><td class="tip-key">def</td><td class="tip-val">fair to all parties as dictated by reason and conscience</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00961341-a</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00961341-a" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>justo</span>, siempre <span class="sense-w" data-sense="pg_63_34_der-sense-9"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">metrum</td></tr><tr><td class="tip-key">def</td><td class="tip-val">a basis for comparison; a reference point against which other things can be evaluated</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">07275291-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/07275291-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>metro</span> y medida de nuestros <span class="sense-w" data-sense="pg_63_34_der-sense-6"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">iudicium</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the act of judging or assessing a person or situation or event</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00875745-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00875745-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>juicios</span> y apreciaciones; en cambio, el <span class="sense-w" data-sense="pg_63_34_der-sense-14"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">iudicium</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the act of judging or assessing a person or situation or event</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00875745-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00875745-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>juicio</span> y el <span class="sense-w" data-sense="pg_63_34_der-sense-10"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">pretium</td></tr><tr><td class="tip-key">def</td><td class="tip-val">value measured by what must be given or done or undergone to obtain something</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">05171334-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05171334-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>precio</span> de los hombres es <span class="sense-w" data-sense="pg_63_34_der-sense-11"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">fallax</td></tr><tr><td class="tip-key">def</td><td class="tip-val">designed to deceive or mislead either deliberately or inadvertently</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">01226942-s</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/01226942-s" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>falaz</span> y <span class="sense-w" data-sense="pg_63_34_der-sense-12"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">mendax</td></tr><tr><td class="tip-key">def</td><td class="tip-val">not in accordance with the fact or reality or actuality</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">02470951-a</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02470951-a" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>mendaz</span>, porque <span class="sense-w" data-sense="pg_63_34_der-sense-13"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">mendax</td></tr><tr><td class="tip-key">def</td><td class="tip-val">given to lying</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">01229002-s</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/01229002-s" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>mendaces</span> son los hijos de los hombres en sus balanzas.</span></p>
-<p class="translation"><span class="tei-s" data-sid="pg_63_34_der-7">Ahora bien, así como la justicia especial conmutativa <span class="sense-w" data-sense="pg_63_34_der-sense-15"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">consisto</td></tr><tr><td class="tip-key">def</td><td class="tip-val">have its essential character; be comprised or contained in; be embodied in</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">02756729-v</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02756729-v" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>consiste</span> en la <span class="sense-w" data-sense="pg_63_34_der-sense-16"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">rectus</td></tr><tr><td class="tip-key">def</td><td class="tip-val">free from error; especially conforming to fact or truth</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00634232-a</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00634232-a" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>recta</span> <span class="sense-w" data-sense="pg_63_34_der-sense-17"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">ponderatio</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the act or process of assigning numbers to phenomena according to a rule</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00998911-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00998911-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>ponderación</span> de las <span class="sense-w" data-sense="pg_63_34_der-sense-18"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">res</td></tr><tr><td class="tip-key">def</td><td class="tip-val">anything owned or possessed</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00032912-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00032912-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>cosas</span> mensurables con el <span class="sense-w" data-sense="pg_63_34_der-sense-19"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">pretium</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the amount (of money or goods or services) that is considered to be a fair equivalent for something else</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">13434666-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/13434666-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>precio</span>, de modo que en el <span class="sense-w" data-sense="pg_63_34_der-sense-23"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">pretium</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the amount (of money or goods or services) that is considered to be a fair equivalent for something else</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">13434666-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/13434666-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>precio</span> no se <span class="sense-w" data-sense="pg_63_34_der-sense-20"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">do</td></tr><tr><td class="tip-key">def</td><td class="tip-val">give money, usually in exchange for goods or services</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">02256551-v</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02256551-v" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>dé</span> ni más ni menos, sino algo enteramente <span class="sense-w" data-sense="pg_63_34_der-sense-21"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">aequalis</td></tr><tr><td class="tip-key">def</td><td class="tip-val">having the same quantity, value, or measure as another</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00893124-a</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00893124-a" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>igual</span> a su verdadero <span class="sense-w" data-sense="pg_63_34_der-sense-22"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">pondus</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the vertical force exerted by a mass as a result of gravity</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">05034009-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05034009-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>peso</span>.</span></p>
+<p class="translation p-first"><span class="tei-s" data-sid="pg_63_34_der-1">Before we <span class="sense-w" data-sense="pg_63_34_der-sense-1"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">uenio</td></tr><tr><td class="tip-key">gloss</td><td class="tip-pos">approach</td></tr><tr><td class="tip-key">def</td><td class="tip-val">move toward, travel toward something or somebody or approach something or somebody</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">01853188-v</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/01853188-v" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>come to</span> the <span class="sense-w" data-sense="pg_63_34_der-sense-2"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">diuisio</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the act or process of dividing</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00386599-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00386599-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>division</span> of <span class="sense-w" data-sense="pg_63_34_der-sense-3"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">pretium</td></tr><tr><td class="tip-key">def</td><td class="tip-val">value measured by what must be given or done or undergone to obtain something</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">05171334-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05171334-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>price</span>, we must <span class="sense-w" data-sense="pg_63_34_der-sense-7"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">definio</td></tr><tr><td class="tip-key">def</td><td class="tip-val">determine the nature of</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">02704161-v</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02704161-v" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>define</span> <span class="sense-w" data-sense="pg_63_34_der-sense-0"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">pretium</td></tr><tr><td class="tip-key">gloss</td><td class="tip-pos">price</td></tr><tr><td class="tip-key">def</td><td class="tip-val">value measured by what must be given or done or undergone to obtain something</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">05171334-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05171334-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>price</span> <span class="sense-w" data-sense="pg_63_34_der-sense-4"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">genus</td></tr><tr><td class="tip-key">def</td><td class="tip-val">a category of things distinguished by some common characteristic or quality</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">05847533-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05847533-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>in general</span>, although I have not <span class="sense-w" data-sense="pg_63_34_der-sense-5"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">reperio</td></tr><tr><td class="tip-key">def</td><td class="tip-val">come upon after searching; find the location of something that was missed or lost</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">02290474-v</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02290474-v" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>found</span> its <span class="sense-w" data-sense="pg_63_34_der-sense-6"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">definitio</td></tr><tr><td class="tip-key">def</td><td class="tip-val">a concise explanation of the meaning of a word or phrase or symbol</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">06757091-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/06757091-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>definition</span> in any Doctor.</span> <span class="tei-s" data-sid="pg_63_34_der-2">El precio se dice tanto en sentido amplísimo como en sentido estricto: dicho en sentido amplísimo, trasciende nuestro propósito y la materia de las compraventas de las que tratamos, y se halla en todas las cosas, tanto materiales como espirituales, y no es otra cosa que la <span class="sense-w" data-sense="pg_63_34_der-sense-8"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">aestimatio</td></tr><tr><td class="tip-key">gloss</td><td class="tip-pos">worth</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the quality that renders something desirable or valuable or useful</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">05145473-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05145473-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>estimación</span> de cada cosa.</span> <span class="tei-s" data-sid="pg_63_34_der-3">Esta estimación es el recto juicio de las cosas, por el cual, comparando unas con otras, y como pesándolas con la fiel balanza de nuestro juicio, unas respecto de otras, o bien las posponemos, o bien las anteponemos, o bien las igualamos, según el mérito y la dignidad de cada cosa.</span> <span class="tei-s" data-sid="pg_63_34_der-4">Pues así como aquel que, con una balanza equilibrada, pesa los pesos y momentos de las cosas para determinar su precio y su peso, antepone esa cosa a unos pesos, la pospone a otros, o la iguala a otros, es decir, a aquellos que tienen tanto valor como ella.</span> <span class="tei-s" data-sid="pg_63_34_der-5">Así nosotros, evaluando, ponderando y sopesando las cosas con nuestro juicio, posponemos unas a otras, preferimos unas a otras, e igualamos otras; y aquel juicio, con el cual las evaluamos, es el precio en el que tenemos esas mismas cosas, y de este modo hay tantos precios de las cosas cuantos juicios hay de los hombres, más aún, de los Ángeles y del mismo Dios acerca de ellas.</span> <span class="tei-s" data-sid="pg_63_34_der-6"><span class="sense-w" data-sense="pg_63_34_der-sense-10"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">obseruo</td></tr><tr><td class="tip-key">def</td><td class="tip-val">observe with care or pay close attention to</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">02123398-v</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02123398-v" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>Observada</span> esta <span class="sense-w" data-sense="pg_63_34_der-sense-9"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">differentia</td></tr><tr><td class="tip-key">def</td><td class="tip-val">a distinguishing difference between similar things or people</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">04756794-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/04756794-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>diferencia</span>: que el <span class="sense-w" data-sense="pg_63_34_der-sense-11"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">iudicium</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the act of judging or assessing a person or situation or event</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00875745-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00875745-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>juicio</span> de Dios en la <span class="sense-w" data-sense="pg_63_34_der-sense-13"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">aestimatio</td></tr><tr><td class="tip-key">def</td><td class="tip-val">an appraisal of the value of something</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">05744094-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05744094-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>estimación</span> de las cosas es siempre verdadero, siempre <span class="sense-w" data-sense="pg_63_34_der-sense-14"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">aequus</td></tr><tr><td class="tip-key">def</td><td class="tip-val">fair to all parties as dictated by reason and conscience</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00961341-a</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00961341-a" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>justo</span>, siempre <span class="sense-w" data-sense="pg_63_34_der-sense-15"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">metrum</td></tr><tr><td class="tip-key">def</td><td class="tip-val">a basis for comparison; a reference point against which other things can be evaluated</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">07275291-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/07275291-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>metro</span> y medida de nuestros <span class="sense-w" data-sense="pg_63_34_der-sense-12"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">iudicium</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the act of judging or assessing a person or situation or event</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00875745-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00875745-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>juicios</span> y apreciaciones; en cambio, el <span class="sense-w" data-sense="pg_63_34_der-sense-20"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">iudicium</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the act of judging or assessing a person or situation or event</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00875745-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00875745-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>juicio</span> y el <span class="sense-w" data-sense="pg_63_34_der-sense-16"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">pretium</td></tr><tr><td class="tip-key">def</td><td class="tip-val">value measured by what must be given or done or undergone to obtain something</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">05171334-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05171334-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>precio</span> de los hombres es <span class="sense-w" data-sense="pg_63_34_der-sense-17"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">fallax</td></tr><tr><td class="tip-key">def</td><td class="tip-val">designed to deceive or mislead either deliberately or inadvertently</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">01226942-s</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/01226942-s" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>falaz</span> y <span class="sense-w" data-sense="pg_63_34_der-sense-18"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">mendax</td></tr><tr><td class="tip-key">def</td><td class="tip-val">not in accordance with the fact or reality or actuality</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">02470951-a</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02470951-a" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>mendaz</span>, porque <span class="sense-w" data-sense="pg_63_34_der-sense-19"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">mendax</td></tr><tr><td class="tip-key">def</td><td class="tip-val">given to lying</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">01229002-s</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/01229002-s" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>mendaces</span> son los hijos de los hombres en sus balanzas.</span></p>
+<p class="translation"><span class="tei-s" data-sid="pg_63_34_der-7">Ahora bien, así como la justicia especial conmutativa <span class="sense-w" data-sense="pg_63_34_der-sense-21"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">consisto</td></tr><tr><td class="tip-key">def</td><td class="tip-val">have its essential character; be comprised or contained in; be embodied in</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">02756729-v</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02756729-v" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>consiste</span> en la <span class="sense-w" data-sense="pg_63_34_der-sense-22"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">rectus</td></tr><tr><td class="tip-key">def</td><td class="tip-val">free from error; especially conforming to fact or truth</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00634232-a</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00634232-a" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>recta</span> <span class="sense-w" data-sense="pg_63_34_der-sense-23"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">ponderatio</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the act or process of assigning numbers to phenomena according to a rule</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00998911-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00998911-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>ponderación</span> de las <span class="sense-w" data-sense="pg_63_34_der-sense-24"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">res</td></tr><tr><td class="tip-key">def</td><td class="tip-val">anything owned or possessed</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00032912-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00032912-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>cosas</span> mensurables con el <span class="sense-w" data-sense="pg_63_34_der-sense-25"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">pretium</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the amount (of money or goods or services) that is considered to be a fair equivalent for something else</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">13434666-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/13434666-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>precio</span>, de modo que en el <span class="sense-w" data-sense="pg_63_34_der-sense-29"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">pretium</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the amount (of money or goods or services) that is considered to be a fair equivalent for something else</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">13434666-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/13434666-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>precio</span> no se <span class="sense-w" data-sense="pg_63_34_der-sense-26"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">do</td></tr><tr><td class="tip-key">def</td><td class="tip-val">give money, usually in exchange for goods or services</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">02256551-v</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/02256551-v" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>dé</span> ni más ni menos, sino algo enteramente <span class="sense-w" data-sense="pg_63_34_der-sense-27"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">aequalis</td></tr><tr><td class="tip-key">def</td><td class="tip-val">having the same quantity, value, or measure as another</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">00893124-a</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/00893124-a" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>igual</span> a su verdadero <span class="sense-w" data-sense="pg_63_34_der-sense-28"><span class="tooltip"><table><tr><td class="tip-key">latin</td><td class="tip-lemma">pondus</td></tr><tr><td class="tip-key">def</td><td class="tip-val">the vertical force exerted by a mass as a result of gravity</td></tr><tr><td class="tip-key">synset</td><td class="tip-feat">05034009-n</td></tr><tr><td class="tip-key">lila</td><td class="tip-val"><a href="http://lila-erc.eu/data/lexicalResources/LatinWordNet/id/LexicalConcept/05034009-n" target="_blank" rel="noopener">↗ lila-erc.eu</a></td></tr></table></span>peso</span>.</span></p>
 <p class="pending-note">(2 oración(es) de esta columna aún sin traducir)</p>
 </div>
 </div></div>
